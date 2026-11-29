@@ -1,0 +1,154 @@
+{
+  "updated": "2026-11-05",
+  "stage": "框架草稿，非可售成品",
+  "price_usd": 4.99,
+  "first_product": "北疆小环线英文数字攻略",
+  "expansion": "北疆大环线",
+  "season": "夏秋旅游季；具体年份和月份待运营核查后写明",
+  "transport_rules": {
+    "intercity": "优先火车、正规客运班车、景区接驳",
+    "shared_rides": "允许少量正规拼车，单列费用、运营与替代方案",
+    "city": "允许市内出租车和滴滴"
+  },
+  "map": {
+    "url": "https://www.google.com/maps/d/u/0/viewer?mid=1S2dwSMiiyzWA6pG-B02zdmQ99LJ0WEM",
+    "status": "已创建并启用持链接查看；5个参考点，无已核实的完整线路或酒店",
+    "points": [
+      "Urumqi Railway Station | 乌鲁木齐站",
+      "Burqin | 布尔津县 · 区域",
+      "Hemu Scenic Area | 禾木景区 · 入口待核实",
+      "Kanas Lake | 喀纳斯湖 · 区域",
+      "Altay City | 阿勒泰市 · 区域"
+    ]
+  },
+  "chapters": [
+    {
+      "number": "01",
+      "title": "Start Here · 这份攻略适合谁",
+      "scope": "夏秋季；英语游客；城际以火车、客运班车和景区接驳为主，允许少量正规拼车、市内打车。",
+      "fill": "明确适用月份与年份、总天数、行李负担、预算口径、两种环线的目的地范围。"
+    },
+    {
+      "number": "02",
+      "title": "Before You Arrive · 出发前准备",
+      "scope": "手机与网络；支付宝；滴滴；火车购票；中文地址离线保存。",
+      "fill": "按外国护照、境外手机号和境外银行卡分别检查；每个教程保留版本、官方入口、失败后的替代方式。"
+    },
+    {
+      "number": "03",
+      "title": "Choose Your Loop · 选择小环线或大环线",
+      "scope": "小环线：阿勒泰方向核心区段候选；大环线：在此基础上研究加入赛里木湖、伊犁方向。两条实际路线未定稿。",
+      "fill": "起终点、途经地点、按天交通、季节性缺口与休息日；不能把不闭合的路线写成已跑通环线。"
+    },
+    {
+      "number": "04",
+      "title": "Your Daily Plan · 每日行程",
+      "scope": "每天使用同一张卡：出发、乘车、换乘、游览、晚餐、住宿、次日准备。",
+      "fill": "先确认接得上交通，再排景点；留候车和找站时间；写出删减项目与错过末班车怎么办。"
+    },
+    {
+      "number": "05",
+      "title": "Transport Handbook · 交通操作手册",
+      "scope": "火车／班车／景区接驳／正规拼车／市内出租车与滴滴，五类分开。",
+      "fill": "准确上车点、下车点、运营方、护照购票、付款、行李、末班、季节、停运替代、核查日期。"
+    },
+    {
+      "number": "06",
+      "title": "Where to Stay · 酒店与入住",
+      "scope": "每个过夜地一间主要候选、一间备选；优先考虑距车站或接驳点的实际通行。",
+      "fill": "记录具体门店对日期、证件和住宿登记的确认，不把整个品牌或网民入住经验当保证。"
+    },
+    {
+      "number": "07",
+      "title": "Access & Permits · 景点开放与证件",
+      "scope": "逐点区分开放情况、边境通行要求、受理机构、材料、办理时间、是否需要进一步核实。",
+      "fill": "白哈巴等存在外籍通行疑问的地点，先放待核实附录，不作为主线必经点。办到证件不等于所有地点自动开放。"
+    },
+    {
+      "number": "08",
+      "title": "Maps & Address Cards · 地图与地址卡",
+      "scope": "Google My Maps 分享地图；中英地点表；国内地图定位入口；可离线保存的文字地址。",
+      "fill": "区域点、实际车站、门票站、村内换乘点分别建点；地图没有班车实时查询能力，不以地图线路代替运营核实。"
+    },
+    {
+      "number": "09",
+      "title": "Food, Costs & Local Details · 吃饭与费用",
+      "scope": "实用餐饮、补给、厕所、行李寄存、服装建议；交通、门票、住宿和额外费用分别计算。",
+      "fill": "从小红书提取经验线索并核实，原创组织和英文表达；不搬运整篇笔记、图片或截图。"
+    },
+    {
+      "number": "10",
+      "title": "When Plans Change · 临时变动",
+      "scope": "停运、天气、满房、无车、错过车、付款失败、语言沟通。",
+      "fill": "每个关键转场提供等下一班／加住一晚／调整路线等可用替代；具体可用性仍需核实。"
+    },
+    {
+      "number": "11",
+      "title": "Sources & Updates · 来源与更新",
+      "scope": "版本号、信息截至日期、逐项来源、更新记录和反馈入口。",
+      "fill": "小红书经历日期与文章发布日期分开记录；旧班次不直接沿用到下一年。"
+    }
+  ],
+  "transport_fields": [
+    "segment_id",
+    "route_version",
+    "travel_date_or_season",
+    "origin_name_en_zh",
+    "boarding_point_exact",
+    "destination_name_en_zh",
+    "dropoff_point_exact",
+    "mode",
+    "licensed_operator",
+    "booking_channel",
+    "foreign_passport_accepted",
+    "overseas_phone_supported",
+    "payment_methods",
+    "departure_and_last_service",
+    "operating_dates",
+    "fare_and_inclusions",
+    "luggage",
+    "transfer_buffer",
+    "fallback",
+    "source_url",
+    "checked_at",
+    "status"
+  ],
+  "hotel_fields": [
+    "property_name_en_zh",
+    "branch_and_address",
+    "stay_dates",
+    "nearby_transport_point",
+    "walking_or_taxi_connection",
+    "foreign_passport_checkin_confirmed",
+    "registration_confirmed",
+    "confirmation_method_and_date",
+    "late_checkin",
+    "cancellation",
+    "backup_property",
+    "source_url",
+    "status"
+  ],
+  "permit_fields": [
+    "place_or_road_section",
+    "foreign_visitor_access_status",
+    "passport_or_nationality_conditions",
+    "document_required",
+    "issuing_authority",
+    "application_channel",
+    "documents",
+    "lead_time",
+    "fees",
+    "allowed_area_and_validity",
+    "official_source",
+    "checked_at",
+    "unresolved_questions",
+    "fallback_without_this_place"
+  ],
+  "readiness": [
+    "主线每段交通有目标季节依据，且证件及付款方式可用于外国游客",
+    "每个过夜地有具体门店接待与登记确认及备选",
+    "涉及限制地区逐点核实，未确认点可绕开",
+    "地图上车点与实际站点对照，不以景区区域点代替车站",
+    "英文读者测试过至少一段订票与换乘说明"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "checked_at": "2026-11-05",
+  "product": {
+    "price_usd": 4.99,
+    "language": "英文",
+    "region": "北疆小环线先行，大环线后续",
+    "season": "夏秋",
+    "transport": "公共交通为主，少量正规拼车，允许市内打车"
+  },
+  "method": "公开资料桌面研究；官方统计、原始英文帖子和供给页面交叉检查；非抽样民调，无付费关键词工具数据。",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "新疆政府：2026年入境旅游专项奖补报道",
+      "url": "https://www.xinjiang.gov.cn/xinjiang/bmdt/202606/ce61c1fc2e3247dfbd3a49427d25c2f3.shtml",
+      "date": "2026-06-18",
+      "finding": "2025年全区入境游客236.15万人次，报道同比增长5.65%。",
+      "limit": "入境人次，非去重外国人数；未给英文、北疆、自由行细分。",
+      "access": "全文已读",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S2",
+      "name": "新疆日报：2024年统计公报报道",
+      "url": "https://www.aksxw.com/sy/rdxw/xj/202503/t20250326_27579621.html",
+      "date": "2025-03-26",
+      "finding": "2024年入境游客514.82万人次；与次年236.15万人次且同比增加的发布不能直接衔接。",
+      "limit": "未找到可解释两年差异的口径说明，不拼接趋势，不推断暴跌。",
+      "access": "全文已读；原公报另列参考",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S3",
+      "name": "央视新闻／国际在线：新疆口岸外国人员流量",
+      "url": "https://news.cri.cn/20260831/fffba90d-2589-4277-b9ef-26f5aaa55598.html",
+      "date": "2026-08-31",
+      "finding": "截至2026年8月30日，入出境外国人160.7万人次，同比增长28.3%。",
+      "limit": "双向边检查验，含不同出行目的及重复过境，不等于赴疆旅游人数，也不涵盖经内地来疆的全部游客。",
+      "access": "正文已读",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S4",
+      "name": "新疆日报／喀什政府：新疆全域自驾游时代正到来",
+      "url": "https://www.kashi.gov.cn/ksdqxzgs/c106707/202506/123e1295c2a14fafa306a367676be5c0.shtml",
+      "date": "2025-06-19",
+      "finding": "报道援引当地文旅部门称，阿勒泰自驾游占整体市场约七成；和田2024年80.74%。",
+      "limit": "整体市场，非外国游客；非自驾还包括跟团、包车，不等于公共交通。阿勒泰比例未展开调查方法。",
+      "access": "全文已读",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S5",
+      "name": "央广网：2026新疆国际旅行商大会",
+      "url": "https://xj.cnr.cn/xjfw_1/tpxw/20260618/t20260618_527665708.shtml",
+      "date": "2026-06-18",
+      "finding": "报道提到哈萨克斯坦、吉尔吉斯斯坦、马来西亚客源稳居前三，其他多国游客增加。",
+      "limit": "未给国别具体人数、英语使用比例和自助游占比；不能把外国客源等同欧美英语背包客。",
+      "access": "全文已读",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S6",
+      "name": "新疆财经大学期刊：2019年入境游客问卷（2021年刊出）",
+      "url": "https://bjb.xjufe.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=351",
+      "date": "实地调查2019-07-15至2019-09-15；2021年发表",
+      "finding": "600份问卷、541份有效；停留1–3天15.3%，4–6天16.5%，7–9天16.0%，10–15天34.8%，超过15天17.4%。",
+      "limit": "历史便利样本，含台湾游客18.5%，并非当前外国英语游客或北疆专属样本。PDF直读失败，本轮仅核对搜索引擎对原站正文的索引摘录；完整题名作者及表格待复核，降级为参考。",
+      "access": "原站索引摘录，非完整PDF核验",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S7",
+      "name": "Xinjiang Attractions：无车新疆公共交通文章",
+      "url": "https://www.xinjiangattractions.com/travelling-xinjiang-without-a-car-a-public-transport-plan/",
+      "date": "页面标注2026-08-22",
+      "finding": "已有免费英文文章专门介绍不自驾的新疆交通，包含铁路、班车和末端接驳话题。",
+      "limit": "私人站点，不是旅游主管机关；作者自述实走未经独立核实，本文仅将其作为已存在的免费供给。",
+      "access": "正文已读，未核实其具体班次与票价",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S8",
+      "name": "澳大利亚政府 Smartraveller：中国旅行建议",
+      "url": "https://www.smartraveller.gov.au/destinations/asia/china",
+      "date": "2026-09-28更新；2026-11-05仍有效",
+      "finding": "对新疆列出保持高度谨慎的旅行建议，并提示相关安检措施。",
+      "limit": "国别旅行建议，不能据此量化放弃旅行人数；是英文读者可能关注的决策因素。",
+      "access": "正文已读",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "S9",
+      "name": "国家统计局：2025年国民经济和社会发展统计公报",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+      "date": "2026-02-28",
+      "finding": "全国2025年入境游客15450万人次，其中外国人3517万人次，另列港澳台。",
+      "limit": "仅用于说明入境与外国人统计概念有别，不将全国比例套用于新疆。",
+      "access": "官方原站索引正文已核对",
+      "checked_at": "2026-11-05"
+    }
+  ],
+  "english_threads": [
+    {
+      "id": "P1",
+      "title": "Can I travel to Xinjiang on an independent day trips?",
+      "url": "https://www.reddit.com/r/chinatravel/comments/1vglduc/can_i_travel_to_xinjiang_on_an_independent_day/",
+      "type": "出发前提问",
+      "mode": "主动询问公共交通＋独立一日游",
+      "days": "主帖未给总天数",
+      "need": "能否独立旅行；英语导游和费用；城市作基地",
+      "fit": "直接接近目标",
+      "note": "评论中的线路和证件经验未经官方核实",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P2",
+      "title": "Temporary China Driver License and Xinjiang",
+      "url": "https://www.reddit.com/r/chinatravel/comments/1tpngd5/temporary_china_driver_license_and_xinjiang/",
+      "type": "出发前提问",
+      "mode": "原想租车；作者后续回复倾向包车／当地司机",
+      "days": "未说明",
+      "need": "澳洲驾照与临时驾驶资格；租车和包车费用",
+      "fit": "相邻需求",
+      "note": "想自驾不等于已自驾；不采信评论中的法律及租车限制为现行事实",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P3",
+      "title": "Two weeks in Xinjiang north or south?",
+      "url": "https://www.reddit.com/r/China/comments/1szly0a/two_weeks_in_xinjiang_north_or_south/",
+      "type": "出发前提问",
+      "mode": "明确不自驾，巴士＋偶尔司机",
+      "days": "约两周／15天",
+      "need": "北疆或南疆取舍；卧铺火车；会不会太赶",
+      "fit": "直接接近目标",
+      "note": "约15天是全疆候选计划，不是已确认北疆停留时长",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P4",
+      "title": "Xinjiang tour operators - recommendations?",
+      "url": "https://www.reddit.com/r/travelchina/comments/1totmtb/xinjiang_tour_operators_recommendations/",
+      "type": "出发前提问",
+      "mode": "优先小团，希望认识其他旅行者",
+      "days": "未说明",
+      "need": "可靠旅行商、团员构成与路线",
+      "fit": "较弱；可用行前准备部分",
+      "note": "社交和省心诉求不能用公共交通PDF完全解决",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P5",
+      "title": "Xinjiang Tours in English Recommendations",
+      "url": "https://www.reddit.com/r/chinatravel/comments/1vdfjmp/xinjiang_tours_in_english_recommendations/",
+      "type": "出发前提问",
+      "mode": "寻英语导游与舒适酒店的旅行团",
+      "days": "可用2–3周",
+      "need": "英语实质服务、无购物、北疆南疆组合",
+      "fit": "较弱；并非主要低价自助产品客群",
+      "note": "作者明确自述外国人；其他帖子身份均未做独立验证",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P6",
+      "title": "Trip report: several weeks all across Xinjiang",
+      "url": "https://www.reddit.com/r/travelchina/comments/1mos8tp/trip_report_several_weeks_all_across_xinjiang/",
+      "type": "旅行后自述",
+      "mode": "城市作基地＋预订短途拼团／司机等混合方式",
+      "days": "实际约3.5周；作者认为可压缩至2–2.5周",
+      "need": "查明可去范围、住宿及短途团是否接待外籍",
+      "fit": "接近目标，但允许的付费接驳程度需对齐",
+      "note": "个人经历含历史限制信息，不作为当前通行规则",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P7",
+      "title": "A road trip through the Ili Kazakh Autonomous Prefecture",
+      "url": "https://www.reddit.com/r/travel/comments/1ubdt4o/a_road_trip_through_the_ili_kazakh_autonomous/",
+      "type": "旅行后自述",
+      "mode": "中国朋友规划的租车公路旅行，另有火车／出租车",
+      "days": "6天公路段＋2天乌鲁木齐周边；希望公路段延至9天",
+      "need": "缺少英文住宿、交通与景点信息；行程过赶",
+      "fit": "信息服务有交集，交通方案不同",
+      "note": "未证明外国游客本人驾车，不能算已核实的外国人自驾案例",
+      "checked_at": "2026-11-05"
+    },
+    {
+      "id": "P8",
+      "title": "16 days in Xinjiang, China",
+      "url": "https://www.reddit.com/r/travel/comments/1wzdktl/16_days_in_xinjiang_china/",
+      "type": "旅行后自述",
+      "mode": "本轮读到的正文未说明，不分类",
+      "days": "标题16天；正文日期2026-09-13至09-29",
+      "need": "横跨南北疆的景点分享，评论有证件疑问",
+      "fit": "兴趣线索，购买意向不明",
+      "note": "保留作者原始天数与日期，不修成统一天数；不以风景赞美计算购买需求",
+      "checked_at": "2026-11-05"
+    }
+  ],
+  "sample_counts": {
+    "total_threads": 8,
+    "planning_threads": 5,
+    "trip_reports": 3,
+    "planning_explicit_bus_or_public_transport": 2,
+    "planning_rental_then_considers_driver": 1,
+    "planning_requests_group_or_guided_tour": 2
+  },
+  "unknowns": [
+    "全球有多少外国人想去新疆",
+    "去重外国游客规模",
+    "北疆夏秋英语自由行人数",
+    "外国游客自驾／包车／公共交通分担率",
+    "关键词绝对月搜索量",
+    "4.99美元攻略实际支付意愿与转化率"
+  ],
+  "historical_stay_sample": {
+    "year": 2019,
+    "n": 541,
+    "bins_percent": {
+      "1-3": 15.3,
+      "4-6": 16.5,
+      "7-9": 16.0,
+      "10-15": 34.8,
+      ">15": 17.4
+    },
+    "verification": "搜索索引摘录，完整PDF待复核"
+  },
+  "decision": "有具体规划需求信号，值得小规模验证；未证明付费市场规模。",
+  "forecast": null
+}

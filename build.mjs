@@ -1,0 +1,13 @@
+import {readFileSync,writeFileSync} from "node:fs";
+const read=file=>readFileSync(new URL(file,import.meta.url),"utf8");
+const quote=source=>source.replace(/<\/script/gi,"<\\/script");
+const catalog=JSON.stringify(JSON.parse(read("catalog.json"))).replace(/</g,"\\u003c");
+const engine=quote(read("matcher.mjs").replace(/^export /gm,""));
+const app=quote(read("app.js"));
+const ledger=quote(read("ledger.mjs").replace(/^export /gm,""));
+const ledgerUI=quote(read("ledger-ui.js"));
+const simple=quote(read("simple-ui.js"));
+const onboarding=quote(read("travel-scope.mjs").replace(/^export /gm,"")+"\n"+read("onboarding.mjs").replace(/^export /gm,""));
+const onboardingUI=quote(read("onboarding-ui.js"));
+const output=read("simple-layout.html").replace("__RULES__",()=>catalog).replace("__ENGINE__",()=>engine).replace("__LEDGER__",()=>ledger).replace("__LEDGER_UI__",()=>ledgerUI).replace("__ONBOARDING__",()=>onboarding+"\n"+onboardingUI).replace("__SIMPLE__",()=>simple).replace("__APP__",()=>app);
+writeFileSync(new URL("index.html",import.meta.url),output,"utf8");

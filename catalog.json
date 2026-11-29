@@ -1,0 +1,2867 @@
+{
+  "checked": "2026-11-17",
+  "scope": "香港及中国内地高频跨城出行；银联钻石 Prestige 规则另含澳门。收录的是已定位到公开来源的代表卡种和平台，不是发卡行全量产品表或账户实时券包。",
+  "products": [
+    [
+      "hsbc",
+      "香港信用卡",
+      "汇丰 EveryMile"
+    ],
+    [
+      "boc",
+      "香港信用卡",
+      "中银香港 Cheers Visa Infinite / Signature"
+    ],
+    [
+      "amex",
+      "香港信用卡",
+      "美国运通 Explorer"
+    ],
+    [
+      "amexplat",
+      "香港信用卡",
+      "美国运通白金卡（The Platinum Card）"
+    ],
+    [
+      "sc",
+      "香港信用卡",
+      "渣打国泰 Mastercard · 优先理财"
+    ],
+    [
+      "hang",
+      "香港信用卡",
+      "恒生优越理财 World Mastercard"
+    ],
+    [
+      "citihk",
+      "香港信用卡",
+      "花旗香港 Citi Prestige"
+    ],
+    [
+      "hkcomm",
+      "香港信用卡",
+      "交银香港 锦绣中华银联双币钻石 Prestige"
+    ],
+    [
+      "up",
+      "卡组织与会籍",
+      "港澳发银联钻石 Prestige 主卡"
+    ],
+    [
+      "pp",
+      "卡组织与会籍",
+      "Priority Pass 会籍"
+    ],
+    [
+      "dp",
+      "卡组织与会籍",
+      "龙腾出行 / DragonPass 会籍"
+    ],
+    [
+      "cmb",
+      "内地信用卡",
+      "招商银行 经典版白金信用卡"
+    ],
+    [
+      "boccn",
+      "内地信用卡",
+      "中国银行 长城财富信用卡（Mastercard）"
+    ],
+    [
+      "icbc",
+      "内地信用卡",
+      "工商银行 黑金／符合条件的白金信用卡"
+    ],
+    [
+      "ccb",
+      "内地信用卡",
+      "建设银行 龙卡尊享白金（双标版）"
+    ],
+    [
+      "abc",
+      "内地信用卡",
+      "农业银行 KIMI 联名高端白金信用卡"
+    ],
+    [
+      "citic",
+      "内地信用卡",
+      "中信银行 白金信用卡（具体版本待核）"
+    ],
+    [
+      "cgb",
+      "内地信用卡",
+      "广发 携程白金／去哪儿白金（非刚白）"
+    ],
+    [
+      "cgbplus",
+      "内地信用卡",
+      "广发 携程联名白金（刚白）"
+    ],
+    [
+      "fliggy",
+      "旅行与生活会员",
+      "飞猪 F 会员"
+    ],
+    [
+      "ctrip",
+      "旅行与生活会员",
+      "携程中国版会员"
+    ],
+    [
+      "qunar",
+      "旅行与生活会员",
+      "去哪儿会员"
+    ],
+    [
+      "trip",
+      "旅行与生活会员",
+      "Trip.com 国际版 · Platinum"
+    ],
+    [
+      "taobao",
+      "旅行与生活会员",
+      "淘宝大会员"
+    ],
+    [
+      "88vip",
+      "旅行与生活会员",
+      "淘宝 88VIP"
+    ],
+    [
+      "didi",
+      "旅行与生活会员",
+      "滴滴里程会员"
+    ],
+    [
+      "jdplus",
+      "旅行与生活会员",
+      "京东 PLUS 会员"
+    ],
+    [
+      "meituan",
+      "旅行与生活会员",
+      "美团会员"
+    ],
+    [
+      "amap",
+      "旅行与生活会员",
+      "高德地图／打车"
+    ],
+    [
+      "alipay",
+      "旅行与生活会员",
+      "支付宝会员"
+    ],
+    [
+      "wechat",
+      "旅行与生活会员",
+      "微信支付券包"
+    ],
+    [
+      "unionpayapp",
+      "旅行与生活会员",
+      "云闪付券包"
+    ],
+    [
+      "douyin",
+      "旅行与生活会员",
+      "抖音生活服务"
+    ],
+    [
+      "shangou",
+      "旅行与生活会员",
+      "淘宝闪购（原饿了么）"
+    ]
+  ],
+  "rules": [
+    {
+      "id": "hsbc-air",
+      "products": [
+        "hsbc"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "环亚机场贵宾厅／指定机场餐饮",
+      "terms": "推广期共 6 次；每次使用后 60 个自然日内需达 HK$4,000 合资格签账。未达标可能收费。机场餐饮与厅属于同一池。",
+      "action": "先看汇丰本期资格、剩余次数与环亚名单；确认航站楼，并为用后签账设提醒。",
+      "url": "https://www.hsbc.com.hk/credit-cards/products/everymile/"
+    },
+    {
+      "id": "boc-air",
+      "products": [
+        "boc"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "指定环亚机场贵宾厅",
+      "terms": "2026 年第 3、4 季度分别计算；合资格签账达 HK$15,000 后，主卡获发 2 次。该批次发出后至 2027-06-30 有效。",
+      "start": "2026-07-01",
+      "end": "2027-06-30",
+      "action": "在中银渠道确认实际发放及扣次；查终端和可携伴安排。",
+      "url": "https://www.bochk.com/dam/boccreditcard/cheers_TnC_EN.pdf?client_id=1977648528.1691063694"
+    },
+    {
+      "id": "amex-air",
+      "products": [
+        "amex"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "环亚机场贵宾厅／指定机场餐饮",
+      "terms": "自 2026 起，主卡每历年 3 次、每位附属卡 1 次；账户合资格消费达 HK$30,000 后，分别增至 8 次和 2 次。机场指定餐饮与厅共用额度。",
+      "start": "2026-01-01",
+      "action": "查这张卡的剩余次数和指定厅；别把主卡与附属卡上限混算。",
+      "url": "https://www.americanexpress.com/content/dam/amex/hk/en/staticassets/pdf/Force_Notification.pdf"
+    },
+    {
+      "id": "amex-plat",
+      "products": [
+        "amexplat"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "Global Lounge Collection",
+      "terms": "不同合作网络的注册、本人入场规则和携伴费用不同；卡名须与香港 The Platinum Card 一致。",
+      "action": "按机场、航站楼及网络查询，核查需不需要先登记 Priority Pass。",
+      "url": "https://www.americanexpress.com/en-hk/travel/lounges/the-platinum-card/terms"
+    },
+    {
+      "id": "sc-cx",
+      "products": [
+        "sc"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "指定国泰商务贵宾室",
+      "terms": "优先理财版本每个信用卡会员年度 4 次可共享礼遇；乘坐国泰营销或运营的航班前才可用。普通国泰 Mastercard 不适用本条。",
+      "cathay": true,
+      "action": "核对国泰营销／承运资格、礼券持有人、可接待厅及有效期。",
+      "url": "https://www.sc.com/hk/zh/credit-cards/cathay/"
+    },
+    {
+      "id": "hang-air",
+      "products": [
+        "hang"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "DragonPass 贵宾厅签账回赠",
+      "terms": "官网列达标后每年最多 8 次回赠；季内合格消费 HK$10,000／20,000／30,000／40,000 对应 1／2／3／4 次示例。为回赠机制，不能当场免付。",
+      "action": "在 Mastercard Travel Pass 注册并核对当季回赠和实时场馆。",
+      "url": "https://www.hangseng.com/en-hk/personal/cards/products/world-mastercard/"
+    },
+    {
+      "id": "hang-car",
+      "products": [
+        "hang"
+      ],
+      "kind": "接送机",
+      "types": [
+        "transfer"
+      ],
+      "name": "指定机场礼宾车优惠价",
+      "terms": "累计合资格消费 HK$10,000 后可按每程 HK$250 预订 2 程；受指定范围和预约细则限制。",
+      "action": "先确认乘车城市和指定服务范围，再从恒生入口预约。",
+      "url": "https://www.hangseng.com/en-hk/personal/cards/products/world-mastercard/"
+    },
+    {
+      "id": "citi-pp",
+      "products": [
+        "citihk"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "Citi Prestige · Priority Pass",
+      "terms": "香港基本卡需凭邀请完成指定会籍注册；核对同行人规则。加选 Priority Pass 会籍仅表示另一个查找入口。",
+      "action": "在 Citi Mobile 查询邀请、在 Priority Pass 查场馆及收费；续卡后按条款更新。",
+      "url": "https://www.citibank.com.hk/chinese/credit-cards/tnc/"
+    },
+    {
+      "id": "citi-ppl",
+      "products": [
+        "citihk"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "Citi Prestige · 指定环亚贵宾厅",
+      "terms": "至 2026-12-31，基本卡本人每天最多 1 次指定环亚贵宾厅；香港国际机场须出示当日登机牌及卡。与 Priority Pass 是不同使用路径。",
+      "end": "2026-12-31",
+      "action": "按花旗指定场馆名单确认适用航站楼、行程和携伴收费。",
+      "url": "https://www.citibank.com.hk/english/credit-cards/tnc/"
+    },
+    {
+      "id": "hkcomm-air",
+      "products": [
+        "hkcomm"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "交通银行沃德机场贵宾服务",
+      "terms": "这款香港发卡产品公布每年 6 次；服务按具体机场，可以包括专用安检或协办值机。与银联 LoungeKey 方案分开确认。",
+      "action": "交银香港手机银行 → 信用卡 → 沃德机场贵宾厅，查场馆与预约。",
+      "url": "https://www.hk.bankcomm.com/hk/shtml/hk/cn/2005276/2005302/5005173/5005176/list.shtml?channelId=2005276"
+    },
+    {
+      "id": "hkcomm-rail",
+      "products": [
+        "hkcomm"
+      ],
+      "kind": "高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "name": "指定内地高铁站贵宾室",
+      "terms": "官网附件列主卡及附属卡本人不限次数；以下站点取自同一份附件。以离站方向和候车区为准。",
+      "places": [
+        "广州南",
+        "深圳北",
+        "长沙南",
+        "北京站",
+        "北京北",
+        "上海虹桥",
+        "天津站",
+        "天津西",
+        "万州北",
+        "沧州西",
+        "贵阳北",
+        "杭州东",
+        "凯里南",
+        "昆明站",
+        "廊坊站",
+        "乐山站",
+        "荔波站",
+        "南京南",
+        "青岛站",
+        "青岛北",
+        "苏州站",
+        "太原南",
+        "滕州东",
+        "枣庄站",
+        "淄博站",
+        "太子城站",
+        "张家口站",
+        "汉口",
+        "西安北",
+        "西安站"
+      ],
+      "action": "确认实际出发站和厅，出示发卡方要求的车票及凭证；检查名单有无更新。",
+      "url": "https://www.hk.bankcomm.com/hk/uploadhk/infos/202510/27/7043991/20251027103304_TC_%E9%99%84%E4%BB%B6%E4%BA%8C_%20%E7%84%A1%E9%99%90%E6%AC%A1%E5%85%8D%E8%B2%BB%E4%BA%AB%E7%94%A8%E9%AB%98%E9%90%B5%E7%AB%99%E8%B2%B4%E8%B3%93%E5%AE%A4%E5%9C%B0%E9%BB%9E.pdf"
+    },
+    {
+      "id": "up-lounge",
+      "products": [
+        "up",
+        "hkcomm"
+      ],
+      "kind": "机场／高铁贵宾厅",
+      "types": [
+        "flight",
+        "rail"
+      ],
+      "name": "港澳银联钻石 Prestige · LoungeKey",
+      "terms": "指定港澳发钻石 Prestige 主卡；活动期最多 10 次，限量并按同一额度池记录机场和高铁使用。不同于普通银联钻石。",
+      "start": "2026-05-22",
+      "end": "2026-12-31",
+      "action": "查主卡资格、凭证、站点及同伴收费；交银香港这款卡的附属卡不能据此推断有资格。",
+      "url": "https://premium.unionpayintl.com/hk/diamond/zh/prestige/airport-lounge-access.html"
+    },
+    {
+      "id": "pp-air",
+      "products": [
+        "pp"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "Priority Pass 机场网络",
+      "terms": "是否免费和同行者收费取决于发卡方或购买的会籍方案；场馆可能限时或暂停接待。若由信用卡赠送，不把这条会籍入口再算一份次数。",
+      "action": "打开 Priority Pass 查准确航站楼、收费和开放时间。",
+      "url": "https://www.prioritypass.com/airport-lounges"
+    },
+    {
+      "id": "dp-lounge",
+      "products": [
+        "dp"
+      ],
+      "kind": "机场／高铁贵宾厅",
+      "types": [
+        "flight",
+        "rail"
+      ],
+      "name": "龙腾合作场馆",
+      "terms": "单凭龙腾账户不能推断有免费资格；是否包含高铁、是否收费由绑定产品决定。与发卡行赠送的同一额度只算一份。",
+      "action": "在对应方案内同时查看服务网络和剩余凭证。",
+      "url": "https://www.dragonpass.com/faqs"
+    },
+    {
+      "id": "cmb-air",
+      "products": [
+        "cmb"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "招行合作机场贵宾登机服务",
+      "terms": "经典版产品页列每卡全年 6 次；每次可带 1 位嘉宾，嘉宾占同一卡额度。各机场服务及预约不同。",
+      "action": "按具体机场核对贵宾区、提前预约要求、同行人及实际余次。",
+      "url": "https://market.cmbchina.com/ccard/jdb01/"
+    },
+    {
+      "id": "boccn-air",
+      "products": [
+        "boccn"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "长城财富卡 · 境内外机场厅",
+      "terms": "官方申请页公布不限次境内外机场贵宾厅；具体场馆、本人资格和携伴按当期细则。",
+      "action": "向中国银行内地发卡渠道核对当期凭证、机场、航站楼及使用方式。",
+      "url": "https://apply.mcard.boc.cn/apply/mobile/index"
+    },
+    {
+      "id": "boccn-rail",
+      "products": [
+        "boccn"
+      ],
+      "kind": "高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "name": "长城财富卡 · 高铁贵宾厅",
+      "terms": "官方申请页列 6 次；具体期限、规则及站点按权益页。",
+      "action": "打开中国银行相应卡权益，核对出发站、剩余次数和是否预约。",
+      "url": "https://apply.mcard.boc.cn/apply/mobile/index"
+    },
+    {
+      "id": "icbc-travel",
+      "products": [
+        "icbc"
+      ],
+      "kind": "机场／高铁贵宾厅",
+      "types": [
+        "rail",
+        "flight"
+      ],
+      "name": "工行 2026 年指定高端卡贵宾厅",
+      "terms": "指定黑金或白金卡（排除简约及区域版）。机场和高铁共用额度：M7／M7+ 本人不限次，另有携伴安排；M6 8 人次，M5 6 人次，M4 3 人次，M2／M3 自 4 月 1 日起 2 人次；连续使用间隔至少按官方 24 小时规则。等级每月更新。",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "tierBy": "icbc",
+      "eligibility": {
+        "M2": "4 月起配置 2 人次",
+        "M3": "4 月起配置 2 人次",
+        "M4": "配置 3 人次",
+        "M5": "配置 6 人次",
+        "M6": "配置 8 人次",
+        "M7 / M7+": "本人不限次，携伴另看细则"
+      },
+      "action": "在工银 e 生活核对完整卡名、M 等级、近一次用厅时间、余次和站点；同一客户不累加。",
+      "url": "https://www.gx.icbc.com.cn/page/721852412095922221.html"
+    },
+    {
+      "id": "icbc-car",
+      "products": [
+        "icbc"
+      ],
+      "kind": "接送机／站",
+      "types": [
+        "transfer"
+      ],
+      "name": "工行 M5 起的境内接送机／站",
+      "terms": "指定高端卡且 M5 以上；M5 1 趟，M6 2 趟，M7／M7+ 3 趟（车型依等级）。至少提前 6 小时预约。",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "tierBy": "icbc",
+      "eligibility": {
+        "M5": "1 趟舒适型",
+        "M6": "2 趟舒适型",
+        "M7 / M7+": "3 趟（含 1 趟商务车型）"
+      },
+      "action": "工银 e 生活核对车型、预约时间、接送范围与余次。",
+      "url": "https://www.gx.icbc.com.cn/page/721852412095922221.html"
+    },
+    {
+      "id": "ccb-air",
+      "products": [
+        "ccb"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "2026 龙腾全球机场贵宾厅",
+      "terms": "有效激活的双标版持卡人本人每年 5 次；同机场同日限 1 次，不含免费携伴。",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "action": "建行 App → 信用卡 → 卡权益 → 高端礼遇。核对名单，使用当日打开动态码。",
+      "url": "https://creditcard.ccb.com/cn/creditcard/cards/20180710_1531211763.html"
+    },
+    {
+      "id": "ccb-car",
+      "products": [
+        "ccb"
+      ],
+      "kind": "接送机／站",
+      "types": [
+        "transfer"
+      ],
+      "name": "2026 境内机场／高铁礼宾车",
+      "terms": "激活的双标版主卡有 3 次境内单程；仅指定城市、范围与车型，不能当作普通滴滴券。",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "action": "建行 App 检查城市、接送地点、主卡资格、可约时段与费用。",
+      "url": "https://creditcard.ccb.com/cn/creditcard/cards/20180710_1531211763.html"
+    },
+    {
+      "id": "ccb-hotel",
+      "products": [
+        "ccb"
+      ],
+      "kind": "酒店优惠",
+      "types": [
+        "hotel"
+      ],
+      "name": "2026 高端酒店指定房晚",
+      "terms": "双标版有效主卡可按 398 或 998 元换指定酒店一间夜，视酒店名单与房态。",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "action": "到建行卡权益查价和有无房；与同一房型的公开价比较。",
+      "url": "https://creditcard.ccb.com/cn/creditcard/cards/20180710_1531211763.html"
+    },
+    {
+      "id": "abc-air",
+      "products": [
+        "abc"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "境内机场贵宾厅：次数和积分兑换",
+      "terms": "主卡及附属卡激活首刷两日后可享；官网列全年 6 次，以及 6 万积分兑换（全年限 3 次）。",
+      "action": "用农行掌银分别查免费与积分渠道、准确机场及预约。",
+      "url": "https://www.abchina.com/cn/CreditCard/cjwt/202610/t20261026_2690767.htm"
+    },
+    {
+      "id": "abc-rail",
+      "products": [
+        "abc"
+      ],
+      "kind": "高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "name": "5,000 积分兑高铁贵宾厅",
+      "terms": "仅激活主卡；每季度限兑 2 次，另需足额积分。",
+      "action": "核对积分、站点，并在农行掌银兑换凭证。",
+      "url": "https://www.abchina.com/cn/CreditCard/cjwt/202610/t20261026_2690767.htm"
+    },
+    {
+      "id": "abc-car",
+      "products": [
+        "abc"
+      ],
+      "kind": "接送机",
+      "types": [
+        "transfer"
+      ],
+      "name": "100,000 积分兑境内接送机",
+      "terms": "仅激活主卡；每季度最多兑 3 次，视城市、预约及库存。",
+      "action": "确认是机场接送且有积分，先核对费用与可约时段。",
+      "url": "https://www.abchina.com/cn/CreditCard/cjwt/202610/t20261026_2690767.htm"
+    },
+    {
+      "id": "citic",
+      "products": [
+        "citic"
+      ],
+      "kind": "机场／高铁贵宾厅",
+      "types": [
+        "flight",
+        "rail"
+      ],
+      "name": "白金卡出行礼遇入口",
+      "terms": "中信不同白金卡权益、消费要求、场馆和兑换方式可能不同；尚未录入该卡的完整产品版本。",
+      "level": "lead",
+      "action": "在动卡空间按完整卡名查看机场／高铁礼遇及电子凭证。",
+      "url": "https://creditcard.ecitic.com/platinum/dengji.html"
+    },
+    {
+      "id": "cgb-rail",
+      "products": [
+        "cgb"
+      ],
+      "kind": "高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "name": "达标后次月享广发冠名高铁厅",
+      "terms": "已停发；原卡在有效期内继续。自 2026-07-06 起适用公告中的旧卡保留规则；转卡后不再按此条。",
+      "start": "2026-07-06",
+      "action": "在发现精彩核对未转卡、上月达标和出发站冠名厅。本公告没有提供统一金额。",
+      "url": "https://m.cgbchina.com.cn/Info/27632574"
+    },
+    {
+      "id": "cgbplus-rail",
+      "products": [
+        "cgbplus"
+      ],
+      "kind": "高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "name": "冠名高铁厅及第三方高铁厅",
+      "terms": "原刚白卡有效期内保留冠名高铁厅、第三方厅 2 点／自然年；冠名厅与第三方厅分别查。",
+      "start": "2026-07-06",
+      "action": "在发现精彩核对未转卡、对应站点、使用扣点及余额。",
+      "url": "https://m.cgbchina.com.cn/Info/27632574"
+    },
+    {
+      "id": "cgbplus-air",
+      "products": [
+        "cgbplus"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "广发冠名机场贵宾厅",
+      "terms": "原刚白卡有效期内保留；非刚白的携程／去哪儿白金不自动享有。已转卡走新卡规则。",
+      "start": "2026-07-06",
+      "action": "发现精彩查机场冠名厅、登记与个人资格。",
+      "url": "https://m.cgbchina.com.cn/Info/27632574"
+    },
+    {
+      "id": "fliggy-travel",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "出行权益",
+      "types": [
+        "flight",
+        "rail",
+        "transfer"
+      ],
+      "name": "飞猪 F 会员出行权益入口",
+      "terms": "飞猪公开介绍有贵宾厅和接送机等出行场景；当前各 F 等级、机场或车站及兑换次数未逐一核实。",
+      "level": "lead",
+      "action": "飞猪 → 我的 → 会员/券包。看当前等级、相应车票/机票订单、场馆和是否需兑换。",
+      "url": "https://apps.apple.com/bf/app/id453691481",
+      "scope": "archived"
+    },
+    {
+      "id": "fliggy-hotel",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "酒店权益",
+      "types": [
+        "hotel"
+      ],
+      "name": "飞猪酒店礼遇与会籍互通",
+      "terms": "公开介绍列早餐、升房与品牌会籍互通等；须看会员等级、品牌和具体房价标签。",
+      "level": "lead",
+      "action": "在飞猪订单或目标酒店查会员价叠加及品牌绑定。",
+      "url": "https://open.fliggy.com/docs/doc.htm?articleId=107100&docType=1&treeId=228",
+      "scope": "archived"
+    },
+    {
+      "id": "ctrip-air",
+      "products": [
+        "ctrip"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "携程 · 机场贵宾厅",
+      "terms": "须通过携程预订适用机票并完成权益激活；在机票订单或会员权益页领取。只支持列入服务网络的机场／航站楼。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "level": "reference",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "scope": "travel",
+      "tierBy": "ctrip",
+      "eligibility": {
+        "钻石": "每权益年度标准1次",
+        "金钻": "每权益年度标准4次",
+        "黑钻": "每权益年度标准12次"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 0,
+        "铂金": 0,
+        "钻石": 1,
+        "金钻": 4,
+        "黑钻": 12
+      },
+      "referenceOnly": true,
+      "sourceIds": [
+        "c2026",
+        "fcheck"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-hotel",
+      "products": [
+        "ctrip"
+      ],
+      "kind": "酒店积分兑换",
+      "types": [
+        "hotel"
+      ],
+      "name": "指定携程酒店早餐、升级或延迟退房",
+      "terms": "仅携程标有对应积分兑换的酒店／订单；按页面积分、库存及条件。",
+      "channels": [
+        "携程"
+      ],
+      "action": "查对应房型标签和积分余额，确认可以兑换后再预订。",
+      "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+      "scope": "archived"
+    },
+    {
+      "id": "qunar-account",
+      "products": [
+        "qunar"
+      ],
+      "kind": "账户权益",
+      "types": [
+        "flight",
+        "rail",
+        "ride",
+        "transfer",
+        "hotel"
+      ],
+      "name": "去哪儿会员／券包核对",
+      "terms": "现有公开资料不足以核实所有等级及固定次数；活动券和广发联名卡权益各自归属。",
+      "level": "lead",
+      "action": "打开去哪儿个人中心查当前等级、优惠券及具体订单适用范围。",
+      "url": "https://travelnews.qunar.com/activity/outbound-flight"
+    },
+    {
+      "id": "qunar-flight",
+      "products": [
+        "qunar"
+      ],
+      "kind": "订票优惠活动",
+      "types": [
+        "flight"
+      ],
+      "name": "去哪儿出境机票限量券",
+      "terms": "领券活动 2026-07-13 至 12-31；只针对符合条件的出境（国际）机票。金额、库存、出票和用券窗口见原页面。不是已领的会员券。",
+      "channels": [
+        "去哪儿"
+      ],
+      "start": "2026-07-13",
+      "end": "2026-12-31",
+      "phase": "book",
+      "international": true,
+      "action": "订票前打开活动并比同航班含税总价；具体券可用范围以下单页为准。",
+      "url": "https://travelnews.qunar.com/activity/outbound-flight"
+    },
+    {
+      "id": "trip-air",
+      "products": [
+        "trip"
+      ],
+      "kind": "机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "name": "Trip.com Platinum 机场 VIP Lounge",
+      "terms": "须由自己的 Trip.com 账户订票且包含本人；近一年须有符合条件的已入住酒店订单、完成会员资料升级；另看航站楼名单和最晚预约时间。",
+      "channels": [
+        "Trip.com"
+      ],
+      "action": "在 Trip.com 的 My Rewards 检查已激活及余次，从本人机票订单加购/兑换。",
+      "url": "https://www.trip.com/customer/loyalty/?curr=SAR&locale=en-us"
+    },
+    {
+      "id": "taobao-link",
+      "products": [
+        "taobao"
+      ],
+      "kind": "会籍匹配",
+      "types": [],
+      "name": "淘宝等级关联飞猪会籍",
+      "terms": "官方发布时例子为淘宝黑钻匹配飞猪 F5；不代表所有等级可领，也不代表已绑定成功。",
+      "level": "lead",
+      "action": "查淘宝大会员当前等级及权益页；绑定成功后，在飞猪会员档案只录一次实际 F 等级。",
+      "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832",
+      "scope": "travel"
+    },
+    {
+      "id": "taobao-ride",
+      "products": [
+        "taobao"
+      ],
+      "kind": "打车券",
+      "types": [
+        "ride",
+        "transfer"
+      ],
+      "name": "淘宝大会员跨平台用车优惠线索",
+      "terms": "发布信息提及出行与打车权益；等级、发放方、券面、车型及城市需从当前账户核对。",
+      "level": "lead",
+      "action": "淘宝大会员权益页核对领取与实际核销渠道；不要默认适用于滴滴。",
+      "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832"
+    },
+    {
+      "id": "88vip-travel",
+      "products": [
+        "88vip"
+      ],
+      "kind": "旅行红包",
+      "types": [
+        "flight",
+        "rail",
+        "hotel",
+        "transfer"
+      ],
+      "name": "88VIP 的飞猪红包线索",
+      "terms": "与淘宝大会员等级是两套机制；官方发布曾列飞猪红包，当前是否发给本人、实际出行品类和有效期以券面为准。",
+      "level": "lead",
+      "action": "从 88VIP 权益页核对领取；在飞猪券包验证订单品类。会籍和红包分开处理。",
+      "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832"
+    },
+    {
+      "id": "didi-ride",
+      "products": [
+        "didi"
+      ],
+      "kind": "打车券",
+      "types": [
+        "ride",
+        "transfer"
+      ],
+      "name": "滴滴里程会员及券包",
+      "terms": "会员体系包含用车优惠，当前账户券的城市、车型、门槛、有效期和可叠加情况不能从会员名判断。",
+      "channels": [
+        "滴滴"
+      ],
+      "level": "lead",
+      "action": "在滴滴券包查看已领券；尽量核对同一车型结算价及实际起终点。",
+      "url": "https://www.didiglobal.com/news/newsDetail?id=1070&type=news"
+    },
+    {
+      "id": "mtr-seat",
+      "products": [],
+      "kind": "车票自带高铁贵宾室",
+      "types": [
+        "rail"
+      ],
+      "name": "港铁西九龙贵宾室",
+      "terms": "商务／优选一等／特等／一等座，从西九龙乘车离港可用；普通二等座不含此礼遇。",
+      "places": [
+        "香港西九龙"
+      ],
+      "seats": [
+        "商务",
+        "优选一等",
+        "特等",
+        "一等"
+      ],
+      "level": "ticket",
+      "action": "持合资格车票，经西九龙 B3 离港候车大堂前往。订票平台不改变车票座席规则。",
+      "url": "https://www.highspeed.mtr.com.hk/sc/services-facilities/station-facilities.html"
+    },
+    {
+      "id": "jd-shopping",
+      "products": [
+        "jdplus"
+      ],
+      "kind": "购物优惠",
+      "types": [
+        "shopping"
+      ],
+      "name": "京东 PLUS 会员商品优惠",
+      "terms": "京东帮助中心说明，正式 PLUS 会员购买标有专享立减的实物商品可享相应会员优惠；须核对商品标签与结算价。不是出行贵宾厅权益。",
+      "action": "京东 → PLUS 频道 → 查看会员价与本期权益。",
+      "url": "https://help.jd.com/user/issue/893-4451.html",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "jd-partner",
+      "products": [
+        "jdplus"
+      ],
+      "kind": "合作权益",
+      "types": [],
+      "name": "京东 PLUS 本期权益清单",
+      "terms": "正式和试用期权益按京东当前页面；现未核实到一套对所有 PLUS 用户适用的免费机场或高铁贵宾厅条款。",
+      "action": "打开自己的 PLUS 权益页查看合作权益，有具体券再加入个人记录。",
+      "url": "https://help.jd.com/user/issue/894-4289.html",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "meituan-hotel",
+      "products": [
+        "meituan"
+      ],
+      "kind": "酒店礼遇",
+      "types": [
+        "hotel"
+      ],
+      "name": "美团会员酒店礼遇",
+      "terms": "美团 2025 年一季度公告提及会员房型升级、早餐及延迟退房等。这里只确认存在此类机制，本期等级、房型与库存仍需核对。",
+      "action": "在美团目标酒店和房型页面查会员礼遇标签，不把所有房型视为适用。",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "meituan-coupon",
+      "products": [
+        "meituan"
+      ],
+      "kind": "餐饮购物优惠",
+      "types": [
+        "dining",
+        "shopping"
+      ],
+      "name": "美团会员神券及分类优惠",
+      "terms": "美团会员面向多业务场景；神券与等级附加礼遇需看用户当期页面、券种及具体商家。",
+      "action": "美团会员中心／红包卡券查看品类、门槛和店铺。",
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "amap-ride",
+      "products": [
+        "amap"
+      ],
+      "kind": "打车券",
+      "types": [
+        "ride",
+        "transfer"
+      ],
+      "name": "高德打车优惠与出行券",
+      "terms": "高德存在等级和权益体系；实际打车券按账户内券面。官方支付宝端活动示例仅适用于支付宝端高德打车，不能据此推断高德 App 通用。",
+      "action": "打开实际叫车入口的券包；看城市、车型和可用渠道。导航数字资产会员也不能直接当作打车会员。",
+      "url": "https://render.alipay.com/p/f/gz/gz.html",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "alipay-points",
+      "products": [
+        "alipay"
+      ],
+      "kind": "积分兑换",
+      "types": [
+        "shopping"
+      ],
+      "name": "支付宝会员积分与可兑换权益",
+      "terms": "官方帮助中心明确积分可兑换额外转账到卡或提现免费额度。其他旅行、购物权益须以本人会员页面为准，不能推断统一贵宾厅次数。",
+      "action": "支付宝 → 我的 → 支付宝会员／卡包，查看可兑换目录和已领券。",
+      "url": "https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=201602058557",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "wechat-coupons",
+      "products": [
+        "wechat"
+      ],
+      "kind": "支付优惠券",
+      "types": [
+        "shopping",
+        "dining"
+      ],
+      "name": "微信支付券与商家券",
+      "terms": "微信支付官方资料确认有支付券、商家券及卡包发券机制；具体券需按商户、支付银行卡与有效期判断，并非统一付费会员权益。",
+      "action": "微信卡包或付款页面查看优惠；银行赠券归原来源，勿与发卡行入口重复计数。",
+      "url": "https://pay.wechatpay.cn/doc/v3/merchant/4012064617",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "unionpayapp-coupon",
+      "products": [
+        "unionpayapp"
+      ],
+      "kind": "支付优惠券",
+      "types": [
+        "shopping",
+        "dining"
+      ],
+      "name": "云闪付商户优惠券",
+      "terms": "银联用户协议确认优惠券是商户提供的折扣或抵扣凭证；条件和使用以具体商家及券面为准。不是所有云闪付用户自带贵宾厅资格。",
+      "action": "云闪付查看本地优惠和本人券包，核对支付卡及商户。",
+      "url": "https://user.95516.com/pages/misc/newAgree.html",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "douyin-local",
+      "products": [
+        "douyin"
+      ],
+      "kind": "团购与代金券",
+      "types": [
+        "dining",
+        "hotel",
+        "shopping"
+      ],
+      "name": "抖音团购券与本地生活订单",
+      "terms": "抖音生活服务包含电子券交易。已购团购、平台优惠券、商家会员需分别记录；注意门店、预约、节假日及有效期。",
+      "action": "在抖音团购相关订单与券详情页核对适用门店和预约条件。",
+      "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/lifeservice-legal/c2b5e9bd-54d4-48ac-aa30-393f0af286cf.html",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "shangou-account",
+      "products": [
+        "shangou"
+      ],
+      "kind": "外卖红包",
+      "types": [
+        "dining",
+        "shopping"
+      ],
+      "name": "淘宝闪购账户红包与优惠入口",
+      "terms": "官方站点确认自 2025 年 12 月饿了么品牌更名淘宝闪购；此来源只核实品牌关系，当前会员名、红包额度和使用门槛未核实。",
+      "action": "到实际使用的淘宝闪购入口核对个人红包，原饿了么记录保留旧名供识别；不要与淘宝／88VIP 来源红包重复计数。",
+      "url": "https://talent.ele.me/",
+      "level": "lead",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "88vip-link",
+      "products": [
+        "88vip"
+      ],
+      "kind": "飞猪会籍联动",
+      "name": "淘宝 88VIP · 飞猪会籍联动",
+      "types": [],
+      "scope": "travel",
+      "level": "lead",
+      "terms": "官方历史展示有直通飞猪会员入口；当前能否领取、目标等级和绑定结果需在本人账户确认。",
+      "action": "打开本人会员权益页，核对资格和兑换；领取后再记录实际余量。",
+      "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "fliggy-rail",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "高铁贵宾厅",
+      "name": "飞猪 · 高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "scope": "travel",
+      "level": "reference",
+      "terms": "飞猪购买本人境内火车票，发车前5小时内兑换；F3不含此项标准资格。 兑换成本：1500里程／次。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "checked": "2026-11-29",
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F4": "本期共用4次；另付里程",
+        "F5": "本期共用10次；另付里程",
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": 0,
+        "F4": "shared",
+        "F5": "shared",
+        "F6": "shared"
+      },
+      "referenceOnly": true,
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "channels": [
+        "飞猪"
+      ],
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "fliggy-air",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "机场贵宾厅",
+      "name": "飞猪 · 机场贵宾厅",
+      "types": [
+        "flight"
+      ],
+      "scope": "travel",
+      "level": "reference",
+      "terms": "须有飞猪购买且包含会员本人的机票；出发前12小时兑换。准确航站楼、支持厅和双人扣次按兑换页。 兑换成本：单人900／双人2500里程。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "checked": "2026-11-29",
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F3": "本期共用2次；另付里程",
+        "F4": "本期共用4次；另付里程",
+        "F5": "本期共用10次；另付里程",
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": "shared",
+        "F4": "shared",
+        "F5": "shared",
+        "F6": "shared"
+      },
+      "referenceOnly": true,
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "channels": [
+        "飞猪"
+      ],
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "fliggy-security",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "机场快速安检",
+      "name": "飞猪 · 机场快速安检",
+      "types": [
+        "flight"
+      ],
+      "scope": "archived",
+      "level": "lead",
+      "terms": "查看指定机场的服务入口、开放时间及兑换要求；不等于所有机场都有，也不自动包含贵宾厅。",
+      "action": "打开本人会员权益页，核对资格和兑换；领取后再记录实际余量。",
+      "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "fliggy-transfer",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "接送机·舒适5座",
+      "name": "飞猪 · 接送机·舒适5座",
+      "types": [
+        "transfer"
+      ],
+      "scope": "travel",
+      "level": "reference",
+      "terms": "需飞猪本人机票；起飞前3天起可兑，最迟服务前半小时预约，公开范围8—70公里。 兑换成本：50里程／公里。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "checked": "2026-11-29",
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F3": "本期共用2次；另付里程",
+        "F4": "本期共用4次；另付里程",
+        "F5": "本期共用10次；另付里程",
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": "shared",
+        "F4": "shared",
+        "F5": "shared",
+        "F6": "shared"
+      },
+      "referenceOnly": true,
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "channels": [
+        "飞猪"
+      ],
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "fliggy-hotel-transfer",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "酒店接送抵扣券",
+      "name": "飞猪 · 酒店接送抵扣券",
+      "types": [
+        "hotel",
+        "ride",
+        "transfer"
+      ],
+      "scope": "travel",
+      "level": "reference",
+      "terms": "本人入住的境内酒店日历房，实付平均每晚≥500元；入住期间用，兑换后到次日24点有效。不是免费不限额专车。 兑换成本：1500里程兑最高50元抵扣。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "checked": "2026-11-29",
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F4": "本期共用4次；另付里程",
+        "F5": "本期共用10次；另付里程",
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": 0,
+        "F4": "shared",
+        "F5": "shared",
+        "F6": "shared"
+      },
+      "referenceOnly": true,
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "channels": [
+        "飞猪"
+      ],
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "fliggy-status",
+      "products": [
+        "fliggy"
+      ],
+      "kind": "酒店品牌会籍匹配",
+      "name": "飞猪 · 酒店品牌会籍匹配",
+      "types": [
+        "hotel"
+      ],
+      "scope": "archived",
+      "level": "lead",
+      "terms": "按参与品牌绑定，核对会员等级、领取期限、保级或入住任务；匹配不代表所有房型都送早餐。",
+      "action": "打开本人会员权益页，核对资格和兑换；领取后再记录实际余量。",
+      "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "fliggy-transfer7",
+      "products": [
+        "fliggy"
+      ],
+      "scope": "travel",
+      "kind": "接送机·商务7座",
+      "name": "飞猪 · 接送机·商务7座",
+      "types": [
+        "transfer"
+      ],
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F4": "本期共用4次；另付里程",
+        "F5": "本期共用10次；另付里程",
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": 0,
+        "F4": "shared",
+        "F5": "shared",
+        "F6": "shared"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "F4及以上；需飞猪本人机票，预约与距离条件同接送机，附加费看订单。 兑换成本：100里程／公里。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "飞猪"
+      ],
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "fliggy-rail-vip",
+      "products": [
+        "fliggy"
+      ],
+      "scope": "travel",
+      "kind": "高铁VIP进出站礼宾",
+      "name": "飞猪 · 高铁VIP进出站礼宾",
+      "types": [
+        "rail"
+      ],
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F5": "本期共用10次；另付里程",
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": 0,
+        "F4": 0,
+        "F5": "shared",
+        "F6": "shared"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "可服务1—4人，7天内行程可约；上午10点前服务需至少前一天预约。此项是站内迎送礼宾，不是到车站的网约车。 兑换成本：3000里程／人。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "checked": "2026-11-29",
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "fliggy-airport-vip",
+      "products": [
+        "fliggy"
+      ],
+      "scope": "travel",
+      "kind": "机场要客通",
+      "name": "飞猪 · 机场要客通",
+      "types": [
+        "flight"
+      ],
+      "tierBy": "fliggy",
+      "eligibility": {
+        "F6": "本期共用14次；另付里程"
+      },
+      "referenceAllowance": {
+        "F1": 0,
+        "F2": 0,
+        "F3": 0,
+        "F4": 0,
+        "F5": 0,
+        "F6": "shared"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "F6专享，1—3人，5天内行程可约；具体机场网络、随行人数扣次及服务内容看预约页。 兑换成本：20000里程／人。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。",
+      "action": "飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "sourceIds": [
+        "f2026",
+        "fcheck"
+      ],
+      "checked": "2026-11-29",
+      "start": "2026-04-28",
+      "end": "2027-03-31",
+      "sharedReferencePool": "fliggy-f-travel"
+    },
+    {
+      "id": "ctrip-rail",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "高铁贵宾厅",
+      "name": "携程 · 高铁贵宾厅",
+      "types": [
+        "rail"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "黄金": "每权益年度标准1次",
+        "铂金": "每权益年度标准1次",
+        "钻石": "每权益年度标准2次",
+        "金钻": "每权益年度标准6次",
+        "黑钻": "每权益年度标准12次"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 1,
+        "铂金": 1,
+        "钻石": 2,
+        "金钻": 6,
+        "黑钻": 12
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "本人携程火车票、实名认证及权益激活；历史规则还要求近2个自然年有合格已离店酒店订单。先在兑换页检查是否激活和本站是否支持。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "crail",
+        "fcheck"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-security",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "机场快速安检",
+      "name": "携程 · 机场快速安检",
+      "types": [
+        "flight"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "钻石": "每权益年度标准2次",
+        "金钻": "每权益年度标准6次",
+        "黑钻": "不限次（仍受订单与库存限制）"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 0,
+        "铂金": 0,
+        "钻石": 2,
+        "金钻": 6,
+        "黑钻": "unlimited"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "携程适用机票订单，选择有服务的出发机场及航站楼；快速安检与机场休息室分开计次。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "fcheck"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-breakfast",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "酒店免费早餐",
+      "name": "携程 · 酒店免费早餐",
+      "types": [
+        "hotel"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "黄金": "每权益年度标准1次",
+        "铂金": "每权益年度标准2次",
+        "钻石": "每权益年度标准4次",
+        "金钻": "不限次（仍受订单与库存限制）",
+        "黑钻": "不限次（仍受订单与库存限制）"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 1,
+        "铂金": 2,
+        "钻石": 4,
+        "金钻": "unlimited",
+        "黑钻": "unlimited"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。次数、早餐份数与住宿晚数分别核对。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "chotel"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-upgrade",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "酒店房型升级",
+      "name": "携程 · 酒店房型升级",
+      "types": [
+        "hotel"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "黄金": "每权益年度标准1次",
+        "铂金": "每权益年度标准2次",
+        "钻石": "每权益年度标准4次",
+        "金钻": "不限次（仍受订单与库存限制）",
+        "黑钻": "不限次（仍受订单与库存限制）"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 1,
+        "铂金": 2,
+        "钻石": 4,
+        "金钻": "unlimited",
+        "黑钻": "unlimited"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。不是保证升级到套房。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "chotel"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-checkout",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "酒店延迟退房",
+      "name": "携程 · 酒店延迟退房",
+      "types": [
+        "hotel"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "白银": "每权益年度标准1次",
+        "黄金": "每权益年度标准1次",
+        "铂金": "每权益年度标准2次",
+        "钻石": "每权益年度标准4次",
+        "金钻": "不限次（仍受订单与库存限制）",
+        "黑钻": "不限次（仍受订单与库存限制）"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 1,
+        "黄金": 1,
+        "铂金": 2,
+        "钻石": 4,
+        "金钻": "unlimited",
+        "黑钻": "unlimited"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。具体延迟到几点看该房型条款。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "chotel"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-cancel",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "酒店免费取消权益",
+      "name": "携程 · 酒店免费取消权益",
+      "types": [
+        "hotel"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "白银": "每权益年度标准1次",
+        "黄金": "每权益年度标准1次",
+        "铂金": "每权益年度标准2次",
+        "钻石": "每权益年度标准4次",
+        "金钻": "不限次（仍受订单与库存限制）",
+        "黑钻": "不限次（仍受订单与库存限制）"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 1,
+        "黄金": 1,
+        "铂金": 2,
+        "钻石": 4,
+        "金钻": "unlimited",
+        "黑钻": "unlimited"
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。与不可取消订单的无理由／无忧退订服务分开，不承诺所有订单随时全额退款。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "chotel"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-lounge",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "酒店行政酒廊",
+      "name": "携程 · 酒店行政酒廊",
+      "types": [
+        "hotel"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "金钻": "每权益年度标准4次",
+        "黑钻": "每权益年度标准8次"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 0,
+        "铂金": 0,
+        "钻石": 0,
+        "金钻": 4,
+        "黑钻": 8
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。酒廊可兑库存可能很少，次数不保证每次都订得到。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026",
+        "chotel",
+        "cblack"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    },
+    {
+      "id": "ctrip-car-upgrade",
+      "products": [
+        "ctrip"
+      ],
+      "scope": "travel",
+      "kind": "接送机车型升级",
+      "name": "携程 · 接送机车型升级",
+      "types": [
+        "transfer"
+      ],
+      "tierBy": "ctrip",
+      "eligibility": {
+        "钻石": "每权益年度标准2次",
+        "金钻": "每权益年度标准4次",
+        "黑钻": "次数尚缺完整条款"
+      },
+      "referenceAllowance": {
+        "普通": 0,
+        "白银": 0,
+        "黄金": 0,
+        "铂金": 0,
+        "钻石": 2,
+        "金钻": 4,
+        "黑钻": null
+      },
+      "level": "reference",
+      "referenceOnly": true,
+      "terms": "在携程境内接送机的适用订单选择升级车型；这是车型升级，车费仍需支付。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。",
+      "action": "携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "sourceIds": [
+        "c2026"
+      ],
+      "checked": "2026-11-29",
+      "channels": [
+        "携程"
+      ]
+    }
+  ],
+  "notYet": [
+    "未做到发卡行所有卡种、所有实名券、所有临时促销；未覆盖卡种可手动录入已在原 App 查明的权益。",
+    "飞猪、携程中国版、去哪儿、淘宝：公开规则和账户专属权益不同；现行完整等级与各级数量待原 App 核对。",
+    "未确认的航空公司私有休息室、航站楼动态可用性、卡组织与发卡行可能共用的额度、携伴细则和现场满额由原平台确认。",
+    "生活平台入口新增核查于 2026-11-23；只确认公开机制或入口，不代表已核实所有会员版本、个人券包及贵宾厅场馆。"
+  ],
+  "platformProfiles": {
+    "jdplus": {
+      "title": "京东 PLUS",
+      "badge": "京",
+      "color": "#b63339",
+      "tint": "#fff0f0",
+      "hint": "出行权益待补录",
+      "major": [
+        [
+          "商品专享立减",
+          "正式 PLUS 购买带专享立减标识的实物商品时享受对应优惠，以结算价为准。"
+        ],
+        [
+          "自营免基础运费",
+          "适用自营商品；配送区域、附加费用及具体订单规则在京东结算页核对。"
+        ],
+        [
+          "自营退换货运费权益",
+          "符合自营售后范围的退换货按 PLUS 规则承担返回运费；取件、寄回方式和地区限制按售后页面。"
+        ],
+        [
+          "专属客服",
+          "可从京东客服入口查看会员专属服务；实际渠道与验证要求按页面。"
+        ],
+        [
+          "生活服务包／合作权益（按版本）",
+          "本期可兑换的生活或合作权益按本人 PLUS 版本与账户页面；不是所有会员固定赠送相同项目。"
+        ]
+      ],
+      "url": "https://help.jd.com/user/issue/893-4451.html",
+      "checked": "2026-11-25",
+      "majorDetails": [
+        {
+          "title": "商品专享立减",
+          "condition": "正式 PLUS 购买带专享立减标识的实物商品时享受对应优惠，以结算价为准。",
+          "url": "https://help.jd.com/user/issue/893-4451.html"
+        },
+        {
+          "title": "自营免基础运费",
+          "condition": "适用自营商品；配送区域、附加费用及具体订单规则在京东结算页核对。",
+          "url": "https://wqs.jd.com/my/vipplus_rights.shtml"
+        },
+        {
+          "title": "自营退换货运费权益",
+          "condition": "符合自营售后范围的退换货按 PLUS 规则承担返回运费；取件、寄回方式和地区限制按售后页面。",
+          "url": "https://help.jd.com/user/issue/131-496.html"
+        },
+        {
+          "title": "专属客服",
+          "condition": "可从京东客服入口查看会员专属服务；实际渠道与验证要求按页面。",
+          "url": "https://wqs.jd.com/my/vipplus_service.shtml"
+        },
+        {
+          "title": "生活服务包／合作权益（按版本）",
+          "condition": "本期可兑换的生活或合作权益按本人 PLUS 版本与账户页面；不是所有会员固定赠送相同项目。",
+          "url": "https://help.jd.com/user/issue/965-4551.html"
+        }
+      ],
+      "travelMajor": [],
+      "travelNotice": "暂未核实到通用于 PLUS 会员的出行权益。账户中如有酒店、用车等具体券，可单独补录。"
+    },
+    "taobao": {
+      "title": "淘宝大会员",
+      "badge": "淘",
+      "color": "#bc4c15",
+      "tint": "#fff0e6",
+      "hint": "会籍匹配、出行用车",
+      "major": [
+        [
+          "等级购物券",
+          "看当前会员等级与领取条件"
+        ],
+        [
+          "飞猪会籍匹配",
+          "发布示例为黑钻直通 F5，先核对绑定"
+        ]
+      ],
+      "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "飞猪会籍匹配",
+          "condition": "官方 2025 年发布例子为淘宝黑钻直通飞猪 F5；不代表每位 88VIP 或每个淘宝等级都能领。",
+          "types": [],
+          "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832",
+          "status": "历史机制 · 本期待核实",
+          "sourceDate": "2025-08-06"
+        },
+        {
+          "title": "出行打车礼遇",
+          "condition": "按淘宝大会员当前等级领取，需确认发券方、城市、车型、门槛和核销入口。",
+          "types": [
+            "ride",
+            "transfer"
+          ],
+          "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832",
+          "status": "公开类别 · 券面待核实",
+          "sourceDate": "2025-08-06"
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。",
+      "travelChecked": "2026-11-26"
+    },
+    "88vip": {
+      "title": "淘宝 88VIP",
+      "badge": "88",
+      "color": "#825a20",
+      "tint": "#fff5df",
+      "hint": "旅行红包、会籍联动",
+      "major": [
+        [
+          "会员购物优惠",
+          "购物、生活等版本按本人页面"
+        ],
+        [
+          "旅行红包",
+          "飞猪红包先领再看品类和期限"
+        ]
+      ],
+      "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "飞猪旅行红包",
+          "condition": "先在 88VIP 领取，再查飞猪券包的适用品类、门槛和有效期；不默认机票、酒店都能抵扣。",
+          "types": [
+            "flight",
+            "rail",
+            "hotel",
+            "transfer"
+          ],
+          "url": "https://www.alibabagroup.com/zh-HK/document-1889827556354424832",
+          "status": "公开类别 · 券面待核实",
+          "sourceDate": "2025-08-06"
+        },
+        {
+          "title": "飞猪会籍联动",
+          "condition": "官方历史展示有直通飞猪会员入口；当前能否领取、目标等级和绑定结果需在本人账户确认。",
+          "types": [],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史机制 · 本期待核实",
+          "sourceDate": "2025-10"
+        }
+      ],
+      "travelNotice": "会籍联动成功后，添加实际飞猪等级即可继续整理。88VIP 与飞猪入口不额外增加一份贵宾厅次数。",
+      "travelChecked": "2026-11-26"
+    },
+    "meituan": {
+      "title": "美团",
+      "badge": "美",
+      "color": "#896815",
+      "tint": "#fff5ce",
+      "hint": "吃饭与酒店",
+      "major": [
+        [
+          "神券及会员优惠",
+          "按券种、商家和门槛"
+        ],
+        [
+          "酒店礼遇",
+          "部分房型早餐、升级或延迟退房"
+        ]
+      ],
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "酒店礼遇",
+          "condition": "美团 2025 年一季度公告提及会员房型升级、早餐及延迟退房等。这里只确认存在此类机制，本期等级、房型与库存仍需核对。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf",
+          "status": "条件待核实",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "fliggy": {
+      "title": "飞猪",
+      "badge": "飞",
+      "color": "#9a6514",
+      "tint": "#fff4cd",
+      "hint": "按F等级看共用次数",
+      "major": [
+        [
+          "高铁／机场贵宾厅",
+          "先看等级、余次、里程和本站能否兑换"
+        ],
+        [
+          "接送机与酒店礼遇",
+          "看本期 F 等级、里程和兑换页"
+        ]
+      ],
+      "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "高铁贵宾厅",
+          "condition": "先查当前 F 等级是否可兑换，再确认出发站、本人车票、可用时段及余次或里程。",
+          "types": [
+            "rail"
+          ],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史公开类别 · 本期待核实",
+          "sourceDate": "2025-10"
+        },
+        {
+          "title": "机场贵宾厅",
+          "condition": "按出发机场及航站楼核对；会员等级、机票订单、兑换条件与携伴规则需查当期页面。",
+          "types": [
+            "flight"
+          ],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史公开类别 · 本期待核实",
+          "sourceDate": "2025-10"
+        },
+        {
+          "title": "机场快速安检",
+          "condition": "查看指定机场的服务入口、开放时间及兑换要求；不等于所有机场都有，也不自动包含贵宾厅。",
+          "types": [
+            "flight"
+          ],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史公开类别 · 本期待核实",
+          "sourceDate": "2025-10"
+        },
+        {
+          "title": "接送机",
+          "condition": "确认可兑换城市、车型、服务里程、预约时限及超程费；不是默认免费不限次。",
+          "types": [
+            "transfer"
+          ],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史公开类别 · 本期待核实",
+          "sourceDate": "2025-10"
+        },
+        {
+          "title": "酒店接送服务",
+          "condition": "核对所订酒店、接送范围、预约方式和兑换条件，不等同于通用打车券。",
+          "types": [
+            "hotel",
+            "transfer"
+          ],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史公开类别 · 本期待核实",
+          "sourceDate": "2025-10"
+        },
+        {
+          "title": "酒店品牌会籍匹配",
+          "condition": "按参与品牌绑定，核对会员等级、领取期限、保级或入住任务；匹配不代表所有房型都送早餐。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4",
+          "status": "历史公开类别 · 本期待核实",
+          "sourceDate": "2025-10"
+        }
+      ],
+      "travelNotice": "F出行使用2026-05定稿公开报道，并与08月次数资料对照；非11月原App条款直读。早期预告2/3/6/8次已剔除。",
+      "travelChecked": "2026-11-29",
+      "tierBenefits": {
+        "tiers": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6"
+        ],
+        "sourceIds": [
+          "f2026",
+          "fcheck",
+          "fpreview",
+          "fbasic"
+        ],
+        "evidenceNote": "F出行使用2026-05定稿公开报道，并与08月次数资料对照；非11月原App条款直读。早期预告2/3/6/8次已剔除。",
+        "pool": {
+          "id": "fliggy-f-travel",
+          "title": "F出行本期共用额度",
+          "allowance": {
+            "F1": 0,
+            "F2": 0,
+            "F3": 2,
+            "F4": 4,
+            "F5": 10,
+            "F6": 14
+          },
+          "start": "2026-04-28",
+          "end": "2027-03-31",
+          "note": "下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。"
+        },
+        "benefits": [
+          {
+            "id": "air",
+            "title": "机场贵宾厅",
+            "types": [
+              "flight"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": "shared",
+              "F4": "shared",
+              "F5": "shared",
+              "F6": "shared"
+            },
+            "cost": "单人900／双人2500里程",
+            "condition": "须有飞猪购买且包含会员本人的机票；出发前12小时兑换。准确航站楼、支持厅和双人扣次按兑换页。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          },
+          {
+            "id": "rail",
+            "title": "高铁贵宾厅",
+            "types": [
+              "rail"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": 0,
+              "F4": "shared",
+              "F5": "shared",
+              "F6": "shared"
+            },
+            "cost": "1500里程／次",
+            "condition": "飞猪购买本人境内火车票，发车前5小时内兑换；F3不含此项标准资格。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          },
+          {
+            "id": "transfer",
+            "title": "接送机·舒适5座",
+            "types": [
+              "transfer"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": "shared",
+              "F4": "shared",
+              "F5": "shared",
+              "F6": "shared"
+            },
+            "cost": "50里程／公里",
+            "condition": "需飞猪本人机票；起飞前3天起可兑，最迟服务前半小时预约，公开范围8—70公里。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          },
+          {
+            "id": "transfer7",
+            "title": "接送机·商务7座",
+            "types": [
+              "transfer"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": 0,
+              "F4": "shared",
+              "F5": "shared",
+              "F6": "shared"
+            },
+            "cost": "100里程／公里",
+            "condition": "F4及以上；需飞猪本人机票，预约与距离条件同接送机，附加费看订单。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          },
+          {
+            "id": "hotel-transfer",
+            "title": "酒店接送抵扣券",
+            "types": [
+              "hotel"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": 0,
+              "F4": "shared",
+              "F5": "shared",
+              "F6": "shared"
+            },
+            "cost": "1500里程兑最高50元抵扣",
+            "condition": "本人入住的境内酒店日历房，实付平均每晚≥500元；入住期间用，兑换后到次日24点有效。不是免费不限额专车。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          },
+          {
+            "id": "rail-vip",
+            "title": "高铁VIP进出站礼宾",
+            "types": [
+              "rail"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": 0,
+              "F4": 0,
+              "F5": "shared",
+              "F6": "shared"
+            },
+            "cost": "3000里程／人",
+            "condition": "可服务1—4人，7天内行程可约；上午10点前服务需至少前一天预约。此项是站内迎送礼宾，不是到车站的网约车。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          },
+          {
+            "id": "airport-vip",
+            "title": "机场要客通",
+            "types": [
+              "flight"
+            ],
+            "allowance": {
+              "F1": 0,
+              "F2": 0,
+              "F3": 0,
+              "F4": 0,
+              "F5": 0,
+              "F6": "shared"
+            },
+            "cost": "20000里程／人",
+            "condition": "F6专享，1—3人，5天内行程可约；具体机场网络、随行人数扣次及服务内容看预约页。",
+            "sourceIds": [
+              "f2026",
+              "fcheck"
+            ],
+            "evidence": "2026公开对照",
+            "pool": "fliggy-f-travel",
+            "period": "本期共用",
+            "periodStart": "2026-04-28",
+            "periodEnd": "2027-03-31"
+          }
+        ],
+        "otherBenefits": [
+          {
+            "title": "酒店延迟退房、早餐、升房",
+            "condition": "历史类别：F2起有延迟退房，F3起有早餐／升房；2026统一固定次数未取得现行条款，不填成无限次，也不从F出行扣次。查有对应标签的房型。",
+            "sourceIds": [
+              "fbasic"
+            ]
+          },
+          {
+            "title": "酒店品牌会籍联动",
+            "condition": "匹配、挑战与酒店权益属于不同规则。需要先绑定具体品牌，再按目标会籍和订房渠道判断；不推断所有F5都自带酒店免费早餐。",
+            "sourceIds": [
+              "fbasic"
+            ]
+          }
+        ]
+      },
+      "travelPending": []
+    },
+    "ctrip": {
+      "title": "携程",
+      "badge": "程",
+      "color": "#2164a2",
+      "tint": "#eaf3ff",
+      "hint": "按等级看贵宾厅和酒店次数",
+      "major": [
+        [
+          "贵宾厅等出行权益",
+          "查看中国版账户和订单，不套国际版次数"
+        ],
+        [
+          "酒店积分兑换",
+          "指定酒店可兑早餐、升级、延迟退房等"
+        ]
+      ],
+      "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "酒店早餐（积分兑换）",
+          "condition": "仅限标有「积分兑换」的国内酒店；确认早餐人数、日期、所需积分和库存。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+          "status": "公开机制 · 需兑换",
+          "sourceDate": ""
+        },
+        {
+          "title": "房型升级（积分兑换）",
+          "condition": "在符合条件的酒店／房型页面兑换；不是所有会员或所有订单自动升级。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+          "status": "公开机制 · 需兑换",
+          "sourceDate": ""
+        },
+        {
+          "title": "延迟退房（积分兑换）",
+          "condition": "核对酒店标签、兑换积分及允许延迟到几点，预约成功后再安排返程。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+          "status": "公开机制 · 需兑换",
+          "sourceDate": ""
+        },
+        {
+          "title": "免费取消／首晚房费（积分兑换）",
+          "condition": "官方列入指定酒店积分权益；以目标订单兑换页的范围和条件为准。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+          "status": "公开机制 · 需兑换",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "钻石／金钻按2026-07公开权益表，并与08月出行次数资料对照；黄金／铂金及白银酒店数值主要来自2024—2025资料，仅作历史参考。黑钻交通有2026对照，酒廊8次有11月反馈。均非账号实时剩余。",
+      "travelPending": [],
+      "travelChecked": "2026-11-29",
+      "tierBenefits": {
+        "tiers": [
+          "普通",
+          "白银",
+          "黄金",
+          "铂金",
+          "钻石",
+          "金钻",
+          "黑钻"
+        ],
+        "sourceIds": [
+          "c2026",
+          "chotel",
+          "crail",
+          "cblack",
+          "cpoints",
+          "fcheck"
+        ],
+        "evidenceNote": "钻石／金钻按2026-07公开权益表，并与08月出行次数资料对照；黄金／铂金及白银酒店数值主要来自2024—2025资料，仅作历史参考。黑钻交通有2026对照，酒廊8次有11月反馈。均非账号实时剩余。",
+        "benefits": [
+          {
+            "id": "air",
+            "title": "机场贵宾厅",
+            "types": [
+              "flight"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 0,
+              "铂金": 0,
+              "钻石": 1,
+              "金钻": 4,
+              "黑钻": 12
+            },
+            "condition": "须通过携程预订适用机票并完成权益激活；在机票订单或会员权益页领取。只支持列入服务网络的机场／航站楼。",
+            "sourceIds": [
+              "c2026",
+              "fcheck"
+            ],
+            "evidence": "2026出行次数对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "rail",
+            "title": "高铁贵宾厅",
+            "types": [
+              "rail"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 1,
+              "铂金": 1,
+              "钻石": 2,
+              "金钻": 6,
+              "黑钻": 12
+            },
+            "condition": "本人携程火车票、实名认证及权益激活；历史规则还要求近2个自然年有合格已离店酒店订单。先在兑换页检查是否激活和本站是否支持。",
+            "sourceIds": [
+              "c2026",
+              "crail",
+              "fcheck"
+            ],
+            "evidence": "2026高等级＋历史低等级对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "security",
+            "title": "机场快速安检",
+            "types": [
+              "flight"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 0,
+              "铂金": 0,
+              "钻石": 2,
+              "金钻": 6,
+              "黑钻": "unlimited"
+            },
+            "condition": "携程适用机票订单，选择有服务的出发机场及航站楼；快速安检与机场休息室分开计次。",
+            "sourceIds": [
+              "c2026",
+              "fcheck"
+            ],
+            "evidence": "2026出行次数对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "breakfast",
+            "title": "酒店免费早餐",
+            "types": [
+              "hotel"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 1,
+              "铂金": 2,
+              "钻石": 4,
+              "金钻": "unlimited",
+              "黑钻": "unlimited"
+            },
+            "condition": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。次数、早餐份数与住宿晚数分别核对。",
+            "sourceIds": [
+              "c2026",
+              "chotel"
+            ],
+            "evidence": "按来源日期对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "upgrade",
+            "title": "酒店房型升级",
+            "types": [
+              "hotel"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 1,
+              "铂金": 2,
+              "钻石": 4,
+              "金钻": "unlimited",
+              "黑钻": "unlimited"
+            },
+            "condition": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。不是保证升级到套房。",
+            "sourceIds": [
+              "c2026",
+              "chotel"
+            ],
+            "evidence": "按来源日期对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "checkout",
+            "title": "酒店延迟退房",
+            "types": [
+              "hotel"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 1,
+              "黄金": 1,
+              "铂金": 2,
+              "钻石": 4,
+              "金钻": "unlimited",
+              "黑钻": "unlimited"
+            },
+            "condition": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。具体延迟到几点看该房型条款。",
+            "sourceIds": [
+              "c2026",
+              "chotel"
+            ],
+            "evidence": "按来源日期对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "cancel",
+            "title": "酒店免费取消权益",
+            "types": [
+              "hotel"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 1,
+              "黄金": 1,
+              "铂金": 2,
+              "钻石": 4,
+              "金钻": "unlimited",
+              "黑钻": "unlimited"
+            },
+            "condition": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。与不可取消订单的无理由／无忧退订服务分开，不承诺所有订单随时全额退款。",
+            "sourceIds": [
+              "c2026",
+              "chotel"
+            ],
+            "evidence": "按来源日期对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "lounge",
+            "title": "酒店行政酒廊",
+            "types": [
+              "hotel"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 0,
+              "铂金": 0,
+              "钻石": 0,
+              "金钻": 4,
+              "黑钻": 8
+            },
+            "condition": "仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。酒廊可兑库存可能很少，次数不保证每次都订得到。",
+            "sourceIds": [
+              "c2026",
+              "chotel",
+              "cblack"
+            ],
+            "evidence": "按来源日期对照",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          },
+          {
+            "id": "car-upgrade",
+            "title": "接送机车型升级",
+            "types": [
+              "transfer"
+            ],
+            "allowance": {
+              "普通": 0,
+              "白银": 0,
+              "黄金": 0,
+              "铂金": 0,
+              "钻石": 2,
+              "金钻": 4,
+              "黑钻": null
+            },
+            "condition": "在携程境内接送机的适用订单选择升级车型；这是车型升级，车费仍需支付。",
+            "sourceIds": [
+              "c2026"
+            ],
+            "evidence": "钻石／金钻2026表；黑钻次数缺口",
+            "period": "每权益年度",
+            "periodNote": "公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"
+          }
+        ],
+        "otherBenefits": [
+          {
+            "title": "积分兑换酒店礼遇（另行付积分）",
+            "condition": "官方积分页列早餐、升级、延迟退房、免费取消及首晚房费兑换。它和上面的等级赠送分开，所需积分与库存逐单显示，不累加成免费赠送次数。",
+            "sourceIds": [
+              "cpoints"
+            ]
+          }
+        ]
+      }
+    },
+    "didi": {
+      "title": "滴滴",
+      "badge": "滴",
+      "color": "#b16116",
+      "tint": "#fff1e2",
+      "hint": "打车券",
+      "major": [
+        [
+          "会员与账户优惠券",
+          "看城市、车型和门槛"
+        ],
+        [
+          "合作会员兑换",
+          "本期兑换与绑定按个人页面"
+        ]
+      ],
+      "url": "https://www.didiglobal.com/news/newsDetail?id=1070&type=news",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "打车券",
+          "condition": "会员体系包含用车优惠，当前账户券的城市、车型、门槛、有效期和可叠加情况不能从会员名判断。",
+          "types": [
+            "ride",
+            "transfer"
+          ],
+          "url": "https://www.didiglobal.com/news/newsDetail?id=1070&type=news",
+          "status": "条件待核实",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "amap": {
+      "title": "高德",
+      "badge": "高",
+      "color": "#326ab0",
+      "tint": "#eaf1ff",
+      "hint": "打车与出行",
+      "major": [
+        [
+          "打车券与活动",
+          "分清高德 App 和小程序使用渠道"
+        ],
+        [
+          "会员类型",
+          "导航数字权益不等于打车优惠"
+        ]
+      ],
+      "url": "https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20241224113338259/20241224113338259.html",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "打车券",
+          "condition": "高德存在等级和权益体系；实际打车券按账户内券面。官方支付宝端活动示例仅适用于支付宝端高德打车，不能据此推断高德 App 通用。",
+          "types": [
+            "ride",
+            "transfer"
+          ],
+          "url": "https://render.alipay.com/p/f/gz/gz.html",
+          "status": "条件待核实",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "alipay": {
+      "title": "支付宝",
+      "badge": "支",
+      "color": "#216bb0",
+      "tint": "#e6f4ff",
+      "hint": "会员积分与券包",
+      "major": [
+        [
+          "积分兑换",
+          "先看自己的可兑换目录"
+        ],
+        [
+          "红包与优惠券",
+          "以账户卡包和实际支付条件为准"
+        ]
+      ],
+      "url": "https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=201602058557",
+      "checked": "2026-11-23",
+      "travelMajor": [],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "wechat": {
+      "title": "微信支付",
+      "badge": "微",
+      "color": "#26734c",
+      "tint": "#e7f7ee",
+      "hint": "支付优惠券",
+      "major": [
+        [
+          "支付券／商家券",
+          "核对商户、银行卡与有效期"
+        ],
+        [
+          "银行赠送的券",
+          "与发卡行来源合并，避免多算"
+        ]
+      ],
+      "url": "https://pay.wechatpay.cn/doc/v3/merchant/4012064617",
+      "checked": "2026-11-23",
+      "travelMajor": [],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "unionpayapp": {
+      "title": "云闪付",
+      "badge": "云",
+      "color": "#a43639",
+      "tint": "#fff0f0",
+      "hint": "银行卡支付优惠",
+      "major": [
+        [
+          "商户折扣与抵扣券",
+          "核对地区、商家和支付卡"
+        ],
+        [
+          "银行卡关联活动",
+          "领取不等于已使用，额度按券面"
+        ]
+      ],
+      "url": "https://user.95516.com/pages/misc/newAgree.html",
+      "checked": "2026-11-23",
+      "travelMajor": [],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "qunar": {
+      "title": "去哪儿",
+      "badge": "去",
+      "color": "#187b87",
+      "tint": "#e7f7fa",
+      "hint": "旅行券包",
+      "major": [
+        [
+          "账户旅行券",
+          "按订单、领取与券面核对"
+        ],
+        [
+          "出境机票活动",
+          "公开活动可参与不代表已经领到"
+        ]
+      ],
+      "url": "https://travelnews.qunar.com/activity/outbound-flight",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "账户权益",
+          "condition": "现有公开资料不足以核实所有等级及固定次数；活动券和广发联名卡权益各自归属。",
+          "types": [
+            "flight",
+            "rail",
+            "ride",
+            "transfer",
+            "hotel"
+          ],
+          "url": "https://travelnews.qunar.com/activity/outbound-flight",
+          "status": "条件待核实",
+          "sourceDate": ""
+        },
+        {
+          "title": "订票优惠活动",
+          "condition": "领券活动 2026-07-13 至 12-31；只针对符合条件的出境（国际）机票。金额、库存、出票和用券窗口见原页面。不是已领的会员券。",
+          "types": [
+            "flight"
+          ],
+          "url": "https://travelnews.qunar.com/activity/outbound-flight",
+          "status": "按条款核对",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "douyin": {
+      "title": "抖音",
+      "badge": "抖",
+      "color": "#38354e",
+      "tint": "#f0eef6",
+      "hint": "团购与生活服务",
+      "major": [
+        [
+          "已购团购／代金券",
+          "看店铺、预约与有效期"
+        ],
+        [
+          "平台券或商家会员",
+          "各自核对，不能当作通用会员"
+        ]
+      ],
+      "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/lifeservice-legal/c2b5e9bd-54d4-48ac-aa30-393f0af286cf.html",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "酒店团购住宿券",
+          "condition": "只记录已购酒店住宿券；核对酒店、可约日期、节假日限制、预约方式及有效期。餐饮团购不进入出行总览。",
+          "types": [
+            "hotel"
+          ],
+          "url": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/lifeservice-legal/c2b5e9bd-54d4-48ac-aa30-393f0af286cf.html",
+          "status": "具体券待核实",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "shangou": {
+      "title": "淘宝闪购",
+      "badge": "闪",
+      "color": "#b55019",
+      "tint": "#fff0e4",
+      "hint": "原饿了么",
+      "major": [
+        [
+          "账户红包和活动",
+          "在实际下单入口核对"
+        ],
+        [
+          "会员联动",
+          "同一张红包不因入口不同算两份"
+        ]
+      ],
+      "url": "https://talent.ele.me/",
+      "checked": "2026-11-23",
+      "travelMajor": [],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    },
+    "trip": {
+      "title": "Trip.com",
+      "badge": "T",
+      "color": "#2a5bba",
+      "tint": "#edf2ff",
+      "hint": "国际版旅行会员",
+      "major": [
+        [
+          "Platinum 机场厅",
+          "本人平台订单、会员激活、余次和航站楼均需符合"
+        ],
+        [
+          "与携程中国版分开",
+          "国际版规则不自动适用于国内账户"
+        ]
+      ],
+      "url": "https://www.trip.com/customer/loyalty/?curr=SAR&locale=en-us",
+      "checked": "2026-11-23",
+      "travelMajor": [
+        {
+          "title": "机场贵宾厅",
+          "condition": "须由自己的 Trip.com 账户订票且包含本人；近一年须有符合条件的已入住酒店订单、完成会员资料升级；另看航站楼名单和最晚预约时间。",
+          "types": [
+            "flight"
+          ],
+          "url": "https://www.trip.com/customer/loyalty/?curr=SAR&locale=en-us",
+          "status": "按条款核对",
+          "sourceDate": ""
+        }
+      ],
+      "travelNotice": "仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"
+    }
+  },
+  "platformChecked": "2026-11-23",
+  "productUpdates": {
+    "jdplus": "2026-11-25"
+  },
+  "travelChecked": "2026-11-26",
+  "tierEvidence": {
+    "f2026": {
+      "title": "飞猪 F 出行定稿资料与兑换说明",
+      "date": "2026-05-11",
+      "url": "https://www.xinfinite.net/t/topic/19406",
+      "quality": "2026公开报道，非平台现行条款直读"
+    },
+    "fcheck": {
+      "title": "2026-08 贵宾厅次数交叉对照",
+      "date": "2026-08-15",
+      "url": "https://post.smzdm.com/p/apq6non2/",
+      "quality": "社区交叉对照，未独立证实全部条件"
+    },
+    "fpreview": {
+      "title": "飞猪早期预告截图（已被定稿次数替代）",
+      "date": "2026-05-01",
+      "url": "https://media1.xinfinite.net/original/3X/9/5/95daca492185b9e1f5b2d90d69e54fdaff53c3d2.jpeg",
+      "quality": "App预告截图；2/3/6/8不沿用"
+    },
+    "fbasic": {
+      "title": "飞猪六级会员体系发布报道",
+      "date": "2024-04-19",
+      "url": "https://static.nfnews.com/content/202404/19/c8801964.html?enterColumnId=0",
+      "quality": "历史类别依据；不提供2026酒店固定次数"
+    },
+    "c2026": {
+      "title": "2026年携程钻石／金钻权益对照表",
+      "date": "2026-07-02",
+      "url": "https://www.sohu.com/a/1044782442_120417866",
+      "image": "https://q0.itc.cn/images01/20260702/80052250b7e748b2ab332d74fb534a00.jpeg",
+      "quality": "已逐项查看2026公开配图，非当前账号读取"
+    },
+    "chotel": {
+      "title": "国信证券会员专题：App酒店权益表8",
+      "date": "2024-11-24",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202411241641043312_1.pdf",
+      "quality": "历史App对照；黄金／铂金等需补现行条款"
+    },
+    "crail": {
+      "title": "高铁厅各等级及激活条件对照",
+      "date": "2025-04-03",
+      "url": "https://post.smzdm.com/p/az7x3730/",
+      "quality": "公开App说明转录；激活与票务条件要看兑换页"
+    },
+    "cblack": {
+      "title": "2026黑钻用户行政酒廊8次使用反馈",
+      "date": "2026-11-13",
+      "url": "https://post.smzdm.com/p/apqr6k7w/",
+      "quality": "近期用户反馈，只佐证酒廊额度，不能保证库存"
+    },
+    "cpoints": {
+      "title": "携程官方积分说明",
+      "date": "未标发布日；2026-11-29访问",
+      "url": "https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html",
+      "quality": "官方公开页；积分兑换不等于等级赠送"
+    }
+  },
+  "tierChecked": "2026-11-29"
+}

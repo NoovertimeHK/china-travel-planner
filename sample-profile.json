@@ -1,0 +1,92 @@
+{
+  "schema": "travel-perks-profile-v2",
+  "state": {
+    "holdings": [
+      "hsbc",
+      "fliggy",
+      "88vip"
+    ],
+    "tiers": {
+      "fliggy": "F5"
+    },
+    "manual": [
+      {
+        "id": "import-credit%7C%E6%B5%8B%E8%AF%95%E9%93%B6%E8%A1%8C%E5%8D%A1%7C%E7%A4%BA%E4%BE%8B%E8%B4%B5%E5%AE%BE%E5%8E%85%E4%BD%99%E9%A2%9D%7C%E6%B5%8B%E8%AF%95%E5%85%B1%E4%BA%AB%E6%B1%A0",
+        "manual": true,
+        "section": "credit",
+        "source": "测试银行卡",
+        "name": "示例贵宾厅余额",
+        "kind": "航班",
+        "types": [
+          "flight"
+        ],
+        "end": "2026-12-31",
+        "terms": "请按原券面核对门槛与车型",
+        "action": "到本人账户和具体订单核对。"
+      },
+      {
+        "id": "import-platform%7C%E6%B5%8B%E8%AF%95%E5%90%88%E4%BD%9C%E5%85%A5%E5%8F%A3%7C%E5%90%8C%E4%B8%80%E7%A4%BA%E4%BE%8B%E5%87%AD%E8%AF%81%7C%E6%B5%8B%E8%AF%95%E5%85%B1%E4%BA%AB%E6%B1%A0",
+        "manual": true,
+        "section": "platform",
+        "source": "测试合作入口",
+        "name": "同一示例凭证",
+        "kind": "航班",
+        "types": [
+          "flight"
+        ],
+        "end": "2026-12-31",
+        "terms": "请按原券面核对门槛与车型",
+        "action": "到本人账户和具体订单核对。"
+      },
+      {
+        "id": "import-platform%7C%E6%B5%8B%E8%AF%95%E6%89%93%E8%BD%A6%E5%B9%B3%E5%8F%B0%7C%E7%A4%BA%E4%BE%8B%E6%89%93%E8%BD%A6%E5%88%B8%7C%E6%B5%8B%E8%AF%95%E6%89%93%E8%BD%A6%E5%88%B8%E6%B1%A0",
+        "manual": true,
+        "section": "platform",
+        "source": "测试打车平台",
+        "name": "示例打车券",
+        "kind": "市内打车",
+        "types": [
+          "ride"
+        ],
+        "end": "2026-12-31",
+        "terms": "满40元",
+        "action": "到本人账户和具体订单核对。",
+        "places": [
+          "广州"
+        ],
+        "channels": [
+          "滴滴"
+        ]
+      }
+    ],
+    "wallet": {
+      "import-credit%7C%E6%B5%8B%E8%AF%95%E9%93%B6%E8%A1%8C%E5%8D%A1%7C%E7%A4%BA%E4%BE%8B%E8%B4%B5%E5%AE%BE%E5%8E%85%E4%BD%99%E9%A2%9D%7C%E6%B5%8B%E8%AF%95%E5%85%B1%E4%BA%AB%E6%B1%A0": {
+        "status": "confirmed",
+        "remaining": 3,
+        "unit": "次",
+        "end": "2026-12-31",
+        "pool": "测试共享池",
+        "checked": "2026-11-22"
+      },
+      "import-platform%7C%E6%B5%8B%E8%AF%95%E5%90%88%E4%BD%9C%E5%85%A5%E5%8F%A3%7C%E5%90%8C%E4%B8%80%E7%A4%BA%E4%BE%8B%E5%87%AD%E8%AF%81%7C%E6%B5%8B%E8%AF%95%E5%85%B1%E4%BA%AB%E6%B1%A0": {
+        "status": "confirmed",
+        "remaining": 3,
+        "unit": "次",
+        "end": "2026-12-31",
+        "pool": "测试共享池",
+        "checked": "2026-11-22"
+      },
+      "import-platform%7C%E6%B5%8B%E8%AF%95%E6%89%93%E8%BD%A6%E5%B9%B3%E5%8F%B0%7C%E7%A4%BA%E4%BE%8B%E6%89%93%E8%BD%A6%E5%88%B8%7C%E6%B5%8B%E8%AF%95%E6%89%93%E8%BD%A6%E5%88%B8%E6%B1%A0": {
+        "status": "confirmed",
+        "remaining": 2,
+        "unit": "张",
+        "end": "2026-12-31",
+        "pool": "测试打车券池",
+        "checked": "2026-11-22"
+      }
+    },
+    "legs": [],
+    "routeText": "",
+    "demo": true
+  }
+}

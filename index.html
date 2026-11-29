@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><title>我的权益 · 出行助手</title>
+<style>
+:root{font-family:system-ui,"Microsoft YaHei UI",sans-serif;color:#18382f;background:#f5f7f8;line-height:1.65;--muted:#64736f;--line:#dfe7e4;--accent:#126653}*{box-sizing:border-box}body{margin:0}a{color:var(--accent)}button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid #cedcd5;border-radius:10px;background:#fff;color:inherit;padding:9px 14px}button.primary{background:var(--accent);color:#fff;border:0;font-weight:650;padding:14px 26px}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #45a285;outline-offset:3px}[hidden]{display:none!important}header,main,footer{max-width:980px;margin:auto;padding:22px}header{display:flex;justify-content:space-between;align-items:center}header strong{font-size:1.05rem}header small,.muted,small{color:var(--muted)}.intro{padding:12px 0 18px}.intro h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.25;letter-spacing:-.04em;margin:0 0 12px}.intro p{margin:0;color:var(--muted)}.steps{display:flex;gap:12px;font-size:.9rem;margin:18px 0 0;color:var(--muted)}.steps span{padding:4px 9px;background:#edf3ef;border-radius:8px}section{background:#fff;border:1px solid var(--line);border-radius:18px;margin:0 0 18px;padding:24px}h2{font-size:1.2rem;margin:0 0 5px}h3{font-size:1rem;margin:0 0 5px}p{margin:7px 0}label>span{display:block;font-size:.9rem;font-weight:600;margin:0 0 5px}textarea,input[type=text],input[type=date],input[type=search],input[type=number],select{border:1px solid #cad8d1;border-radius:9px;background:#fff;color:inherit;padding:10px;width:100%;min-width:0}select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#597067 50%),linear-gradient(135deg,#597067 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;padding-right:28px}textarea{resize:vertical;min-height:78px}#routeText{font-size:1.05rem;background:#f8fbf9;min-height:82px}.fields,.grid,.holdings{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.fields{margin:12px 0}.journey-line{display:grid;grid-template-columns:1fr 180px;gap:14px;margin-top:18px;align-items:end}.tabs{display:flex;gap:6px;padding:4px;background:#f0f4f2;border-radius:12px;margin:16px 0 12px;width:fit-content}.tabs button{border:0;background:transparent;min-width:140px}.tabs button[aria-pressed=true]{background:white;color:var(--accent);font-weight:700;box-shadow:0 1px 4px #173e341a}.platforms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.platform-tile{display:flex;align-items:center;gap:10px;text-align:left;min-height:78px;padding:12px;border-radius:12px;position:relative}.platform-tile.selected{background:#eef7f2;border-color:#2e8c6c;box-shadow:0 0 0 1px #2e8c6c}.brand{flex:0 0 35px;width:35px;height:35px;display:grid;place-items:center;border-radius:11px;font-weight:750;background:var(--brand-bg,#e9f1ed);color:var(--brand-ink,#24614d)}.platform-tile strong{display:block;font-size:.95rem}.platform-tile small{font-size:.8rem;display:block}.tick{margin-left:auto;font-size:.9rem;color:var(--accent)}.choice{display:flex;gap:8px;align-items:baseline;padding:7px 0}.choice span{font-weight:400}.choice input{flex:0 0 auto}.panel{border:1px solid var(--line);border-radius:12px;padding:14px}.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.match-action{margin-top:20px}.match-action small{font-size:.9rem}.pill{font-size:.82rem;display:inline-block;padding:2px 8px;border-radius:7px;background:#edf3ef;margin:0 0 5px}.pill.check{background:#fff2d7;color:#7d5315}.pill.yes{background:#dff2e6;color:#12623c}.pill.no{background:#fae9e6;color:#853c30}.pill.offer{background:#e8effa;color:#365884}.rule,.leg,.benefit-card{border:1px solid var(--line);border-radius:12px;padding:15px;margin-top:10px;overflow-wrap:anywhere}.rule p{font-size:.93rem}.leg{background:#f8fbf9}.leg>.actions{justify-content:space-between}.rule{background:white}.num{display:inline-block;background:#e8f1eb;border-radius:8px;padding:1px 7px;margin-right:5px}.metrics{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.metric{min-width:120px;padding:12px 16px;border-radius:12px;background:#eef6f1}.metric strong{font-size:1.4rem;display:block}.metric small{display:block;font-size:.85rem}.notice{padding:9px 12px;background:#f2f6f3;border-radius:9px;font-size:.9rem;margin:10px 0}.split-heading{margin:15px 0 7px;font-size:1rem}.major-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.major-list ul{padding-left:21px;margin:5px 0}.major-list li{padding:2px 0}.major-list small{font-size:.85rem}details{margin-top:12px}summary{cursor:pointer;color:#45645a;font-size:.93rem}details>p,details>ul{font-size:.92rem}.space{margin-top:12px}.advanced{background:#f4f7f5;border:1px solid var(--line);border-radius:14px;padding:16px}.advanced details{border-top:1px solid var(--line);padding-top:10px}.advanced details:first-of-type{border-top:0}.wallet-edit{padding:10px;border-radius:9px;background:#f4f8f5}.table-wrap{overflow:auto}.bulk-preview{max-height:300px;overflow:auto}table{border-collapse:collapse;min-width:650px;width:100%;font-size:.9rem}td,th{text-align:left;border-bottom:1px solid var(--line);padding:9px}.danger{color:#8b3831}.list-empty{color:var(--muted);padding:12px 0}.save-menu{display:inline-block;margin:0}.save-menu>summary{font-size:.85rem}.save-menu .actions{padding:10px}.empty-state{text-align:center;padding:26px 12px;color:var(--muted)}.station-choices{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.station-choices button{background:#fff}.all-products{margin-top:12px}.all-products .platforms{margin-top:10px}
+@media(max-width:680px){header,main,footer{padding:16px}.intro h1{font-size:2rem}section{padding:18px}.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-line{grid-template-columns:1fr}.major-list{grid-template-columns:1fr}.tabs{width:100%}.tabs button{flex:1;min-width:0}.primary{width:100%}.steps{gap:6px;font-size:.8rem}.steps span{padding:4px 6px}}
+.member-entry{display:flex;align-items:end;gap:10px;margin:15px 0 6px}.member-entry label{flex:1}.member-entry input{font-size:1.1rem;min-height:50px;background:#f8fbf9}.member-entry button{min-height:50px;white-space:nowrap}.lookup-preview:empty{display:none}.lookup-preview{border:1px solid #bfdccc;background:#f3faf6;border-radius:12px;padding:15px;margin-top:12px}.lookup-preview h3{font-size:1.05rem}.lookup-preview ul{padding-left:22px;margin:8px 0}.lookup-preview li{padding:3px 0}.lookup-label{font-size:.85rem;color:#3c755c}.continue-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.stage-heading{font-size:.8rem;font-weight:650;color:#608071;letter-spacing:.12em;margin-bottom:5px}.preview-options{display:flex;gap:8px;flex-wrap:wrap}.input-feedback{min-height:1.4em;color:#45645a;font-size:.9rem}.saved-member{padding:4px 8px;font-size:.85rem;background:#eef5f0;border-radius:6px}.benefit-card header{padding:0;gap:8px;align-items:start}.benefit-card header h3{margin:0}.benefit-card .remove-membership{border:0;background:transparent;color:#697b72;font-size:.8rem;padding:3px 0}.journey-header{display:flex;justify-content:space-between;gap:10px;align-items:center}.section-caption{font-size:.9rem;color:#61766b}
+@media(max-width:680px){.member-entry{align-items:stretch;flex-direction:column}.member-entry button{width:100%}.continue-row .primary{width:100%}}
+.membership-preview-card header{padding:0;max-width:none;margin:0}.membership-preview-card ul{margin-bottom:0}.lookup-preview hr{border:0;border-top:1px solid #d4e6db;margin:16px 0}.continue-row{margin:0 0 22px}.member-entry .primary{flex:0 0 auto}
+.summary-tier{display:block;margin:12px 0;max-width:280px}.summary-tier span{font-size:.85rem}.quota-highlight{border-radius:10px;background:#edf6f0;padding:12px;margin:10px 0}.quota-highlight strong{font-size:1.3rem;color:#126653}.tier-matrix{font-size:.8rem;min-width:760px}.tier-matrix td,.tier-matrix th{min-width:78px;white-space:normal;padding:8px}.tier-matrix thead{background:#eef5f0}.major-list{align-items:start}
+</style></head><body>
+<header><strong>我的权益 · 出行助手</strong><details class="save-menu"><summary>保存与设置</summary><p id="saveStatus" role="status">自动保存</p><div class="actions"><button id="retrySave" hidden>重试保存</button><button id="exportProfile">导出备份</button><button id="demo">试一下广州示例</button><button id="clear" class="danger">清空我的记录</button><a href="/admin" id="adminLink" hidden>管理后台</a></div></details></header>
+<main>
+<div class="intro"><h1>先看看，你有哪些出行权益。</h1><p>把已有的会员和卡放进来，整理好总览后，再看去哪儿能用。</p><div class="steps"><span>添加已有会员和卡</span><span>汇总出行权益</span><span>按行程筛选</span></div></div>
+<section aria-labelledby="holding-title"><div class="stage-heading">先录入</div><h2 id="holding-title">你已经有哪些会员或卡？</h2><p class="muted">输入名称，立即查看权益；可以一次添加多个。</p>
+<form id="membershipForm" class="member-entry"><label><span>会员或信用卡名称</span><input id="membershipInput" type="text" autocomplete="off" maxlength="700" aria-controls="membershipPreview" aria-describedby="membershipHelp" placeholder="比如：淘宝88VIP、飞猪 F5、携程钻石"></label><button type="submit" id="addMembership" class="primary">加入我的权益</button></form>
+<small id="membershipHelp">输入后立即展开主要出行权益；多个名称用逗号分开，等级不知道也可先添加。</small><p id="membershipStatus" class="input-feedback" role="status"></p><div id="membershipPreview" class="lookup-preview" hidden></div>
+<details id="productPicker"><summary>也可以从常见平台和信用卡中点选</summary><div class="tabs" aria-label="权益来源"><button id="platformTab" aria-pressed="true">平台会员</button><button id="creditTab" aria-pressed="false">信用卡</button></div>
+<div id="products"></div><div id="tiers" class="fields"></div>
+</details><p id="selectionCount" class="section-caption">还没有添加</p></section>
+<section aria-labelledby="inventory-title"><div class="stage-heading">再看总览</div><h2 id="inventory-title">我的出行权益总览</h2><p class="muted">先汇总贵宾厅、接送用车、酒店礼遇和旅行券，再按行程筛选。项目与可用次数分开显示。</p><div id="walletSummary"></div><div id="majorBenefits" class="major-list"></div>
+<details><summary>查看我的详细权益和余量</summary><p id="inventoryMeta" class="muted"></p><div id="inventory"></div></details><details><summary>看看其他平台的主要权益</summary><div id="allMajorBenefits" class="major-list"></div></details></section>
+<div class="continue-row"><button id="continueToJourney" class="primary" disabled>权益整理好了，看看去哪儿能用</button><small id="journeyGateHint">先添加一个会员或一张卡，就能继续。</small></div>
+<div id="journeyArea" hidden>
+<section aria-labelledby="route-title"><div class="stage-heading">最后按行程筛选</div><div class="journey-header"><h2 id="route-title">这次去哪儿？</h2><button id="backToWallet">返回权益总览</button></div><p class="muted">从你已保存的权益里，找出这次用得上的。</p><div class="journey-line"><label><span>你的行程</span><textarea id="routeText" placeholder="比如：坐高铁从广州到贵阳"></textarea></label><label><span>出发日期</span><input type="date" id="tripDate"></label></div><div class="match-action actions"><button id="parse" class="primary">筛选这趟能用的权益</button><small id="routeMessage" role="status"></small></div></section>
+<section aria-labelledby="result-title"><h2 id="result-title">这趟行程能用什么</h2><div id="legs"><p class="empty-state">在全部权益中，按这段行程筛选。</p></div><button id="add" hidden>手动加一段</button></section>
+</div>
+<details class="advanced"><summary>更多录入方式与设置</summary><p class="muted">平时只需点选会员；有很多记录时，再用这里。</p>
+<details><summary>批量录入已有的卡和会员</summary><p>每行一项，可填「名称 | 等级」。</p><div class="grid"><label><span>信用卡（含合作网络会籍）</span><textarea id="bulkCredit" placeholder="EveryMile&#10;icbc | M5"></textarea></label><label><span>网络平台会员</span><textarea id="bulkPlatform" placeholder="飞猪 | F5&#10;京东PLUS"></textarea></label></div><div class="actions space"><button id="previewProducts">预览识别结果</button><button id="commitProducts" disabled>确认批量加入</button><small id="productImportStatus" role="status"></small></div><div id="productPreview" class="bulk-preview"></div></details>
+<details><summary>批量录入已核对的具体权益</summary><p>每行用 | 或制表符分隔。</p><p class="notice">信用卡/平台 | 来源 | 权益名 | 高铁/航班/打车/接送/住宿 | 剩余数量 | 次/张/点/晚 | 到期日 | 共用记录名 | 核对日 | 城市（可空） | 核销平台（可空） | 条件（可空）</p><textarea id="bulkBenefits" aria-label="批量权益明细" placeholder="平台 | 滴滴 | 快车券 | 打车 | 2 | 张 | 2026-12-31 | 我的快车券 | 2026-11-23 | 广州 | 滴滴 | 满40元"></textarea><div class="actions space"><button id="previewBenefits">预览权益</button><button id="commitBenefits" disabled>确认全部加入</button><small id="benefitImportStatus" role="status"></small></div><div id="benefitPreview" class="bulk-preview"></div></details>
+<details><summary>添加一项未收录的权益</summary><form id="manual"><div class="fields"><label><span>来源</span><input name="source" type="text" required maxlength="40" placeholder="如滴滴、某张卡"></label><label><span>归属部分</span><select name="section"><option value="platform">网络平台</option><option value="credit">信用卡</option></select></label><label><span>权益名称</span><input name="name" type="text" required maxlength="60"></label><label><span>类别</span><select id="manualType" name="type" required></select></label><label><span>适用城市或出发站</span><input name="place" type="text" maxlength="40"></label><label><span>核销平台</span><select id="manualChannel" name="channel"></select></label><label><span>开始日（如已知）</span><input name="start" type="date"></label><label><span>到期日（如已知）</span><input name="end" type="date"></label><label><span>门槛或其他条件</span><input name="terms" type="text" maxlength="150"></label></div><button type="submit">加入我的权益</button><small id="manualMessage" role="status"></small></form></details>
+<details><summary>恢复以前导出的档案</summary><label><span>选择 JSON 备份</span><input id="restoreProfile" type="file" accept=".json,application/json"></label><small id="restoreStatus" role="status"></small></details>
+<details><summary>搜索完整卡名或平台</summary><label><span>搜索</span><input id="search" type="search" placeholder="例如：EveryMile、广发、飞猪"></label></details>
+<details><summary>规则来源与历史目录</summary><p id="scope"></p><ul id="gaps"></ul><div id="catalog"></div><p id="storageNote">个人记录自动保存在当前浏览器；启动本机后台时，同步保存到这台电脑。没有自动读取原平台账户。</p></details></details>
+</main><footer><small>公开权益供你查找，个人资格和具体场馆以原平台为准。</small></footer>
+<script id="rule-data" type="application/json">{"checked":"2026-11-17","scope":"香港及中国内地高频跨城出行；银联钻石 Prestige 规则另含澳门。收录的是已定位到公开来源的代表卡种和平台，不是发卡行全量产品表或账户实时券包。","products":[["hsbc","香港信用卡","汇丰 EveryMile"],["boc","香港信用卡","中银香港 Cheers Visa Infinite / Signature"],["amex","香港信用卡","美国运通 Explorer"],["amexplat","香港信用卡","美国运通白金卡（The Platinum Card）"],["sc","香港信用卡","渣打国泰 Mastercard · 优先理财"],["hang","香港信用卡","恒生优越理财 World Mastercard"],["citihk","香港信用卡","花旗香港 Citi Prestige"],["hkcomm","香港信用卡","交银香港 锦绣中华银联双币钻石 Prestige"],["up","卡组织与会籍","港澳发银联钻石 Prestige 主卡"],["pp","卡组织与会籍","Priority Pass 会籍"],["dp","卡组织与会籍","龙腾出行 / DragonPass 会籍"],["cmb","内地信用卡","招商银行 经典版白金信用卡"],["boccn","内地信用卡","中国银行 长城财富信用卡（Mastercard）"],["icbc","内地信用卡","工商银行 黑金／符合条件的白金信用卡"],["ccb","内地信用卡","建设银行 龙卡尊享白金（双标版）"],["abc","内地信用卡","农业银行 KIMI 联名高端白金信用卡"],["citic","内地信用卡","中信银行 白金信用卡（具体版本待核）"],["cgb","内地信用卡","广发 携程白金／去哪儿白金（非刚白）"],["cgbplus","内地信用卡","广发 携程联名白金（刚白）"],["fliggy","旅行与生活会员","飞猪 F 会员"],["ctrip","旅行与生活会员","携程中国版会员"],["qunar","旅行与生活会员","去哪儿会员"],["trip","旅行与生活会员","Trip.com 国际版 · Platinum"],["taobao","旅行与生活会员","淘宝大会员"],["88vip","旅行与生活会员","淘宝 88VIP"],["didi","旅行与生活会员","滴滴里程会员"],["jdplus","旅行与生活会员","京东 PLUS 会员"],["meituan","旅行与生活会员","美团会员"],["amap","旅行与生活会员","高德地图／打车"],["alipay","旅行与生活会员","支付宝会员"],["wechat","旅行与生活会员","微信支付券包"],["unionpayapp","旅行与生活会员","云闪付券包"],["douyin","旅行与生活会员","抖音生活服务"],["shangou","旅行与生活会员","淘宝闪购（原饿了么）"]],"rules":[{"id":"hsbc-air","products":["hsbc"],"kind":"机场贵宾厅","types":["flight"],"name":"环亚机场贵宾厅／指定机场餐饮","terms":"推广期共 6 次；每次使用后 60 个自然日内需达 HK$4,000 合资格签账。未达标可能收费。机场餐饮与厅属于同一池。","action":"先看汇丰本期资格、剩余次数与环亚名单；确认航站楼，并为用后签账设提醒。","url":"https://www.hsbc.com.hk/credit-cards/products/everymile/"},{"id":"boc-air","products":["boc"],"kind":"机场贵宾厅","types":["flight"],"name":"指定环亚机场贵宾厅","terms":"2026 年第 3、4 季度分别计算；合资格签账达 HK$15,000 后，主卡获发 2 次。该批次发出后至 2027-06-30 有效。","start":"2026-07-01","end":"2027-06-30","action":"在中银渠道确认实际发放及扣次；查终端和可携伴安排。","url":"https://www.bochk.com/dam/boccreditcard/cheers_TnC_EN.pdf?client_id=1977648528.1691063694"},{"id":"amex-air","products":["amex"],"kind":"机场贵宾厅","types":["flight"],"name":"环亚机场贵宾厅／指定机场餐饮","terms":"自 2026 起，主卡每历年 3 次、每位附属卡 1 次；账户合资格消费达 HK$30,000 后，分别增至 8 次和 2 次。机场指定餐饮与厅共用额度。","start":"2026-01-01","action":"查这张卡的剩余次数和指定厅；别把主卡与附属卡上限混算。","url":"https://www.americanexpress.com/content/dam/amex/hk/en/staticassets/pdf/Force_Notification.pdf"},{"id":"amex-plat","products":["amexplat"],"kind":"机场贵宾厅","types":["flight"],"name":"Global Lounge Collection","terms":"不同合作网络的注册、本人入场规则和携伴费用不同；卡名须与香港 The Platinum Card 一致。","action":"按机场、航站楼及网络查询，核查需不需要先登记 Priority Pass。","url":"https://www.americanexpress.com/en-hk/travel/lounges/the-platinum-card/terms"},{"id":"sc-cx","products":["sc"],"kind":"机场贵宾厅","types":["flight"],"name":"指定国泰商务贵宾室","terms":"优先理财版本每个信用卡会员年度 4 次可共享礼遇；乘坐国泰营销或运营的航班前才可用。普通国泰 Mastercard 不适用本条。","cathay":true,"action":"核对国泰营销／承运资格、礼券持有人、可接待厅及有效期。","url":"https://www.sc.com/hk/zh/credit-cards/cathay/"},{"id":"hang-air","products":["hang"],"kind":"机场贵宾厅","types":["flight"],"name":"DragonPass 贵宾厅签账回赠","terms":"官网列达标后每年最多 8 次回赠；季内合格消费 HK$10,000／20,000／30,000／40,000 对应 1／2／3／4 次示例。为回赠机制，不能当场免付。","action":"在 Mastercard Travel Pass 注册并核对当季回赠和实时场馆。","url":"https://www.hangseng.com/en-hk/personal/cards/products/world-mastercard/"},{"id":"hang-car","products":["hang"],"kind":"接送机","types":["transfer"],"name":"指定机场礼宾车优惠价","terms":"累计合资格消费 HK$10,000 后可按每程 HK$250 预订 2 程；受指定范围和预约细则限制。","action":"先确认乘车城市和指定服务范围，再从恒生入口预约。","url":"https://www.hangseng.com/en-hk/personal/cards/products/world-mastercard/"},{"id":"citi-pp","products":["citihk"],"kind":"机场贵宾厅","types":["flight"],"name":"Citi Prestige · Priority Pass","terms":"香港基本卡需凭邀请完成指定会籍注册；核对同行人规则。加选 Priority Pass 会籍仅表示另一个查找入口。","action":"在 Citi Mobile 查询邀请、在 Priority Pass 查场馆及收费；续卡后按条款更新。","url":"https://www.citibank.com.hk/chinese/credit-cards/tnc/"},{"id":"citi-ppl","products":["citihk"],"kind":"机场贵宾厅","types":["flight"],"name":"Citi Prestige · 指定环亚贵宾厅","terms":"至 2026-12-31，基本卡本人每天最多 1 次指定环亚贵宾厅；香港国际机场须出示当日登机牌及卡。与 Priority Pass 是不同使用路径。","end":"2026-12-31","action":"按花旗指定场馆名单确认适用航站楼、行程和携伴收费。","url":"https://www.citibank.com.hk/english/credit-cards/tnc/"},{"id":"hkcomm-air","products":["hkcomm"],"kind":"机场贵宾厅","types":["flight"],"name":"交通银行沃德机场贵宾服务","terms":"这款香港发卡产品公布每年 6 次；服务按具体机场，可以包括专用安检或协办值机。与银联 LoungeKey 方案分开确认。","action":"交银香港手机银行 → 信用卡 → 沃德机场贵宾厅，查场馆与预约。","url":"https://www.hk.bankcomm.com/hk/shtml/hk/cn/2005276/2005302/5005173/5005176/list.shtml?channelId=2005276"},{"id":"hkcomm-rail","products":["hkcomm"],"kind":"高铁贵宾厅","types":["rail"],"name":"指定内地高铁站贵宾室","terms":"官网附件列主卡及附属卡本人不限次数；以下站点取自同一份附件。以离站方向和候车区为准。","places":["广州南","深圳北","长沙南","北京站","北京北","上海虹桥","天津站","天津西","万州北","沧州西","贵阳北","杭州东","凯里南","昆明站","廊坊站","乐山站","荔波站","南京南","青岛站","青岛北","苏州站","太原南","滕州东","枣庄站","淄博站","太子城站","张家口站","汉口","西安北","西安站"],"action":"确认实际出发站和厅，出示发卡方要求的车票及凭证；检查名单有无更新。","url":"https://www.hk.bankcomm.com/hk/uploadhk/infos/202510/27/7043991/20251027103304_TC_%E9%99%84%E4%BB%B6%E4%BA%8C_%20%E7%84%A1%E9%99%90%E6%AC%A1%E5%85%8D%E8%B2%BB%E4%BA%AB%E7%94%A8%E9%AB%98%E9%90%B5%E7%AB%99%E8%B2%B4%E8%B3%93%E5%AE%A4%E5%9C%B0%E9%BB%9E.pdf"},{"id":"up-lounge","products":["up","hkcomm"],"kind":"机场／高铁贵宾厅","types":["flight","rail"],"name":"港澳银联钻石 Prestige · LoungeKey","terms":"指定港澳发钻石 Prestige 主卡；活动期最多 10 次，限量并按同一额度池记录机场和高铁使用。不同于普通银联钻石。","start":"2026-05-22","end":"2026-12-31","action":"查主卡资格、凭证、站点及同伴收费；交银香港这款卡的附属卡不能据此推断有资格。","url":"https://premium.unionpayintl.com/hk/diamond/zh/prestige/airport-lounge-access.html"},{"id":"pp-air","products":["pp"],"kind":"机场贵宾厅","types":["flight"],"name":"Priority Pass 机场网络","terms":"是否免费和同行者收费取决于发卡方或购买的会籍方案；场馆可能限时或暂停接待。若由信用卡赠送，不把这条会籍入口再算一份次数。","action":"打开 Priority Pass 查准确航站楼、收费和开放时间。","url":"https://www.prioritypass.com/airport-lounges"},{"id":"dp-lounge","products":["dp"],"kind":"机场／高铁贵宾厅","types":["flight","rail"],"name":"龙腾合作场馆","terms":"单凭龙腾账户不能推断有免费资格；是否包含高铁、是否收费由绑定产品决定。与发卡行赠送的同一额度只算一份。","action":"在对应方案内同时查看服务网络和剩余凭证。","url":"https://www.dragonpass.com/faqs"},{"id":"cmb-air","products":["cmb"],"kind":"机场贵宾厅","types":["flight"],"name":"招行合作机场贵宾登机服务","terms":"经典版产品页列每卡全年 6 次；每次可带 1 位嘉宾，嘉宾占同一卡额度。各机场服务及预约不同。","action":"按具体机场核对贵宾区、提前预约要求、同行人及实际余次。","url":"https://market.cmbchina.com/ccard/jdb01/"},{"id":"boccn-air","products":["boccn"],"kind":"机场贵宾厅","types":["flight"],"name":"长城财富卡 · 境内外机场厅","terms":"官方申请页公布不限次境内外机场贵宾厅；具体场馆、本人资格和携伴按当期细则。","action":"向中国银行内地发卡渠道核对当期凭证、机场、航站楼及使用方式。","url":"https://apply.mcard.boc.cn/apply/mobile/index"},{"id":"boccn-rail","products":["boccn"],"kind":"高铁贵宾厅","types":["rail"],"name":"长城财富卡 · 高铁贵宾厅","terms":"官方申请页列 6 次；具体期限、规则及站点按权益页。","action":"打开中国银行相应卡权益，核对出发站、剩余次数和是否预约。","url":"https://apply.mcard.boc.cn/apply/mobile/index"},{"id":"icbc-travel","products":["icbc"],"kind":"机场／高铁贵宾厅","types":["rail","flight"],"name":"工行 2026 年指定高端卡贵宾厅","terms":"指定黑金或白金卡（排除简约及区域版）。机场和高铁共用额度：M7／M7+ 本人不限次，另有携伴安排；M6 8 人次，M5 6 人次，M4 3 人次，M2／M3 自 4 月 1 日起 2 人次；连续使用间隔至少按官方 24 小时规则。等级每月更新。","start":"2026-01-01","end":"2026-12-31","tierBy":"icbc","eligibility":{"M2":"4 月起配置 2 人次","M3":"4 月起配置 2 人次","M4":"配置 3 人次","M5":"配置 6 人次","M6":"配置 8 人次","M7 / M7+":"本人不限次，携伴另看细则"},"action":"在工银 e 生活核对完整卡名、M 等级、近一次用厅时间、余次和站点；同一客户不累加。","url":"https://www.gx.icbc.com.cn/page/721852412095922221.html"},{"id":"icbc-car","products":["icbc"],"kind":"接送机／站","types":["transfer"],"name":"工行 M5 起的境内接送机／站","terms":"指定高端卡且 M5 以上；M5 1 趟，M6 2 趟，M7／M7+ 3 趟（车型依等级）。至少提前 6 小时预约。","start":"2026-01-01","end":"2026-12-31","tierBy":"icbc","eligibility":{"M5":"1 趟舒适型","M6":"2 趟舒适型","M7 / M7+":"3 趟（含 1 趟商务车型）"},"action":"工银 e 生活核对车型、预约时间、接送范围与余次。","url":"https://www.gx.icbc.com.cn/page/721852412095922221.html"},{"id":"ccb-air","products":["ccb"],"kind":"机场贵宾厅","types":["flight"],"name":"2026 龙腾全球机场贵宾厅","terms":"有效激活的双标版持卡人本人每年 5 次；同机场同日限 1 次，不含免费携伴。","start":"2026-01-01","end":"2026-12-31","action":"建行 App → 信用卡 → 卡权益 → 高端礼遇。核对名单，使用当日打开动态码。","url":"https://creditcard.ccb.com/cn/creditcard/cards/20180710_1531211763.html"},{"id":"ccb-car","products":["ccb"],"kind":"接送机／站","types":["transfer"],"name":"2026 境内机场／高铁礼宾车","terms":"激活的双标版主卡有 3 次境内单程；仅指定城市、范围与车型，不能当作普通滴滴券。","start":"2026-01-01","end":"2026-12-31","action":"建行 App 检查城市、接送地点、主卡资格、可约时段与费用。","url":"https://creditcard.ccb.com/cn/creditcard/cards/20180710_1531211763.html"},{"id":"ccb-hotel","products":["ccb"],"kind":"酒店优惠","types":["hotel"],"name":"2026 高端酒店指定房晚","terms":"双标版有效主卡可按 398 或 998 元换指定酒店一间夜，视酒店名单与房态。","start":"2026-01-01","end":"2026-12-31","action":"到建行卡权益查价和有无房；与同一房型的公开价比较。","url":"https://creditcard.ccb.com/cn/creditcard/cards/20180710_1531211763.html"},{"id":"abc-air","products":["abc"],"kind":"机场贵宾厅","types":["flight"],"name":"境内机场贵宾厅：次数和积分兑换","terms":"主卡及附属卡激活首刷两日后可享；官网列全年 6 次，以及 6 万积分兑换（全年限 3 次）。","action":"用农行掌银分别查免费与积分渠道、准确机场及预约。","url":"https://www.abchina.com/cn/CreditCard/cjwt/202610/t20261026_2690767.htm"},{"id":"abc-rail","products":["abc"],"kind":"高铁贵宾厅","types":["rail"],"name":"5,000 积分兑高铁贵宾厅","terms":"仅激活主卡；每季度限兑 2 次，另需足额积分。","action":"核对积分、站点，并在农行掌银兑换凭证。","url":"https://www.abchina.com/cn/CreditCard/cjwt/202610/t20261026_2690767.htm"},{"id":"abc-car","products":["abc"],"kind":"接送机","types":["transfer"],"name":"100,000 积分兑境内接送机","terms":"仅激活主卡；每季度最多兑 3 次，视城市、预约及库存。","action":"确认是机场接送且有积分，先核对费用与可约时段。","url":"https://www.abchina.com/cn/CreditCard/cjwt/202610/t20261026_2690767.htm"},{"id":"citic","products":["citic"],"kind":"机场／高铁贵宾厅","types":["flight","rail"],"name":"白金卡出行礼遇入口","terms":"中信不同白金卡权益、消费要求、场馆和兑换方式可能不同；尚未录入该卡的完整产品版本。","level":"lead","action":"在动卡空间按完整卡名查看机场／高铁礼遇及电子凭证。","url":"https://creditcard.ecitic.com/platinum/dengji.html"},{"id":"cgb-rail","products":["cgb"],"kind":"高铁贵宾厅","types":["rail"],"name":"达标后次月享广发冠名高铁厅","terms":"已停发；原卡在有效期内继续。自 2026-07-06 起适用公告中的旧卡保留规则；转卡后不再按此条。","start":"2026-07-06","action":"在发现精彩核对未转卡、上月达标和出发站冠名厅。本公告没有提供统一金额。","url":"https://m.cgbchina.com.cn/Info/27632574"},{"id":"cgbplus-rail","products":["cgbplus"],"kind":"高铁贵宾厅","types":["rail"],"name":"冠名高铁厅及第三方高铁厅","terms":"原刚白卡有效期内保留冠名高铁厅、第三方厅 2 点／自然年；冠名厅与第三方厅分别查。","start":"2026-07-06","action":"在发现精彩核对未转卡、对应站点、使用扣点及余额。","url":"https://m.cgbchina.com.cn/Info/27632574"},{"id":"cgbplus-air","products":["cgbplus"],"kind":"机场贵宾厅","types":["flight"],"name":"广发冠名机场贵宾厅","terms":"原刚白卡有效期内保留；非刚白的携程／去哪儿白金不自动享有。已转卡走新卡规则。","start":"2026-07-06","action":"发现精彩查机场冠名厅、登记与个人资格。","url":"https://m.cgbchina.com.cn/Info/27632574"},{"id":"fliggy-travel","products":["fliggy"],"kind":"出行权益","types":["flight","rail","transfer"],"name":"飞猪 F 会员出行权益入口","terms":"飞猪公开介绍有贵宾厅和接送机等出行场景；当前各 F 等级、机场或车站及兑换次数未逐一核实。","level":"lead","action":"飞猪 → 我的 → 会员/券包。看当前等级、相应车票/机票订单、场馆和是否需兑换。","url":"https://apps.apple.com/bf/app/id453691481","scope":"archived"},{"id":"fliggy-hotel","products":["fliggy"],"kind":"酒店权益","types":["hotel"],"name":"飞猪酒店礼遇与会籍互通","terms":"公开介绍列早餐、升房与品牌会籍互通等；须看会员等级、品牌和具体房价标签。","level":"lead","action":"在飞猪订单或目标酒店查会员价叠加及品牌绑定。","url":"https://open.fliggy.com/docs/doc.htm?articleId=107100&docType=1&treeId=228","scope":"archived"},{"id":"ctrip-air","products":["ctrip"],"kind":"机场贵宾厅","types":["flight"],"name":"携程 · 机场贵宾厅","terms":"须通过携程预订适用机票并完成权益激活；在机票订单或会员权益页领取。只支持列入服务网络的机场／航站楼。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","level":"reference","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","scope":"travel","tierBy":"ctrip","eligibility":{"钻石":"每权益年度标准1次","金钻":"每权益年度标准4次","黑钻":"每权益年度标准12次"},"referenceAllowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":1,"金钻":4,"黑钻":12},"referenceOnly":true,"sourceIds":["c2026","fcheck"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-hotel","products":["ctrip"],"kind":"酒店积分兑换","types":["hotel"],"name":"指定携程酒店早餐、升级或延迟退房","terms":"仅携程标有对应积分兑换的酒店／订单；按页面积分、库存及条件。","channels":["携程"],"action":"查对应房型标签和积分余额，确认可以兑换后再预订。","url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","scope":"archived"},{"id":"qunar-account","products":["qunar"],"kind":"账户权益","types":["flight","rail","ride","transfer","hotel"],"name":"去哪儿会员／券包核对","terms":"现有公开资料不足以核实所有等级及固定次数；活动券和广发联名卡权益各自归属。","level":"lead","action":"打开去哪儿个人中心查当前等级、优惠券及具体订单适用范围。","url":"https://travelnews.qunar.com/activity/outbound-flight"},{"id":"qunar-flight","products":["qunar"],"kind":"订票优惠活动","types":["flight"],"name":"去哪儿出境机票限量券","terms":"领券活动 2026-07-13 至 12-31；只针对符合条件的出境（国际）机票。金额、库存、出票和用券窗口见原页面。不是已领的会员券。","channels":["去哪儿"],"start":"2026-07-13","end":"2026-12-31","phase":"book","international":true,"action":"订票前打开活动并比同航班含税总价；具体券可用范围以下单页为准。","url":"https://travelnews.qunar.com/activity/outbound-flight"},{"id":"trip-air","products":["trip"],"kind":"机场贵宾厅","types":["flight"],"name":"Trip.com Platinum 机场 VIP Lounge","terms":"须由自己的 Trip.com 账户订票且包含本人；近一年须有符合条件的已入住酒店订单、完成会员资料升级；另看航站楼名单和最晚预约时间。","channels":["Trip.com"],"action":"在 Trip.com 的 My Rewards 检查已激活及余次，从本人机票订单加购/兑换。","url":"https://www.trip.com/customer/loyalty/?curr=SAR&locale=en-us"},{"id":"taobao-link","products":["taobao"],"kind":"会籍匹配","types":[],"name":"淘宝等级关联飞猪会籍","terms":"官方发布时例子为淘宝黑钻匹配飞猪 F5；不代表所有等级可领，也不代表已绑定成功。","level":"lead","action":"查淘宝大会员当前等级及权益页；绑定成功后，在飞猪会员档案只录一次实际 F 等级。","url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832","scope":"travel"},{"id":"taobao-ride","products":["taobao"],"kind":"打车券","types":["ride","transfer"],"name":"淘宝大会员跨平台用车优惠线索","terms":"发布信息提及出行与打车权益；等级、发放方、券面、车型及城市需从当前账户核对。","level":"lead","action":"淘宝大会员权益页核对领取与实际核销渠道；不要默认适用于滴滴。","url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832"},{"id":"88vip-travel","products":["88vip"],"kind":"旅行红包","types":["flight","rail","hotel","transfer"],"name":"88VIP 的飞猪红包线索","terms":"与淘宝大会员等级是两套机制；官方发布曾列飞猪红包，当前是否发给本人、实际出行品类和有效期以券面为准。","level":"lead","action":"从 88VIP 权益页核对领取；在飞猪券包验证订单品类。会籍和红包分开处理。","url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832"},{"id":"didi-ride","products":["didi"],"kind":"打车券","types":["ride","transfer"],"name":"滴滴里程会员及券包","terms":"会员体系包含用车优惠，当前账户券的城市、车型、门槛、有效期和可叠加情况不能从会员名判断。","channels":["滴滴"],"level":"lead","action":"在滴滴券包查看已领券；尽量核对同一车型结算价及实际起终点。","url":"https://www.didiglobal.com/news/newsDetail?id=1070&type=news"},{"id":"mtr-seat","products":[],"kind":"车票自带高铁贵宾室","types":["rail"],"name":"港铁西九龙贵宾室","terms":"商务／优选一等／特等／一等座，从西九龙乘车离港可用；普通二等座不含此礼遇。","places":["香港西九龙"],"seats":["商务","优选一等","特等","一等"],"level":"ticket","action":"持合资格车票，经西九龙 B3 离港候车大堂前往。订票平台不改变车票座席规则。","url":"https://www.highspeed.mtr.com.hk/sc/services-facilities/station-facilities.html"},{"id":"jd-shopping","products":["jdplus"],"kind":"购物优惠","types":["shopping"],"name":"京东 PLUS 会员商品优惠","terms":"京东帮助中心说明，正式 PLUS 会员购买标有专享立减的实物商品可享相应会员优惠；须核对商品标签与结算价。不是出行贵宾厅权益。","action":"京东 → PLUS 频道 → 查看会员价与本期权益。","url":"https://help.jd.com/user/issue/893-4451.html","checked":"2026-11-23"},{"id":"jd-partner","products":["jdplus"],"kind":"合作权益","types":[],"name":"京东 PLUS 本期权益清单","terms":"正式和试用期权益按京东当前页面；现未核实到一套对所有 PLUS 用户适用的免费机场或高铁贵宾厅条款。","action":"打开自己的 PLUS 权益页查看合作权益，有具体券再加入个人记录。","url":"https://help.jd.com/user/issue/894-4289.html","level":"lead","checked":"2026-11-23"},{"id":"meituan-hotel","products":["meituan"],"kind":"酒店礼遇","types":["hotel"],"name":"美团会员酒店礼遇","terms":"美团 2025 年一季度公告提及会员房型升级、早餐及延迟退房等。这里只确认存在此类机制，本期等级、房型与库存仍需核对。","action":"在美团目标酒店和房型页面查会员礼遇标签，不把所有房型视为适用。","url":"https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf","level":"lead","checked":"2026-11-23"},{"id":"meituan-coupon","products":["meituan"],"kind":"餐饮购物优惠","types":["dining","shopping"],"name":"美团会员神券及分类优惠","terms":"美团会员面向多业务场景；神券与等级附加礼遇需看用户当期页面、券种及具体商家。","action":"美团会员中心／红包卡券查看品类、门槛和店铺。","url":"https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf","level":"lead","checked":"2026-11-23"},{"id":"amap-ride","products":["amap"],"kind":"打车券","types":["ride","transfer"],"name":"高德打车优惠与出行券","terms":"高德存在等级和权益体系；实际打车券按账户内券面。官方支付宝端活动示例仅适用于支付宝端高德打车，不能据此推断高德 App 通用。","action":"打开实际叫车入口的券包；看城市、车型和可用渠道。导航数字资产会员也不能直接当作打车会员。","url":"https://render.alipay.com/p/f/gz/gz.html","level":"lead","checked":"2026-11-23"},{"id":"alipay-points","products":["alipay"],"kind":"积分兑换","types":["shopping"],"name":"支付宝会员积分与可兑换权益","terms":"官方帮助中心明确积分可兑换额外转账到卡或提现免费额度。其他旅行、购物权益须以本人会员页面为准，不能推断统一贵宾厅次数。","action":"支付宝 → 我的 → 支付宝会员／卡包，查看可兑换目录和已领券。","url":"https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=201602058557","level":"lead","checked":"2026-11-23"},{"id":"wechat-coupons","products":["wechat"],"kind":"支付优惠券","types":["shopping","dining"],"name":"微信支付券与商家券","terms":"微信支付官方资料确认有支付券、商家券及卡包发券机制；具体券需按商户、支付银行卡与有效期判断，并非统一付费会员权益。","action":"微信卡包或付款页面查看优惠；银行赠券归原来源，勿与发卡行入口重复计数。","url":"https://pay.wechatpay.cn/doc/v3/merchant/4012064617","level":"lead","checked":"2026-11-23"},{"id":"unionpayapp-coupon","products":["unionpayapp"],"kind":"支付优惠券","types":["shopping","dining"],"name":"云闪付商户优惠券","terms":"银联用户协议确认优惠券是商户提供的折扣或抵扣凭证；条件和使用以具体商家及券面为准。不是所有云闪付用户自带贵宾厅资格。","action":"云闪付查看本地优惠和本人券包，核对支付卡及商户。","url":"https://user.95516.com/pages/misc/newAgree.html","level":"lead","checked":"2026-11-23"},{"id":"douyin-local","products":["douyin"],"kind":"团购与代金券","types":["dining","hotel","shopping"],"name":"抖音团购券与本地生活订单","terms":"抖音生活服务包含电子券交易。已购团购、平台优惠券、商家会员需分别记录；注意门店、预约、节假日及有效期。","action":"在抖音团购相关订单与券详情页核对适用门店和预约条件。","url":"https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/lifeservice-legal/c2b5e9bd-54d4-48ac-aa30-393f0af286cf.html","level":"lead","checked":"2026-11-23"},{"id":"shangou-account","products":["shangou"],"kind":"外卖红包","types":["dining","shopping"],"name":"淘宝闪购账户红包与优惠入口","terms":"官方站点确认自 2025 年 12 月饿了么品牌更名淘宝闪购；此来源只核实品牌关系，当前会员名、红包额度和使用门槛未核实。","action":"到实际使用的淘宝闪购入口核对个人红包，原饿了么记录保留旧名供识别；不要与淘宝／88VIP 来源红包重复计数。","url":"https://talent.ele.me/","level":"lead","checked":"2026-11-23"},{"id":"88vip-link","products":["88vip"],"kind":"飞猪会籍联动","name":"淘宝 88VIP · 飞猪会籍联动","types":[],"scope":"travel","level":"lead","terms":"官方历史展示有直通飞猪会员入口；当前能否领取、目标等级和绑定结果需在本人账户确认。","action":"打开本人会员权益页，核对资格和兑换；领取后再记录实际余量。","url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","checked":"2026-11-26"},{"id":"fliggy-rail","products":["fliggy"],"kind":"高铁贵宾厅","name":"飞猪 · 高铁贵宾厅","types":["rail"],"scope":"travel","level":"reference","terms":"飞猪购买本人境内火车票，发车前5小时内兑换；F3不含此项标准资格。 兑换成本：1500里程／次。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","checked":"2026-11-29","tierBy":"fliggy","eligibility":{"F4":"本期共用4次；另付里程","F5":"本期共用10次；另付里程","F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":0,"F4":"shared","F5":"shared","F6":"shared"},"referenceOnly":true,"sourceIds":["f2026","fcheck"],"channels":["飞猪"],"start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"fliggy-air","products":["fliggy"],"kind":"机场贵宾厅","name":"飞猪 · 机场贵宾厅","types":["flight"],"scope":"travel","level":"reference","terms":"须有飞猪购买且包含会员本人的机票；出发前12小时兑换。准确航站楼、支持厅和双人扣次按兑换页。 兑换成本：单人900／双人2500里程。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","checked":"2026-11-29","tierBy":"fliggy","eligibility":{"F3":"本期共用2次；另付里程","F4":"本期共用4次；另付里程","F5":"本期共用10次；另付里程","F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":"shared","F4":"shared","F5":"shared","F6":"shared"},"referenceOnly":true,"sourceIds":["f2026","fcheck"],"channels":["飞猪"],"start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"fliggy-security","products":["fliggy"],"kind":"机场快速安检","name":"飞猪 · 机场快速安检","types":["flight"],"scope":"archived","level":"lead","terms":"查看指定机场的服务入口、开放时间及兑换要求；不等于所有机场都有，也不自动包含贵宾厅。","action":"打开本人会员权益页，核对资格和兑换；领取后再记录实际余量。","url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","checked":"2026-11-26"},{"id":"fliggy-transfer","products":["fliggy"],"kind":"接送机·舒适5座","name":"飞猪 · 接送机·舒适5座","types":["transfer"],"scope":"travel","level":"reference","terms":"需飞猪本人机票；起飞前3天起可兑，最迟服务前半小时预约，公开范围8—70公里。 兑换成本：50里程／公里。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","checked":"2026-11-29","tierBy":"fliggy","eligibility":{"F3":"本期共用2次；另付里程","F4":"本期共用4次；另付里程","F5":"本期共用10次；另付里程","F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":"shared","F4":"shared","F5":"shared","F6":"shared"},"referenceOnly":true,"sourceIds":["f2026","fcheck"],"channels":["飞猪"],"start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"fliggy-hotel-transfer","products":["fliggy"],"kind":"酒店接送抵扣券","name":"飞猪 · 酒店接送抵扣券","types":["hotel","ride","transfer"],"scope":"travel","level":"reference","terms":"本人入住的境内酒店日历房，实付平均每晚≥500元；入住期间用，兑换后到次日24点有效。不是免费不限额专车。 兑换成本：1500里程兑最高50元抵扣。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","checked":"2026-11-29","tierBy":"fliggy","eligibility":{"F4":"本期共用4次；另付里程","F5":"本期共用10次；另付里程","F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":0,"F4":"shared","F5":"shared","F6":"shared"},"referenceOnly":true,"sourceIds":["f2026","fcheck"],"channels":["飞猪"],"start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"fliggy-status","products":["fliggy"],"kind":"酒店品牌会籍匹配","name":"飞猪 · 酒店品牌会籍匹配","types":["hotel"],"scope":"archived","level":"lead","terms":"按参与品牌绑定，核对会员等级、领取期限、保级或入住任务；匹配不代表所有房型都送早餐。","action":"打开本人会员权益页，核对资格和兑换；领取后再记录实际余量。","url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","checked":"2026-11-26"},{"id":"fliggy-transfer7","products":["fliggy"],"scope":"travel","kind":"接送机·商务7座","name":"飞猪 · 接送机·商务7座","types":["transfer"],"tierBy":"fliggy","eligibility":{"F4":"本期共用4次；另付里程","F5":"本期共用10次；另付里程","F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":0,"F4":"shared","F5":"shared","F6":"shared"},"level":"reference","referenceOnly":true,"terms":"F4及以上；需飞猪本人机票，预约与距离条件同接送机，附加费看订单。 兑换成本：100里程／公里。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","sourceIds":["f2026","fcheck"],"checked":"2026-11-29","channels":["飞猪"],"start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"fliggy-rail-vip","products":["fliggy"],"scope":"travel","kind":"高铁VIP进出站礼宾","name":"飞猪 · 高铁VIP进出站礼宾","types":["rail"],"tierBy":"fliggy","eligibility":{"F5":"本期共用10次；另付里程","F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":0,"F4":0,"F5":"shared","F6":"shared"},"level":"reference","referenceOnly":true,"terms":"可服务1—4人，7天内行程可约；上午10点前服务需至少前一天预约。此项是站内迎送礼宾，不是到车站的网约车。 兑换成本：3000里程／人。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","sourceIds":["f2026","fcheck"],"checked":"2026-11-29","start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"fliggy-airport-vip","products":["fliggy"],"scope":"travel","kind":"机场要客通","name":"飞猪 · 机场要客通","types":["flight"],"tierBy":"fliggy","eligibility":{"F6":"本期共用14次；另付里程"},"referenceAllowance":{"F1":0,"F2":0,"F3":0,"F4":0,"F5":0,"F6":"shared"},"level":"reference","referenceOnly":true,"terms":"F6专享，1—3人，5天内行程可约；具体机场网络、随行人数扣次及服务内容看预约页。 兑换成本：20000里程／人。下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。","action":"飞猪 → 我的 → 会员中心 → 更多权益 → F出行 → 选择对应订单及服务。","url":"https://www.xinfinite.net/t/topic/19406","sourceIds":["f2026","fcheck"],"checked":"2026-11-29","start":"2026-04-28","end":"2027-03-31","sharedReferencePool":"fliggy-f-travel"},{"id":"ctrip-rail","products":["ctrip"],"scope":"travel","kind":"高铁贵宾厅","name":"携程 · 高铁贵宾厅","types":["rail"],"tierBy":"ctrip","eligibility":{"黄金":"每权益年度标准1次","铂金":"每权益年度标准1次","钻石":"每权益年度标准2次","金钻":"每权益年度标准6次","黑钻":"每权益年度标准12次"},"referenceAllowance":{"普通":0,"白银":0,"黄金":1,"铂金":1,"钻石":2,"金钻":6,"黑钻":12},"level":"reference","referenceOnly":true,"terms":"本人携程火车票、实名认证及权益激活；历史规则还要求近2个自然年有合格已离店酒店订单。先在兑换页检查是否激活和本站是否支持。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","crail","fcheck"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-security","products":["ctrip"],"scope":"travel","kind":"机场快速安检","name":"携程 · 机场快速安检","types":["flight"],"tierBy":"ctrip","eligibility":{"钻石":"每权益年度标准2次","金钻":"每权益年度标准6次","黑钻":"不限次（仍受订单与库存限制）"},"referenceAllowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":2,"金钻":6,"黑钻":"unlimited"},"level":"reference","referenceOnly":true,"terms":"携程适用机票订单，选择有服务的出发机场及航站楼；快速安检与机场休息室分开计次。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","fcheck"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-breakfast","products":["ctrip"],"scope":"travel","kind":"酒店免费早餐","name":"携程 · 酒店免费早餐","types":["hotel"],"tierBy":"ctrip","eligibility":{"黄金":"每权益年度标准1次","铂金":"每权益年度标准2次","钻石":"每权益年度标准4次","金钻":"不限次（仍受订单与库存限制）","黑钻":"不限次（仍受订单与库存限制）"},"referenceAllowance":{"普通":0,"白银":0,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"level":"reference","referenceOnly":true,"terms":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。次数、早餐份数与住宿晚数分别核对。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","chotel"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-upgrade","products":["ctrip"],"scope":"travel","kind":"酒店房型升级","name":"携程 · 酒店房型升级","types":["hotel"],"tierBy":"ctrip","eligibility":{"黄金":"每权益年度标准1次","铂金":"每权益年度标准2次","钻石":"每权益年度标准4次","金钻":"不限次（仍受订单与库存限制）","黑钻":"不限次（仍受订单与库存限制）"},"referenceAllowance":{"普通":0,"白银":0,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"level":"reference","referenceOnly":true,"terms":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。不是保证升级到套房。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","chotel"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-checkout","products":["ctrip"],"scope":"travel","kind":"酒店延迟退房","name":"携程 · 酒店延迟退房","types":["hotel"],"tierBy":"ctrip","eligibility":{"白银":"每权益年度标准1次","黄金":"每权益年度标准1次","铂金":"每权益年度标准2次","钻石":"每权益年度标准4次","金钻":"不限次（仍受订单与库存限制）","黑钻":"不限次（仍受订单与库存限制）"},"referenceAllowance":{"普通":0,"白银":1,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"level":"reference","referenceOnly":true,"terms":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。具体延迟到几点看该房型条款。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","chotel"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-cancel","products":["ctrip"],"scope":"travel","kind":"酒店免费取消权益","name":"携程 · 酒店免费取消权益","types":["hotel"],"tierBy":"ctrip","eligibility":{"白银":"每权益年度标准1次","黄金":"每权益年度标准1次","铂金":"每权益年度标准2次","钻石":"每权益年度标准4次","金钻":"不限次（仍受订单与库存限制）","黑钻":"不限次（仍受订单与库存限制）"},"referenceAllowance":{"普通":0,"白银":1,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"level":"reference","referenceOnly":true,"terms":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。与不可取消订单的无理由／无忧退订服务分开，不承诺所有订单随时全额退款。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","chotel"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-lounge","products":["ctrip"],"scope":"travel","kind":"酒店行政酒廊","name":"携程 · 酒店行政酒廊","types":["hotel"],"tierBy":"ctrip","eligibility":{"金钻":"每权益年度标准4次","黑钻":"每权益年度标准8次"},"referenceAllowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":0,"金钻":4,"黑钻":8},"level":"reference","referenceOnly":true,"terms":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。酒廊可兑库存可能很少，次数不保证每次都订得到。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026","chotel","cblack"],"checked":"2026-11-29","channels":["携程"]},{"id":"ctrip-car-upgrade","products":["ctrip"],"scope":"travel","kind":"接送机车型升级","name":"携程 · 接送机车型升级","types":["transfer"],"tierBy":"ctrip","eligibility":{"钻石":"每权益年度标准2次","金钻":"每权益年度标准4次","黑钻":"次数尚缺完整条款"},"referenceAllowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":2,"金钻":4,"黑钻":null},"level":"reference","referenceOnly":true,"terms":"在携程境内接送机的适用订单选择升级车型；这是车型升级，车费仍需支付。公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。","action":"携程 → 我的 → 会员等级／权益 → 对应项目；核对激活、订单和具体服务点后兑换。","url":"https://www.sohu.com/a/1044782442_120417866","sourceIds":["c2026"],"checked":"2026-11-29","channels":["携程"]}],"notYet":["未做到发卡行所有卡种、所有实名券、所有临时促销；未覆盖卡种可手动录入已在原 App 查明的权益。","飞猪、携程中国版、去哪儿、淘宝：公开规则和账户专属权益不同；现行完整等级与各级数量待原 App 核对。","未确认的航空公司私有休息室、航站楼动态可用性、卡组织与发卡行可能共用的额度、携伴细则和现场满额由原平台确认。","生活平台入口新增核查于 2026-11-23；只确认公开机制或入口，不代表已核实所有会员版本、个人券包及贵宾厅场馆。"],"platformProfiles":{"jdplus":{"title":"京东 PLUS","badge":"京","color":"#b63339","tint":"#fff0f0","hint":"出行权益待补录","major":[["商品专享立减","正式 PLUS 购买带专享立减标识的实物商品时享受对应优惠，以结算价为准。"],["自营免基础运费","适用自营商品；配送区域、附加费用及具体订单规则在京东结算页核对。"],["自营退换货运费权益","符合自营售后范围的退换货按 PLUS 规则承担返回运费；取件、寄回方式和地区限制按售后页面。"],["专属客服","可从京东客服入口查看会员专属服务；实际渠道与验证要求按页面。"],["生活服务包／合作权益（按版本）","本期可兑换的生活或合作权益按本人 PLUS 版本与账户页面；不是所有会员固定赠送相同项目。"]],"url":"https://help.jd.com/user/issue/893-4451.html","checked":"2026-11-25","majorDetails":[{"title":"商品专享立减","condition":"正式 PLUS 购买带专享立减标识的实物商品时享受对应优惠，以结算价为准。","url":"https://help.jd.com/user/issue/893-4451.html"},{"title":"自营免基础运费","condition":"适用自营商品；配送区域、附加费用及具体订单规则在京东结算页核对。","url":"https://wqs.jd.com/my/vipplus_rights.shtml"},{"title":"自营退换货运费权益","condition":"符合自营售后范围的退换货按 PLUS 规则承担返回运费；取件、寄回方式和地区限制按售后页面。","url":"https://help.jd.com/user/issue/131-496.html"},{"title":"专属客服","condition":"可从京东客服入口查看会员专属服务；实际渠道与验证要求按页面。","url":"https://wqs.jd.com/my/vipplus_service.shtml"},{"title":"生活服务包／合作权益（按版本）","condition":"本期可兑换的生活或合作权益按本人 PLUS 版本与账户页面；不是所有会员固定赠送相同项目。","url":"https://help.jd.com/user/issue/965-4551.html"}],"travelMajor":[],"travelNotice":"暂未核实到通用于 PLUS 会员的出行权益。账户中如有酒店、用车等具体券，可单独补录。"},"taobao":{"title":"淘宝大会员","badge":"淘","color":"#bc4c15","tint":"#fff0e6","hint":"会籍匹配、出行用车","major":[["等级购物券","看当前会员等级与领取条件"],["飞猪会籍匹配","发布示例为黑钻直通 F5，先核对绑定"]],"url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832","checked":"2026-11-23","travelMajor":[{"title":"飞猪会籍匹配","condition":"官方 2025 年发布例子为淘宝黑钻直通飞猪 F5；不代表每位 88VIP 或每个淘宝等级都能领。","types":[],"url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832","status":"历史机制 · 本期待核实","sourceDate":"2025-08-06"},{"title":"出行打车礼遇","condition":"按淘宝大会员当前等级领取，需确认发券方、城市、车型、门槛和核销入口。","types":["ride","transfer"],"url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832","status":"公开类别 · 券面待核实","sourceDate":"2025-08-06"}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。","travelChecked":"2026-11-26"},"88vip":{"title":"淘宝 88VIP","badge":"88","color":"#825a20","tint":"#fff5df","hint":"旅行红包、会籍联动","major":[["会员购物优惠","购物、生活等版本按本人页面"],["旅行红包","飞猪红包先领再看品类和期限"]],"url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832","checked":"2026-11-23","travelMajor":[{"title":"飞猪旅行红包","condition":"先在 88VIP 领取，再查飞猪券包的适用品类、门槛和有效期；不默认机票、酒店都能抵扣。","types":["flight","rail","hotel","transfer"],"url":"https://www.alibabagroup.com/zh-HK/document-1889827556354424832","status":"公开类别 · 券面待核实","sourceDate":"2025-08-06"},{"title":"飞猪会籍联动","condition":"官方历史展示有直通飞猪会员入口；当前能否领取、目标等级和绑定结果需在本人账户确认。","types":[],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史机制 · 本期待核实","sourceDate":"2025-10"}],"travelNotice":"会籍联动成功后，添加实际飞猪等级即可继续整理。88VIP 与飞猪入口不额外增加一份贵宾厅次数。","travelChecked":"2026-11-26"},"meituan":{"title":"美团","badge":"美","color":"#896815","tint":"#fff5ce","hint":"吃饭与酒店","major":[["神券及会员优惠","按券种、商家和门槛"],["酒店礼遇","部分房型早餐、升级或延迟退房"]],"url":"https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf","checked":"2026-11-23","travelMajor":[{"title":"酒店礼遇","condition":"美团 2025 年一季度公告提及会员房型升级、早餐及延迟退房等。这里只确认存在此类机制，本期等级、房型与库存仍需核对。","types":["hotel"],"url":"https://www.hkexnews.hk/listedco/listconews/sehk/2025/0526/2025052600409.pdf","status":"条件待核实","sourceDate":""}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"fliggy":{"title":"飞猪","badge":"飞","color":"#9a6514","tint":"#fff4cd","hint":"按F等级看共用次数","major":[["高铁／机场贵宾厅","先看等级、余次、里程和本站能否兑换"],["接送机与酒店礼遇","看本期 F 等级、里程和兑换页"]],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","checked":"2026-11-23","travelMajor":[{"title":"高铁贵宾厅","condition":"先查当前 F 等级是否可兑换，再确认出发站、本人车票、可用时段及余次或里程。","types":["rail"],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史公开类别 · 本期待核实","sourceDate":"2025-10"},{"title":"机场贵宾厅","condition":"按出发机场及航站楼核对；会员等级、机票订单、兑换条件与携伴规则需查当期页面。","types":["flight"],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史公开类别 · 本期待核实","sourceDate":"2025-10"},{"title":"机场快速安检","condition":"查看指定机场的服务入口、开放时间及兑换要求；不等于所有机场都有，也不自动包含贵宾厅。","types":["flight"],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史公开类别 · 本期待核实","sourceDate":"2025-10"},{"title":"接送机","condition":"确认可兑换城市、车型、服务里程、预约时限及超程费；不是默认免费不限次。","types":["transfer"],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史公开类别 · 本期待核实","sourceDate":"2025-10"},{"title":"酒店接送服务","condition":"核对所订酒店、接送范围、预约方式和兑换条件，不等同于通用打车券。","types":["hotel","transfer"],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史公开类别 · 本期待核实","sourceDate":"2025-10"},{"title":"酒店品牌会籍匹配","condition":"按参与品牌绑定，核对会员等级、领取期限、保级或入住任务；匹配不代表所有房型都送早餐。","types":["hotel"],"url":"https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-10/09-19%204%20Fliggy%20%28updated%29_0.pdf?VersionId=GkPKhvop.2cakiqkq3nIBX36XFEW43N4","status":"历史公开类别 · 本期待核实","sourceDate":"2025-10"}],"travelNotice":"F出行使用2026-05定稿公开报道，并与08月次数资料对照；非11月原App条款直读。早期预告2/3/6/8次已剔除。","travelChecked":"2026-11-29","tierBenefits":{"tiers":["F1","F2","F3","F4","F5","F6"],"sourceIds":["f2026","fcheck","fpreview","fbasic"],"evidenceNote":"F出行使用2026-05定稿公开报道，并与08月次数资料对照；非11月原App条款直读。早期预告2/3/6/8次已剔除。","pool":{"id":"fliggy-f-travel","title":"F出行本期共用额度","allowance":{"F1":0,"F2":0,"F3":2,"F4":4,"F5":10,"F6":14},"start":"2026-04-28","end":"2027-03-31","note":"下面的接送、贵宾厅等共用这些次数，每次兑换还需里程。并非每项各有同样次数；实际剩余须扣除本期已用，升降级不重送一份。"},"benefits":[{"id":"air","title":"机场贵宾厅","types":["flight"],"allowance":{"F1":0,"F2":0,"F3":"shared","F4":"shared","F5":"shared","F6":"shared"},"cost":"单人900／双人2500里程","condition":"须有飞猪购买且包含会员本人的机票；出发前12小时兑换。准确航站楼、支持厅和双人扣次按兑换页。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"},{"id":"rail","title":"高铁贵宾厅","types":["rail"],"allowance":{"F1":0,"F2":0,"F3":0,"F4":"shared","F5":"shared","F6":"shared"},"cost":"1500里程／次","condition":"飞猪购买本人境内火车票，发车前5小时内兑换；F3不含此项标准资格。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"},{"id":"transfer","title":"接送机·舒适5座","types":["transfer"],"allowance":{"F1":0,"F2":0,"F3":"shared","F4":"shared","F5":"shared","F6":"shared"},"cost":"50里程／公里","condition":"需飞猪本人机票；起飞前3天起可兑，最迟服务前半小时预约，公开范围8—70公里。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"},{"id":"transfer7","title":"接送机·商务7座","types":["transfer"],"allowance":{"F1":0,"F2":0,"F3":0,"F4":"shared","F5":"shared","F6":"shared"},"cost":"100里程／公里","condition":"F4及以上；需飞猪本人机票，预约与距离条件同接送机，附加费看订单。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"},{"id":"hotel-transfer","title":"酒店接送抵扣券","types":["hotel"],"allowance":{"F1":0,"F2":0,"F3":0,"F4":"shared","F5":"shared","F6":"shared"},"cost":"1500里程兑最高50元抵扣","condition":"本人入住的境内酒店日历房，实付平均每晚≥500元；入住期间用，兑换后到次日24点有效。不是免费不限额专车。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"},{"id":"rail-vip","title":"高铁VIP进出站礼宾","types":["rail"],"allowance":{"F1":0,"F2":0,"F3":0,"F4":0,"F5":"shared","F6":"shared"},"cost":"3000里程／人","condition":"可服务1—4人，7天内行程可约；上午10点前服务需至少前一天预约。此项是站内迎送礼宾，不是到车站的网约车。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"},{"id":"airport-vip","title":"机场要客通","types":["flight"],"allowance":{"F1":0,"F2":0,"F3":0,"F4":0,"F5":0,"F6":"shared"},"cost":"20000里程／人","condition":"F6专享，1—3人，5天内行程可约；具体机场网络、随行人数扣次及服务内容看预约页。","sourceIds":["f2026","fcheck"],"evidence":"2026公开对照","pool":"fliggy-f-travel","period":"本期共用","periodStart":"2026-04-28","periodEnd":"2027-03-31"}],"otherBenefits":[{"title":"酒店延迟退房、早餐、升房","condition":"历史类别：F2起有延迟退房，F3起有早餐／升房；2026统一固定次数未取得现行条款，不填成无限次，也不从F出行扣次。查有对应标签的房型。","sourceIds":["fbasic"]},{"title":"酒店品牌会籍联动","condition":"匹配、挑战与酒店权益属于不同规则。需要先绑定具体品牌，再按目标会籍和订房渠道判断；不推断所有F5都自带酒店免费早餐。","sourceIds":["fbasic"]}]},"travelPending":[]},"ctrip":{"title":"携程","badge":"程","color":"#2164a2","tint":"#eaf3ff","hint":"按等级看贵宾厅和酒店次数","major":[["贵宾厅等出行权益","查看中国版账户和订单，不套国际版次数"],["酒店积分兑换","指定酒店可兑早餐、升级、延迟退房等"]],"url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","checked":"2026-11-23","travelMajor":[{"title":"酒店早餐（积分兑换）","condition":"仅限标有「积分兑换」的国内酒店；确认早餐人数、日期、所需积分和库存。","types":["hotel"],"url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","status":"公开机制 · 需兑换","sourceDate":""},{"title":"房型升级（积分兑换）","condition":"在符合条件的酒店／房型页面兑换；不是所有会员或所有订单自动升级。","types":["hotel"],"url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","status":"公开机制 · 需兑换","sourceDate":""},{"title":"延迟退房（积分兑换）","condition":"核对酒店标签、兑换积分及允许延迟到几点，预约成功后再安排返程。","types":["hotel"],"url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","status":"公开机制 · 需兑换","sourceDate":""},{"title":"免费取消／首晚房费（积分兑换）","condition":"官方列入指定酒店积分权益；以目标订单兑换页的范围和条件为准。","types":["hotel"],"url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","status":"公开机制 · 需兑换","sourceDate":""}],"travelNotice":"钻石／金钻按2026-07公开权益表，并与08月出行次数资料对照；黄金／铂金及白银酒店数值主要来自2024—2025资料，仅作历史参考。黑钻交通有2026对照，酒廊8次有11月反馈。均非账号实时剩余。","travelPending":[],"travelChecked":"2026-11-29","tierBenefits":{"tiers":["普通","白银","黄金","铂金","钻石","金钻","黑钻"],"sourceIds":["c2026","chotel","crail","cblack","cpoints","fcheck"],"evidenceNote":"钻石／金钻按2026-07公开权益表，并与08月出行次数资料对照；黄金／铂金及白银酒店数值主要来自2024—2025资料，仅作历史参考。黑钻交通有2026对照，酒廊8次有11月反馈。均非账号实时剩余。","benefits":[{"id":"air","title":"机场贵宾厅","types":["flight"],"allowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":1,"金钻":4,"黑钻":12},"condition":"须通过携程预订适用机票并完成权益激活；在机票订单或会员权益页领取。只支持列入服务网络的机场／航站楼。","sourceIds":["c2026","fcheck"],"evidence":"2026出行次数对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"rail","title":"高铁贵宾厅","types":["rail"],"allowance":{"普通":0,"白银":0,"黄金":1,"铂金":1,"钻石":2,"金钻":6,"黑钻":12},"condition":"本人携程火车票、实名认证及权益激活；历史规则还要求近2个自然年有合格已离店酒店订单。先在兑换页检查是否激活和本站是否支持。","sourceIds":["c2026","crail","fcheck"],"evidence":"2026高等级＋历史低等级对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"security","title":"机场快速安检","types":["flight"],"allowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":2,"金钻":6,"黑钻":"unlimited"},"condition":"携程适用机票订单，选择有服务的出发机场及航站楼；快速安检与机场休息室分开计次。","sourceIds":["c2026","fcheck"],"evidence":"2026出行次数对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"breakfast","title":"酒店免费早餐","types":["hotel"],"allowance":{"普通":0,"白银":0,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"condition":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。次数、早餐份数与住宿晚数分别核对。","sourceIds":["c2026","chotel"],"evidence":"按来源日期对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"upgrade","title":"酒店房型升级","types":["hotel"],"allowance":{"普通":0,"白银":0,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"condition":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。不是保证升级到套房。","sourceIds":["c2026","chotel"],"evidence":"按来源日期对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"checkout","title":"酒店延迟退房","types":["hotel"],"allowance":{"普通":0,"白银":1,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"condition":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。具体延迟到几点看该房型条款。","sourceIds":["c2026","chotel"],"evidence":"按来源日期对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"cancel","title":"酒店免费取消权益","types":["hotel"],"allowance":{"普通":0,"白银":1,"黄金":1,"铂金":2,"钻石":4,"金钻":"unlimited","黑钻":"unlimited"},"condition":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。与不可取消订单的无理由／无忧退订服务分开，不承诺所有订单随时全额退款。","sourceIds":["c2026","chotel"],"evidence":"按来源日期对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"lounge","title":"酒店行政酒廊","types":["hotel"],"allowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":0,"金钻":4,"黑钻":8},"condition":"仅限携程显示相应权益标签的酒店与房型，需在订单页选择或兑换；受库存、日期、本人预订等条件限制。酒廊可兑库存可能很少，次数不保证每次都订得到。","sourceIds":["c2026","chotel","cblack"],"evidence":"按来源日期对照","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"},{"id":"car-upgrade","title":"接送机车型升级","types":["transfer"],"allowance":{"普通":0,"白银":0,"黄金":0,"铂金":0,"钻石":2,"金钻":4,"黑钻":null},"condition":"在携程境内接送机的适用订单选择升级车型；这是车型升级，车费仍需支付。","sourceIds":["c2026"],"evidence":"钻石／金钻2026表；黑钻次数缺口","period":"每权益年度","periodNote":"公开表标注全年，未披露每个账号的起止日期；不擅自当作自然年，也不推断可跨年叠加。"}],"otherBenefits":[{"title":"积分兑换酒店礼遇（另行付积分）","condition":"官方积分页列早餐、升级、延迟退房、免费取消及首晚房费兑换。它和上面的等级赠送分开，所需积分与库存逐单显示，不累加成免费赠送次数。","sourceIds":["cpoints"]}]}},"didi":{"title":"滴滴","badge":"滴","color":"#b16116","tint":"#fff1e2","hint":"打车券","major":[["会员与账户优惠券","看城市、车型和门槛"],["合作会员兑换","本期兑换与绑定按个人页面"]],"url":"https://www.didiglobal.com/news/newsDetail?id=1070&type=news","checked":"2026-11-23","travelMajor":[{"title":"打车券","condition":"会员体系包含用车优惠，当前账户券的城市、车型、门槛、有效期和可叠加情况不能从会员名判断。","types":["ride","transfer"],"url":"https://www.didiglobal.com/news/newsDetail?id=1070&type=news","status":"条件待核实","sourceDate":""}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"amap":{"title":"高德","badge":"高","color":"#326ab0","tint":"#eaf1ff","hint":"打车与出行","major":[["打车券与活动","分清高德 App 和小程序使用渠道"],["会员类型","导航数字权益不等于打车优惠"]],"url":"https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20241224113338259/20241224113338259.html","checked":"2026-11-23","travelMajor":[{"title":"打车券","condition":"高德存在等级和权益体系；实际打车券按账户内券面。官方支付宝端活动示例仅适用于支付宝端高德打车，不能据此推断高德 App 通用。","types":["ride","transfer"],"url":"https://render.alipay.com/p/f/gz/gz.html","status":"条件待核实","sourceDate":""}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"alipay":{"title":"支付宝","badge":"支","color":"#216bb0","tint":"#e6f4ff","hint":"会员积分与券包","major":[["积分兑换","先看自己的可兑换目录"],["红包与优惠券","以账户卡包和实际支付条件为准"]],"url":"https://cschannel.alipay.com/mobile/helpDetail.htm?help_id=201602058557","checked":"2026-11-23","travelMajor":[],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"wechat":{"title":"微信支付","badge":"微","color":"#26734c","tint":"#e7f7ee","hint":"支付优惠券","major":[["支付券／商家券","核对商户、银行卡与有效期"],["银行赠送的券","与发卡行来源合并，避免多算"]],"url":"https://pay.wechatpay.cn/doc/v3/merchant/4012064617","checked":"2026-11-23","travelMajor":[],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"unionpayapp":{"title":"云闪付","badge":"云","color":"#a43639","tint":"#fff0f0","hint":"银行卡支付优惠","major":[["商户折扣与抵扣券","核对地区、商家和支付卡"],["银行卡关联活动","领取不等于已使用，额度按券面"]],"url":"https://user.95516.com/pages/misc/newAgree.html","checked":"2026-11-23","travelMajor":[],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"qunar":{"title":"去哪儿","badge":"去","color":"#187b87","tint":"#e7f7fa","hint":"旅行券包","major":[["账户旅行券","按订单、领取与券面核对"],["出境机票活动","公开活动可参与不代表已经领到"]],"url":"https://travelnews.qunar.com/activity/outbound-flight","checked":"2026-11-23","travelMajor":[{"title":"账户权益","condition":"现有公开资料不足以核实所有等级及固定次数；活动券和广发联名卡权益各自归属。","types":["flight","rail","ride","transfer","hotel"],"url":"https://travelnews.qunar.com/activity/outbound-flight","status":"条件待核实","sourceDate":""},{"title":"订票优惠活动","condition":"领券活动 2026-07-13 至 12-31；只针对符合条件的出境（国际）机票。金额、库存、出票和用券窗口见原页面。不是已领的会员券。","types":["flight"],"url":"https://travelnews.qunar.com/activity/outbound-flight","status":"按条款核对","sourceDate":""}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"douyin":{"title":"抖音","badge":"抖","color":"#38354e","tint":"#f0eef6","hint":"团购与生活服务","major":[["已购团购／代金券","看店铺、预约与有效期"],["平台券或商家会员","各自核对，不能当作通用会员"]],"url":"https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/lifeservice-legal/c2b5e9bd-54d4-48ac-aa30-393f0af286cf.html","checked":"2026-11-23","travelMajor":[{"title":"酒店团购住宿券","condition":"只记录已购酒店住宿券；核对酒店、可约日期、节假日限制、预约方式及有效期。餐饮团购不进入出行总览。","types":["hotel"],"url":"https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/lifeservice-legal/c2b5e9bd-54d4-48ac-aa30-393f0af286cf.html","status":"具体券待核实","sourceDate":""}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"shangou":{"title":"淘宝闪购","badge":"闪","color":"#b55019","tint":"#fff0e4","hint":"原饿了么","major":[["账户红包和活动","在实际下单入口核对"],["会员联动","同一张红包不因入口不同算两份"]],"url":"https://talent.ele.me/","checked":"2026-11-23","travelMajor":[],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"},"trip":{"title":"Trip.com","badge":"T","color":"#2a5bba","tint":"#edf2ff","hint":"国际版旅行会员","major":[["Platinum 机场厅","本人平台订单、会员激活、余次和航站楼均需符合"],["与携程中国版分开","国际版规则不自动适用于国内账户"]],"url":"https://www.trip.com/customer/loyalty/?curr=SAR&locale=en-us","checked":"2026-11-23","travelMajor":[{"title":"机场贵宾厅","condition":"须由自己的 Trip.com 账户订票且包含本人；近一年须有符合条件的已入住酒店订单、完成会员资料升级；另看航站楼名单和最晚预约时间。","types":["flight"],"url":"https://www.trip.com/customer/loyalty/?curr=SAR&locale=en-us","status":"按条款核对","sourceDate":""}],"travelNotice":"仅展示出行相关项目；是否已领取、具体等级及余额以本人账户为准。"}},"platformChecked":"2026-11-23","productUpdates":{"jdplus":"2026-11-25"},"travelChecked":"2026-11-26","tierEvidence":{"f2026":{"title":"飞猪 F 出行定稿资料与兑换说明","date":"2026-05-11","url":"https://www.xinfinite.net/t/topic/19406","quality":"2026公开报道，非平台现行条款直读"},"fcheck":{"title":"2026-08 贵宾厅次数交叉对照","date":"2026-08-15","url":"https://post.smzdm.com/p/apq6non2/","quality":"社区交叉对照，未独立证实全部条件"},"fpreview":{"title":"飞猪早期预告截图（已被定稿次数替代）","date":"2026-05-01","url":"https://media1.xinfinite.net/original/3X/9/5/95daca492185b9e1f5b2d90d69e54fdaff53c3d2.jpeg","quality":"App预告截图；2/3/6/8不沿用"},"fbasic":{"title":"飞猪六级会员体系发布报道","date":"2024-04-19","url":"https://static.nfnews.com/content/202404/19/c8801964.html?enterColumnId=0","quality":"历史类别依据；不提供2026酒店固定次数"},"c2026":{"title":"2026年携程钻石／金钻权益对照表","date":"2026-07-02","url":"https://www.sohu.com/a/1044782442_120417866","image":"https://q0.itc.cn/images01/20260702/80052250b7e748b2ab332d74fb534a00.jpeg","quality":"已逐项查看2026公开配图，非当前账号读取"},"chotel":{"title":"国信证券会员专题：App酒店权益表8","date":"2024-11-24","url":"https://pdf.dfcfw.com/pdf/H3_AP202411241641043312_1.pdf","quality":"历史App对照；黄金／铂金等需补现行条款"},"crail":{"title":"高铁厅各等级及激活条件对照","date":"2025-04-03","url":"https://post.smzdm.com/p/az7x3730/","quality":"公开App说明转录；激活与票务条件要看兑换页"},"cblack":{"title":"2026黑钻用户行政酒廊8次使用反馈","date":"2026-11-13","url":"https://post.smzdm.com/p/apqr6k7w/","quality":"近期用户反馈，只佐证酒廊额度，不能保证库存"},"cpoints":{"title":"携程官方积分说明","date":"未标发布日；2026-11-29访问","url":"https://pages.ctrip.com/commerce/rewards/pointExplain/pointExplain.html","quality":"官方公开页；积分兑换不等于等级赠送"}},"tierChecked":"2026-11-29"}</script><script>const types = {rail:"高铁", flight:"航班", ride:"市内打车", transfer:"接送机／站", hotel:"住宿", shopping:"购物", dining:"餐饮"};
+const channels = ["飞猪","携程","去哪儿","Trip.com","滴滴","高德","美团","京东","淘宝","支付宝","微信支付","云闪付","抖音","淘宝闪购","12306／港铁","航司／酒店直订","其他"];
+const seats = ["二等","一等","优选一等","特等","商务","其他"];
+const hubs = {
+  "香港西九龙":/香港西九[龙龍]|西九[龙龍]|west kowloon/i,
+  "广州南":/广[州]南|廣州南|guangzhou south/i,"深圳北":/深圳北|shenzhen north/i,
+  "广州白云机场":/白[云雲]|\bCAN\b/i,"香港机场":/香港(?:国际|國際)?机[场場]|香港機場|赤鱲角|\bHKG\b/i,
+  "深圳宝安机场":/宝安|寶安|\bSZX\b/i,"上海虹桥":/虹桥|虹橋|\bSHA\b/i,
+  "上海浦东机场":/浦东|浦東|\bPVG\b/i
+};
+const normalize = value => String(value||"").trim().toLowerCase().replace(/\s+/g,"");
+const placeKey = (value, type) => {
+  const v = String(value||"").trim();
+  for (const [name, pattern] of Object.entries(hubs)) {
+    if (pattern.test(v) && !(type==="rail" && name.endsWith("机场"))) return name;
+  }
+  return v.replace(/高[铁鐵]站$|火[车車]站$/,"站").replace(/[站]$/,"") || v;
+};
+const departureChoices=(value,type)=>{
+ const key=String(value||"").trim();
+ const stations={广州:["广州南","广州站","广州东","广州白云站"],贵阳:["贵阳北","贵阳东","贵阳站"],深圳:["深圳北","深圳站","深圳坪山"],北京:["北京南","北京西","北京站","北京北"],上海:["上海虹桥","上海站","上海南"],杭州:["杭州东","杭州西","杭州站"],香港:["香港西九龙"]};
+ const airports={广州:["广州白云机场"],贵阳:["贵阳龙洞堡机场"],深圳:["深圳宝安机场"],上海:["上海虹桥机场","上海浦东机场"],北京:["北京首都机场","北京大兴机场"],香港:["香港机场"]};
+ return (type==="rail"?stations:type==="flight"?airports:{})[key]||[];
+};
+const match = (rule, leg, status="", referenceDate="", accountTier="") => {
+  const result = (key, reason) => ({key, reason});
+  const no = reason => result("no",reason), wait = reason => result("check",reason);
+  if (!rule.types.includes(leg.type)) return null;
+  if (status==="empty") return no("手动标记为无余次或尚未获得。");
+  if (rule.phase==="book" && leg.booked==="yes") return no("这是下单前活动；这段已订。");
+  if (rule.international && leg.international==="no") return no("只适用于出境（国际）机票；这段不是。");
+  if (rule.cathay && leg.cathay==="no") return no("这段不由国泰营销或运营。");
+  const date = rule.phase==="book" ? leg.bookDate || (leg.booked==="no" ? referenceDate : "") : leg.date;
+  if (date && rule.start && date<rule.start) return no("所填日期早于此条规则适用期 " + rule.start + "。");
+  if (date && rule.end && date>rule.end) return no("所填日期晚于这条规则的有效期 " + rule.end + "。新批次须另查。");
+  if (rule.tierBy && accountTier && accountTier!=="其他" && !Object.hasOwn(rule.eligibility,accountTier)) return no("所填会员等级不在此条已录的适用范围。");
+  if (rule.id==="icbc-travel" && ["M2","M3"].includes(accountTier) && date && date<"2026-04-01") return wait("M2／M3 的新配置 4 月 1 日后才适用，较早行程查当期条款。");
+  if (rule.channels && leg.channel && !rule.channels.includes(leg.channel)) {
+    if (rule.phase==="book" && leg.booked!=="yes") return wait("若尚未下单，可改去相应平台比较；目前所填渠道不匹配。");
+    return no("本条要求 " + rule.channels.join("／") + " 渠道，这段填写的是 " + leg.channel + "。");
+  }
+  if (departureChoices(leg.origin,leg.type).length){
+    if(rule.level==="ticket"&&rule.places&&!departureChoices(leg.origin,leg.type).some(p=>rule.places.includes(p)))return no("这项车票礼遇不在本次出发城市。");
+    return wait("请先确认 "+leg.origin+" 的具体出发"+(leg.type==="rail"?"车站":"机场")+"，不同地点不能通用。");
+  }
+  if (rule.places && leg.origin && !rule.places.some(p=>normalize(placeKey(p,leg.type))===normalize(placeKey(leg.origin,leg.type)))) {
+    return rule.manual || rule.level==="ticket" ? no("这段的出发地／城市与已录适用范围不符。") : wait("出发地没有命中已录场馆名单，本助手不推荐直接前往；如已更新请查官方。");
+  }
+  if (rule.seats && leg.seat && !rule.seats.includes(leg.seat)) return no("填入的座席不含这项车票礼遇。");
+  const unknown = [];
+  if (!leg.origin && rule.phase!=="book") unknown.push(leg.type==="hotel" ? "住宿地点" : "出发站或城市");
+  if (!date) unknown.push(rule.phase==="book" ? "预计下单日期" : "出行日期");
+  if (rule.channels && !leg.channel) unknown.push("订购或用券渠道");
+  if (rule.seats && !leg.seat) unknown.push("座席");
+  if (rule.international && leg.international!=="yes") unknown.push("是否属符合活动范围的出境航班");
+  if (rule.cathay && leg.cathay!=="yes") unknown.push("国泰营销或承运资格");
+  if (rule.phase==="book" && leg.booked!=="no") unknown.push("是否尚未下单");
+  if (rule.tierBy && !Object.hasOwn(rule.eligibility,accountTier)) unknown.push("会员／卡片等级");
+  if (unknown.length) return wait("待补：" + unknown.join("、") + "。");
+  if (rule.phase==="book") return result("offer","按参考下单日及所填条件可去原平台查活动；领取库存和券的订单有效期另查。");
+  if (rule.level==="ticket") return result("yes","出发站和座席符合已录车票规则；核对车票有效，按港铁现场指引前往。");
+  if (rule.level==="lead") return wait("只有公开入口或部分规则，不能凭它确认这段能用。录入原 App 已查明的具体权益后再匹配。");
+  if (status==="ready") return result("yes","你已确认这段的资格、余次与场馆／订单。跨段共用额度须另核对，现场以原平台为准。");
+  if (rule.referenceOnly) return wait("该等级的公开额度对照："+rule.eligibility[accountTier]+"。核对本人的已用次数、激活状态和本次服务点后兑换；标准额度不是剩余余额。");
+  return wait("公开规则可作为候选。请核对本人资格、余次、准确场馆／订单和预约后再用。");
+};
+
+function parseRoute(value, year="2026") {
+  const rows = String(value||"").split(/[；;\r\n]+/).map(x=>x.trim()).filter(Boolean).slice(0,16);
+  return rows.map(line=>{
+    let day = (line.match(/\b\d{4}-\d{2}-\d{2}\b/)||[])[0]||"";
+    const d=line.match(/(?:(\d{4})年)?(\d{1,2})月(\d{1,2})[日号號]/);
+    if (!day && d) day=(d[1]||year)+"-"+d[2].padStart(2,"0")+"-"+d[3].padStart(2,"0");
+    const validDate=x=>/^\d{4}-\d{2}-\d{2}$/.test(x) && !Number.isNaN(Date.parse(x)) && new Date(x).toISOString().slice(0,10)===x;
+    const s = line.replace(/\b\d{4}-\d{2}-\d{2}\b|(?:\d{4}年)?\d{1,2}月\d{1,2}[日号號]/,"").trim();
+    let type="";
+    if (/接机|送机|接送|接站|送站/.test(s)) type="transfer";
+    else if (/打[车車]|滴滴|网约车|網約車/.test(s)) type="ride";
+    else if (/飞机|飛機|起[飞飛]|[飞飛]往|[飞飛]到|机票|機票|航班|机[场場]|機場|\b(HKG|CAN|PVG|SZX)\b/i.test(s.replace(/[（(][^）)]*[）)]/g,""))) type="flight";
+    else if (/高[铁鐵]|动车|動車|西九[龙龍]|广州南|深圳北|12306/.test(s)) type="rail";
+    else if (/住|酒店|hotel/i.test(s)) type="hotel";
+    else if (/购物|买东西|京东|淘宝/.test(s)) type="shopping";
+    else if (/吃饭|餐饮|餐厅|外卖/.test(s)) type="dining";
+    const head=s.split(/→|->|坐|乘|起飞|出发|飞往|飛往|到|去|打[车車]|入住|住|\(|（/)[0].replace(/^从|^由/,"").replace(/^[，,\s]+|[，,\s]+$/g,"");
+    let origin="";
+    if (type) {
+      if (type==="hotel") origin=s.match(/入住(.+?)(?:[（(]|$)/)?.[1]?.trim()||head;
+      else if (head && !/^(打车|高铁|航班|机场|接机|送机|接站|送站)$/.test(head)) origin=placeKey(head,type);
+    }
+    let destination="";
+    if(["rail","flight"].includes(type)){
+      const clean=s.replace(/[（(][^）)]*[）)]/g,"").split(/[，,]/)[0].replace(/^(?:(?:我(?:要|想)|计划|准备|想)?(?:坐|乘坐|乘)?(?:高铁|高鐵|动车|飞机|飛機|航班))\s*/,"").trim();
+      const pair=clean.match(/(?:从|由)\s*(.+?)\s*(?:到|前往|飞往|飛往|去|→|->)\s*(.+)$/)||
+        clean.match(/^\s*(.+?)\s*(?:到|前往|飞往|飛往|去|→|->)\s*(.+)$/);
+      if(pair){
+        const strip=x=>x.trim().replace(/(?:坐|乘坐|乘)?(?:高铁|高鐵|动车|飞机|飛機|航班).*$/,"").replace(/(?:起飞|出发)$/,"").trim();
+        const from=strip(pair[1]),to=strip(pair[2]);
+        if(from)origin=placeKey(from,type);
+        destination=to;
+      }
+    }
+    const from = s.match(/[（(]([^）)]+)[）)]/g)?.join(" ")||"";
+    const channel=channels.find(x=>from.toLowerCase().includes(x.toLowerCase()) || (x==="12306／港铁" && /12306|港铁/.test(from)))||"";
+    const seat=[...seats].sort((a,b)=>b.length-a.length).find(x=>s.includes(x+"座"))||"";
+    const terminal=type==="flight"?(head.match(/T\s*\d{1,2}/i)?.[0]?.toUpperCase().replace(/\s/g,"")||""):"";
+    return {label:s, type, origin, destination, date:validDate(day)?day:"", channel, seat, terminal, party:"", booked:"", bookDate:"",international:"",cathay:"", checks:{}};
+  });
+}
+
+const sectionOf = (product, products) =>
+  products.find(([id])=>id===product)?.[1]==="旅行与生活会员"?"platform":"credit";
+function sectionForRule(rule,products){
+  return rule.section || (rule.manual || rule.products?.some(p=>sectionOf(p,products)==="platform")?"platform":"credit");
+}
+function summarizeWallet(rules,wallet,date,products){
+ const groups=new Map(), pending=[], expired=[], conflicts=[],unavailable=[];
+ for(const rule of rules){
+  if(rule.phase==="book"||rule.level==="lead")continue;
+  const entry=wallet[rule.id]||{}, end=[entry.end,rule.end].filter(Boolean).sort()[0]||"";
+  if(entry.status==="empty"){unavailable.push(rule.id);continue;}
+  if(end&&end<date){expired.push(rule.id);continue;}
+  if(entry.status!=="confirmed"||entry.remaining===""||entry.remaining==null||!entry.pool?.trim()||!entry.unit||!end||!entry.checked||entry.checked>date||entry.checked<date.slice(0,8)+"01"||(rule.start&&rule.start>date)){
+   pending.push(rule.id);continue;
+  }
+  const n=Number(entry.remaining);
+  if(!Number.isFinite(n)||n<0||!Number.isInteger(n)){pending.push(rule.id);continue;}
+  const key=rule.sharedReferencePool?"shared:"+rule.sharedReferencePool:entry.pool.trim().toLowerCase();
+  const item={...entry,remaining:n,end,id:rule.id,section:sectionForRule(rule,products)};
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(item);
+ }
+ const pools=[],totals={};
+ for(const [pool,entries]of groups){
+  const first=entries[0];
+  if(entries.some(e=>e.remaining!==first.remaining||e.unit!==first.unit||e.end!==first.end||e.checked!==first.checked)){
+   conflicts.push({pool,ids:entries.map(e=>e.id)});continue;
+  }
+  const section=entries.every(e=>e.section===first.section)?first.section:"shared";
+  pools.push({pool,...first,section,ids:entries.map(e=>e.id)});
+  const key=section+":"+first.unit;
+  totals[key]=(totals[key]||0)+first.remaining;
+ }
+ return {pools,totals,pending,expired,conflicts,unavailable,entries:rules.filter(r=>r.level!=="lead"&&r.phase!=="book").length};
+}
+function parseProducts(text,section,products){
+ const aliases={飞猪:"fliggy",携程:"ctrip",去哪儿:"qunar",淘宝:"taobao",淘宝大会员:"taobao",滴滴:"didi","88vip":"88vip",everymile:"hsbc",trip:"trip","trip.com":"trip",京东:"jdplus",京东plus:"jdplus",美团:"meituan",高德:"amap",支付宝:"alipay",微信:"wechat",微信支付:"wechat",云闪付:"unionpayapp",抖音:"douyin",饿了么:"shangou",淘宝闪购:"shangou"};
+ const rows=String(text).split(/[\r\n]+/).map(s=>s.trim()).filter(Boolean);
+ return rows.map((raw,i)=>{
+  const [name,tier=""]=raw.split(/[|｜\t]/).map(s=>s.trim()), key=name.toLowerCase().replace(/\s/g,"");
+  const pool=products.filter(p=>sectionOf(p[0],products)===section);
+  let hits=pool.filter(([id,,n])=>id===key||n.toLowerCase().replace(/\s/g,"")===key||id===aliases[key]);
+  if(!hits.length && key.length>=2)hits=pool.filter(([, ,n])=>n.toLowerCase().replace(/\s/g,"").includes(key));
+  return {raw,line:i+1,id:hits.length===1?hits[0][0]:"",name:hits.length===1?hits[0][2]:name,tier,error:hits.length===1?"":hits.length?"卡种有多个版本，请填写完整名称":"未匹配到此分区的产品，请先用下方选项或手动录入"};
+ });
+}
+function parseBenefits(text){
+ const typeNames={高铁:"rail",航班:"flight",打车:"ride",接送:"transfer",住宿:"hotel",购物:"shopping",餐饮:"dining"};
+ return String(text).split(/[\r\n]+/).map(s=>s.trim()).filter(Boolean).map((raw,i)=>{
+  const [group,source,name,kind,remaining,unit,end,pool,checked,city="",channel="",terms=""]=raw.split(/[|｜\t]/).map(s=>s.trim());
+  const type=typeNames[kind]||kind, section={"信用卡":"credit","平台":"platform"}[group];
+  const validDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d||"")&&!Number.isNaN(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d;
+  const errors=[];
+  if(!section)errors.push("首列填写信用卡或平台");
+  if(!source||!name)errors.push("缺来源或名称");
+  if(!["rail","flight","ride","transfer","hotel","shopping","dining"].includes(type))errors.push("类别填高铁、航班、打车、接送、住宿、购物或餐饮");
+  if(remaining===undefined||remaining===""||!/^\d+$/.test(remaining))errors.push("余量填非负整数");
+  if(!["次","张","点","晚"].includes(unit))errors.push("单位填次、张、点或晚");
+  if(!validDate(end)||!validDate(checked)||checked>end)errors.push("检查到期日和核对日，格式 YYYY-MM-DD");
+  if(!pool)errors.push("缺额度池名称");
+  const key=[section,source,name,pool].join("|");
+  return {raw,line:i+1,error:errors.join("；"),key,section,source,name,type,remaining,unit,end,pool,checked,city,channel,terms};
+ });
+}
+
+let backendReady=false, backendVersion=0, backendDirty=false, backendBusy=false, backendTimer, backendBlocked=false;
+let pendingProducts=[], pendingBenefits=[];
+function queueBackend(){
+ if(!backendReady){$("saveStatus").textContent="已保存到当前浏览器；本机后台尚未连接";return;}
+ backendDirty=true;
+ $("saveStatus").textContent="正在保存到本机后台…";
+ clearTimeout(backendTimer);
+ backendTimer=setTimeout(flushBackend,250);
+}
+async function flushBackend(){
+ if(!backendReady||backendBusy||!backendDirty||backendBlocked)return;
+ backendBusy=true;backendDirty=false;
+ let failed=false;
+ try{
+  const response=await fetch("/api/state",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({state,version:backendVersion}),keepalive:true});
+  const result=await response.json();
+  if(!response.ok){if(response.status===409)backendBlocked=true;throw new Error(result.error||"保存失败");}
+  backendVersion=result.version;
+  $("saveStatus").textContent="已保存到本机后台 · "+new Date(result.updated).toLocaleTimeString("zh-CN");
+  $("retrySave").hidden=true;
+ }catch(error){
+  failed=true;
+  backendDirty=true;
+  $("saveStatus").textContent="后台未保存："+error.message+"。本浏览器副本已保留，可先导出档案。";
+  $("retrySave").hidden=backendBlocked;
+ }finally{
+  backendBusy=false;
+  if(backendDirty&&!failed&&!backendBlocked)backendTimer=setTimeout(flushBackend,50);
+ }
+}
+async function connectBackend(){
+ if(!/^https?:$/.test(location.protocol))return;
+ document.querySelector("main").inert=true;
+ $("demo").disabled=$("clear").disabled=true;
+ try{
+  const response=await fetch("/api/state");
+  if(!response.ok)throw new Error("未启用本机服务");
+  const result=await response.json();
+  backendVersion=result.version;backendReady=true;$("adminLink").hidden=false;
+  if(result.state){
+   if(JSON.stringify(state)!==JSON.stringify(result.state)){
+    try{localStorage.setItem("travel-perks-before-backend",JSON.stringify(state));}catch{}
+   }
+   state={...initial(),...result.state};
+   all();
+   try{localStorage.setItem(localKey,JSON.stringify(state));}catch{}
+   $("saveStatus").textContent="已恢复本机后台档案 · "+new Date(result.updated).toLocaleString("zh-CN");
+  }else{
+   queueBackend();
+  }
+ }catch{
+  $("saveStatus").textContent="未连接本机后台，当前仅保存在浏览器；可导出备份。";
+ }finally{
+  document.querySelector("main").inert=false;
+  $("demo").disabled=$("clear").disabled=false;
+ }
+}
+function walletEditor(rule){
+ if(rule.phase==="book"||rule.level==="lead")return "";
+ const w=state.wallet[rule.id]||{};
+ const field=(key,label,type,value)=>'<label><span>'+html(label)+'</span><input type="'+type+'" data-wallet="'+html(rule.id)+'" data-wallet-field="'+key+'" value="'+html(value??"")+'"'+(type==="number"?' min="0" max="999999" step="1"':"")+'></label>';
+ const select=(key,label,pairs,value)=>'<label><span>'+html(label)+'</span><select data-wallet="'+html(rule.id)+'" data-wallet-field="'+key+'">'+options(pairs,value,"未填")+'</select></label>';
+ return '<details class="wallet-edit"><summary>记一下还剩多少'+(w.status==="confirmed"?" · 已核对":"")+'</summary><p class="muted">照原 App 填实际余量。同一张券有多个入口时，用相同的记录名。</p><div class="fields">'+
+  select("status","个人领取状态",[["confirmed","已在原平台核对"],["pending","还未确认"],["empty","未获得／没有余量"]],w.status)+
+  field("remaining","实际剩余","number",w.remaining)+select("unit","单位",["次","张","点","晚"],w.unit)+
+  field("pool","给这份余额起个名字","text",w.pool)+field("end","到期日","date",w.end||rule.end)+field("checked","实际核对日","date",w.checked)+
+  '</div><small>按你核对时的余额保存，不自动扣次。</small></details>';
+}
+function renderWalletSummary(){
+ const summary=summarizeWallet(active(),state.wallet,today(),data.products);
+ const sectionName={credit:"信用卡",platform:"平台优惠",shared:"共用权益"};
+ const totals=Object.entries(summary.totals).map(([key,n])=>{
+  const [category,unit]=key.split(":");
+  return '<div class="metric"><strong>'+html(n)+' '+html(unit)+'</strong><small>'+html(sectionName[category])+' · 已记余量</small></div>';
+ }).join("");
+ const credit=state.holdings.filter(id=>sectionOf(id,data.products)==="credit").length;
+ const platform=state.holdings.length-credit;
+ $("walletSummary").innerHTML=(state.holdings.length?'<p class="muted">已保存 '+platform+' 个平台、'+credit+' 张卡或会籍。实际余量可以稍后补记。</p>':"")+
+ (totals?'<div class="metrics">'+totals+'</div><small>按你记录的余额统计，同一份只算一次；行程还需满足使用条件。</small>':"")+
+ (summary.conflicts.length?'<p class="notice">有重复记录的余额对不上，暂时没有加进合计。展开详细权益，更新这些记录：'+html(summary.conflicts.map(x=>x.pool).join("、"))+'。</p>':"");
+}
+function walletMatch(rule,leg,result){
+ if(!result)return null;
+ const entry=state.wallet[rule.id]||{};
+ if(result.key==="no")return result;
+ if(entry.status==="empty"||(entry.status==="confirmed"&&entry.remaining!==""&&entry.remaining!=null&&Number(entry.remaining)===0))
+  return {key:"no",reason:"本人档案标记为未领取或无剩余量。"};
+ if(entry.end&&leg.date&&leg.date>entry.end)return {key:"no",reason:"出行日晚于本人记录的到期日 "+entry.end+"。"};
+ const summary=summarizeWallet(active(),state.wallet,today(),data.products);
+ if(summary.conflicts.some(x=>x.ids.includes(rule.id)))return {key:"check",reason:"同一额度池有冲突记录，请先统一余额，再作行程判断。"};
+ return result;
+}
+function previewTable(rows,kind){
+ return '<div class="table-wrap"><table><thead><tr><th>行</th><th>识别结果</th><th>状态</th></tr></thead><tbody>'+rows.map(x=>'<tr><td>'+x.line+'</td><td>'+html(x.name)+(x.tier?' · '+html(x.tier):"")+'</td><td>'+html(x.error||(kind==="product"&&state.holdings.includes(x.id)?"已记录；有等级时更新等级":"可加入"))+'</td></tr>').join("")+'</tbody></table></div>';
+}
+function setupLedger(){
+ $("previewProducts").onclick=()=>{
+  pendingProducts=parseProducts($("bulkCredit").value,"credit",data.products).concat(parseProducts($("bulkPlatform").value,"platform",data.products));
+  $("productPreview").innerHTML=previewTable(pendingProducts,"product");
+  $("commitProducts").disabled=!pendingProducts.length||pendingProducts.some(x=>x.error);
+  $("productImportStatus").textContent=pendingProducts.some(x=>x.error)?"请修正未识别的行，再一起加入。":pendingProducts.length+" 项等待确认。";
+ };
+ for(const id of ["bulkCredit","bulkPlatform"])$(id).oninput=()=>{$("commitProducts").disabled=true;};
+ $("commitProducts").onclick=()=>{
+  if(!pendingProducts.length||pendingProducts.some(x=>x.error))return;
+  for(const p of pendingProducts){if(!state.holdings.includes(p.id))state.holdings.push(p.id);if(p.tier)state.tiers[p.id]=p.tier;}
+  $("productImportStatus").textContent="本批 "+pendingProducts.length+" 项已归档，已有记录未重复添加。";
+  pendingProducts=[];$("commitProducts").disabled=true;all();save();
+ };
+ $("previewBenefits").onclick=()=>{
+  pendingBenefits=parseBenefits($("bulkBenefits").value);
+  $("benefitPreview").innerHTML=previewTable(pendingBenefits,"benefit");
+  $("commitBenefits").disabled=!pendingBenefits.length||pendingBenefits.some(x=>x.error);
+  $("benefitImportStatus").textContent=pendingBenefits.some(x=>x.error)?"检查错误行，确认无误后再加入。":pendingBenefits.length+" 条；同来源、名称和额度池重复导入时更新现有记录。";
+ };
+ $("bulkBenefits").oninput=()=>{$("commitBenefits").disabled=true;};
+ $("commitBenefits").onclick=()=>{
+  if(!pendingBenefits.length||pendingBenefits.some(x=>x.error))return;
+  for(const b of pendingBenefits){
+   const id="import-"+encodeURIComponent(b.key);
+   const rule={id,manual:true,section:b.section,source:b.source,name:b.name,kind:types[b.type],types:[b.type],end:b.end,terms:b.terms||"请按原券面核对门槛与车型",action:"到本人账户和具体订单核对。",...(b.city?{places:[b.city]}:{}),...(b.channel?{channels:[b.channel]}:{})};
+   const old=state.manual.findIndex(r=>r.id===id);
+   if(old===-1)state.manual.push(rule);else state.manual[old]=rule;
+   state.wallet[id]={status:"confirmed",remaining:Number(b.remaining),unit:b.unit,end:b.end,pool:b.pool,checked:b.checked};
+   for(const leg of state.legs)if(leg.checks)delete leg.checks[id];
+  }
+  $("benefitImportStatus").textContent=pendingBenefits.length+" 条已归档，已更新汇总。";
+  pendingBenefits=[];$("commitBenefits").disabled=true;all();save();
+ };
+ $("inventory").addEventListener("change",event=>{
+  const target=event.target,id=target.dataset.wallet,key=target.dataset.walletField;
+  if(!id||!key)return;
+  state.wallet[id]||={};
+  state.wallet[id][key]=target.value.trim();
+  for(const leg of state.legs)if(leg.checks)delete leg.checks[id];
+  renderWalletSummary();matching();save();
+ });
+ $("exportProfile").onclick=()=>{
+  const file=new Blob([JSON.stringify({schema:"travel-perks-profile-v2",exported:new Date().toISOString(),state},null,2)],{type:"application/json"});
+  const url=URL.createObjectURL(file),a=document.createElement("a");a.href=url;a.download="我的权益档案-"+today()+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ };
+ $("restoreProfile").onchange=async event=>{
+  try{
+   const file=event.target.files[0];if(!file)return;if(file.size>1_000_000)throw new Error("档案太大");
+   const parsed=JSON.parse(await file.text()),next=parsed.state;
+   if(parsed.schema!=="travel-perks-profile-v2"||!next||!Array.isArray(next.holdings)||!Array.isArray(next.manual)||!Array.isArray(next.legs)||!next.wallet||typeof next.wallet!=="object"||Array.isArray(next.wallet))throw new Error("不是有效的权益档案");
+   if(!confirm("用这份档案替换本页的记录？规则后台的进度保持不变。"))return;
+   state={...initial(),...next};all();save();$("restoreStatus").textContent="已恢复档案。";
+  }catch(error){$("restoreStatus").textContent="未恢复："+error.message;}
+ };
+ $("retrySave").onclick=flushBackend;
+}
+
+const travelTypes = ["rail","flight","ride","transfer","hotel"];
+const isTravelRule = rule => !["daily","archived"].includes(rule.scope) && (rule.scope === "travel" || (rule.types || []).some(type => travelTypes.includes(type)));
+const travelRules = rules => rules.filter(isTravelRule).map(rule => ({...rule,types:(rule.types || []).filter(type => travelTypes.includes(type))}));
+function allowanceText(value, period="每权益年度") {
+ if(value===0)return "不含此项标准配额";
+ if(value==="shared")return "从本期共用额度扣次";
+ if(value==="unlimited")return "不限次 · 仍需符合订单条件";
+ if(value==null)return "次数未取得完整条款";
+ return period+" "+value+" 次";
+}
+function travelSummary(profile, rules = [], tier="") {
+ if(profile?.tierBenefits){
+  const g=profile.tierBenefits,known=g.tiers.includes(tier);
+  const quick=profile.title==="飞猪"?{
+   air:"飞猪本人机票；起飞前12小时兑换。",rail:"飞猪本人境内火车票；发车前5小时内兑换。",
+   transfer:"飞猪本人机票；起飞前3天起兑换，预约行程8—70公里。",transfer7:"F4起；本人机票及指定距离、车型条件。",
+   "hotel-transfer":"境内日历房，实付平均每晚≥500元；入住期间用。", "rail-vip":"站内迎送礼宾；不是到车站的网约车。", "airport-vip":"F6专享；看服务机场和预约时段。"
+  }:{air:"携程适用机票，激活后看支持的航站楼。",rail:"本人携程火车票；先完成权益激活，再选服务点。",security:"携程适用机票；与贵宾厅分开计次。","car-upgrade":"境内适用接送机订单；升级车型，仍需付车费。"};
+  return g.benefits.filter(b=>!known||b.allowance[tier]!==0).map(b=>({
+   ...b, title:b.title+(known?" · "+allowanceText(b.allowance[tier],b.period):""),
+   condition:(b.cost?b.cost+"；":"")+b.condition,
+   brief:(b.cost?b.cost+"；":"")+(quick[b.id]||"仅有对应权益标签的酒店／房型；在订单页选择或兑换。"),
+   status:b.evidence, sourceDate:"见逐项来源",sourceIds:b.sourceIds
+  }));
+ }
+ if (profile && Array.isArray(profile.travelMajor)) return profile.travelMajor;
+ return travelRules(rules).map(rule => ({title:rule.kind,condition:rule.name,url:rule.url,status:rule.level === "lead" ? "条件待核实" : "按条款核对",types:rule.types}));
+}
+
+const normalizeMembership = value => String(value||"").normalize("NFKC").toLowerCase().replace(/[\s_·.\-]/g,"");
+function lookupMemberships(text,products,profiles={}){
+ const aliases={
+  jdplus:["京东","京东plus","京东plus会员","jdplus","京東plus"],
+  "88vip":["88vip","淘宝88vip","淘寶88vip","88vip会员","淘宝88vip会员","淘寶88vip會員"],
+  taobao:["淘宝大会员","淘寶大會員","淘宝","淘寶"],
+  fliggy:["飞猪","飞猪会员","飞猪f会员","fliggy"],
+  ctrip:["携程","携程会员","携程中国版","ctrip"],
+  qunar:["去哪儿","去哪儿会员"],meituan:["美团","美团会员"],
+  didi:["滴滴","滴滴会员"],amap:["高德","高德打车","高德地图"],
+  alipay:["支付宝","支付宝会员"],wechat:["微信","微信支付","微信券包"],
+  unionpayapp:["云闪付"],shangou:["饿了么","淘宝闪购"],douyin:["抖音"],
+  hsbc:["everymile","汇丰everymile","滙豐everymile"],
+  trip:["trip.com","tripcom","trip.complatinum"]
+ };
+ return String(text||"").split(/[、,，;；\n]+|以及|还有/).map(x=>x.trim()).filter(Boolean).slice(0,40).map(raw=>{
+  let name=raw.replace(/^(?:我有|我拥有|我已有|拥有|有|以及|我是)\s*/,"").trim(),tier="";
+  const fm=name.match(/(?:[|｜]\s*)?(F[1-6])\s*(?:会员)?$/i);
+  if(fm){tier=fm[1].toUpperCase();name=name.slice(0,fm.index).trim();}
+  const split=name.split(/[|｜]/);
+  if(split.length>1){name=split[0].trim();tier=split[1].trim()||tier;}
+  if(/携程/.test(name)){
+   const ct=name.match(/(黑钻|金钻|钻石|铂金|黄金|白银|普通)\s*(?:会员|贵宾)?$/);
+   if(ct){tier=ct[1];name=name.slice(0,ct.index).trim();}
+  }
+  const key=normalizeMembership(name);
+  const matches=products.map(([id,group,full])=>{
+   const title=profiles[id]?.title||full;
+   const terms=[id,full,title,...(aliases[id]||[])].map(normalizeMembership);
+   const exact=key&&terms.includes(key);
+   const partial=key.length>=2&&terms.some(t=>t.includes(key));
+   return {id,title,group,tier,score:exact?2:partial?1:0};
+  }).filter(x=>x.score).sort((a,b)=>b.score-a.score);
+  const exact=matches.filter(x=>x.score===2);
+  return {raw,name,tier,matches:exact.length?exact:matches.slice(0,6),exact:exact.length===1};
+ });
+}
+function mergeMemberships(state,items){
+ const holdings=new Set(state.holdings),tiers={...state.tiers};
+ for(const item of items){holdings.add(item.id);if(item.tier)tiers[item.id]=item.tier;}
+ const legs=(state.legs||[]).map(leg=>({...leg,checks:{}}));
+ return {...state,holdings:[...holdings],tiers,legs};
+}
+
+let membershipComposing=false;
+function membershipSummary(id,{preview=false,tier=""}={}){
+ const p=data.platformProfiles?.[id], title=p?.title||names.get(id)||id, level=tier||state.tiers[id]||"";
+ const group=p?.tierBenefits,known=group?.tiers.includes(level);
+ const items=travelSummary(p,data.rules.filter(r=>r.products.includes(id)),level);
+ const tierPicker=group?'<label class="summary-tier"><span>'+html(title)+'等级</span><select data-summary-tier="'+html(id)+'" data-preview="'+String(preview)+'" aria-label="'+html(title)+'权益等级">'+options(group.tiers,level,"选等级，立即看次数")+'</select></label>':"";
+ const pool=group?.pool;
+ const quota=group?(known?(pool?'<p class="quota-highlight"><strong>本期共用 '+html(pool.allowance[level])+' 次</strong><br><small>'+html(pool.start)+' 至 '+html(pool.end)+' · 兑换还需里程</small></p><p class="section-caption">'+html(pool.note)+'</p>':'<p class="section-caption">下面是等级标准年额度；每项分别计算。实际剩余以已领、已用和账户周期为准。</p>'):'<p class="section-caption">先选等级看具体次数，也可展开各等级对照表。标准额度不代表本人剩余。</p>'):"";
+ const evidenceLabel=group&&known?'<p class="evidence-label">'+(id==="ctrip"&&["普通","白银","黄金","铂金"].includes(level)?"资料状态：此等级部分额度为2024—2025历史对照，尚无本期完整官方条款。":id==="ctrip"&&level==="黑钻"?"资料状态：交通次数有2026对照；部分酒店次数沿用历史表。":"资料状态：已按2026公开资料对照；未直读原App当前条款与个人余量。")+'</p>':"";
+ const notIncluded=known?group.benefits.filter(b=>b.allowance[level]===0):[];
+ const excluded=notIncluded.length?'<details><summary>此等级不含的标准项目（'+notIncluded.length+'）</summary><p>'+notIncluded.map(b=>html(b.title)).join('、')+'。另购服务或额外领到的券可单独补录。</p></details>':"";
+ const matrix=group?'<details><summary>各等级次数对照</summary><p class="section-caption">'+(pool?'共用额度，不是每项各有一次额度。':"年额度参考；0表示对照表未列标准赠送，不影响另购或获赠的券。")+'</p><div class="table-wrap"><table class="tier-matrix"><thead><tr><th>等级</th>'+(pool?'<th>共用次数</th>':"")+group.benefits.map(b=>'<th>'+html(b.title)+'</th>').join("")+'</tr></thead><tbody>'+group.tiers.map(t=>'<tr><th>'+html(t)+'</th>'+(pool?'<td>'+html(pool.allowance[t])+'</td>':"")+group.benefits.map(b=>'<td>'+html(b.allowance[t]==="shared"?"可兑换":b.allowance[t]==="unlimited"?"不限次":b.allowance[t]??"未取得次数")+'</td>').join("")+'</tr>').join("")+'</tbody></table></div></details>':"";
+ const other=group?.otherBenefits?.length?'<details><summary>其他酒店权益与积分兑换</summary>'+group.otherBenefits.map(b=>'<p><strong>'+html(b.title)+'</strong><br>'+html(b.condition)+'</p>').join("")+'</details>':"";
+ const content=items.length?'<ul>'+items.map(x=>'<li><strong>'+html(x.title)+'</strong><br><small>'+html(x.brief||x.condition)+'</small></li>').join("")+'</ul>':'<p class="notice">'+html(group&&known?"此等级在已录对照中不含上述出行标准配额；可展开其他酒店权益，另购服务或额外券可补录。":p?.travelNotice||"暂未核实到通用出行权益；如有具体旅行券，可单独补录。")+'</p>';
+ const pending=p?.travelPending?.length?'<details><summary>尚待核实的出行项目</summary><ul>'+p.travelPending.map(x=>'<li>'+html(x)+'</li>').join("")+'</ul></details>':"";
+ const sourceLinks=group?'<ul>'+group.sourceIds.map(sid=>{const s=data.tierEvidence[sid];return '<li><a href="'+html(s.url)+'" target="_blank" rel="noopener noreferrer">'+html(s.title)+'</a> · '+html(s.date)+'<br><small>'+html(s.quality)+'</small></li>';}).join("")+'</ul>':"";
+ const details=(items.length||group?'<details><summary>使用条件与资料来源</summary>'+items.map(x=>'<p><strong>'+html(x.title)+'</strong> · '+html(x.status||"按条款核对")+'<br>'+html(x.condition)+(x.url?'<br><a href="'+html(x.url)+'" target="_blank" rel="noopener noreferrer">公开来源</a>':"")+(x.sourceIds?' · 依据：'+x.sourceIds.map(sid=>html(data.tierEvidence[sid].title)).join('；'):"")+(x.sourceDate?' · 资料发布 '+html(x.sourceDate):"")+'</p>').join("")+sourceLinks+'<p class="muted">本次整理：'+html(p?.travelChecked||p?.checked||data.checked)+'</p></details>':"")+pending;
+ return '<article class="'+(preview?"membership-preview-card":"benefit-card")+'" data-summary-product="'+html(id)+'"><header><h3>'+html(title)+(level?' · '+html(level):"")+'</h3>'+
+  (!preview?'<button type="button" class="remove-membership" data-remove-product="'+html(id)+'">移除</button>':"")+'</header>'+tierPicker+quota+evidenceLabel+content+excluded+matrix+other+(p?.travelNotice?'<details><summary>核查范围与资料版本</summary><p>'+html(p.travelNotice)+'</p></details>':"")+details+'</article>';
+}
+function membershipRows(){
+ return lookupMemberships($("membershipInput").value,data.products,data.platformProfiles);
+}
+function renderMembershipLookup(){
+ const rows=membershipRows(),box=$("membershipPreview");
+ box.hidden=!rows.length;
+ if(!rows.length){box.innerHTML="";$("membershipStatus").textContent="";$("addMembership").disabled=true;$("addMembership").textContent="加入我的权益";return;}
+ const exact=rows.every(r=>r.matches.length===1);
+ $("addMembership").disabled=!exact;
+ $("addMembership").textContent=rows.length>1?"全部加入我的权益":"加入我的权益";
+ box.innerHTML=rows.map(row=>{
+  if(row.matches.length===1){
+   const item=row.matches[0],exists=state.holdings.includes(item.id);
+   return '<div><p class="lookup-label">'+(exists?"已在我的权益中":"已识别，确认加入后会保存")+'</p>'+membershipSummary(item.id,{preview:true,tier:item.tier})+'</div>';
+  }
+  if(row.matches.length)return '<p>“'+html(row.raw)+'”有不同版本，请选实际持有的：</p><div class="preview-options">'+row.matches.map(item=>'<button type="button" data-choose-membership="'+html(item.id)+'">'+html(item.title)+'</button>').join("")+'</div>';
+  return '<p>还没有找到“'+html(row.raw)+'”。试试完整会员名称，或先添加一项未收录权益。</p><button type="button" id="openUnlisted">添加未收录权益</button>';
+ }).join('<hr>');
+ $("membershipStatus").textContent=exact?'已识别 '+rows.length+' 项，主要权益已在下方展开。':'请确认名称或选择具体版本；不会把未知名称当作已添加。';
+}
+function addMembershipItems(items){
+ if(!items.length)return;
+ state=mergeMemberships(state,items);
+ all();save();renderMembershipLookup();
+ $("membershipStatus").textContent='已加入 '+items.map(x=>data.platformProfiles?.[x.id]?.title||names.get(x.id)).join("、")+'。全部权益在下方，重复添加不会多记一份。';
+}
+function refreshOnboarding(){
+ const any=state.holdings.length>0||state.manual.length>0;
+ $("continueToJourney").disabled=!any;
+ $("journeyGateHint").textContent=any?"可以继续添加，也可以用这些权益筛选一趟行程。":"先添加一个会员或一张卡，就能继续。";
+ if(!any)$("journeyArea").hidden=true;
+}
+function setupOnboarding(){
+ document.addEventListener("change",event=>{
+  const select=event.target.closest("select[data-summary-tier]");if(!select)return;
+  const id=select.dataset.summaryTier;
+  if(select.dataset.preview==="true"){
+   const rows=membershipRows();
+   $("membershipInput").value=rows.map(row=>row.matches.length===1&&row.matches[0].id===id?(data.platformProfiles[id].title+" "+select.value).trim():row.raw).join("、");
+   renderMembershipLookup();return;
+  }
+  state.tiers[id]=select.value;
+  for(const leg of state.legs)leg.checks={};
+  all();save();
+ });
+ $("addMembership").disabled=true;
+ $("membershipInput").addEventListener("compositionstart",()=>{membershipComposing=true;});
+ $("membershipInput").addEventListener("compositionend",()=>{membershipComposing=false;renderMembershipLookup();});
+ $("membershipInput").addEventListener("input",()=>{if(!membershipComposing)renderMembershipLookup();});
+ $("membershipForm").addEventListener("submit",event=>{
+  event.preventDefault();if(membershipComposing)return;
+  const rows=membershipRows();
+  if(!rows.length||rows.some(r=>r.matches.length!==1)){renderMembershipLookup();return;}
+  addMembershipItems(rows.map(r=>r.matches[0]));
+ });
+ $("membershipPreview").addEventListener("click",event=>{
+  const button=event.target.closest("[data-choose-membership]");
+  if(button){addMembershipItems([{id:button.dataset.chooseMembership}]);return;}
+  if(event.target.id==="openUnlisted"){
+   const form=$("manual");for(let p=form.parentElement;p;p=p.parentElement)if(p.tagName==="DETAILS")p.open=true;
+   form.querySelector('[name="source"]').value=$("membershipInput").value.slice(0,40);
+   form.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+ });
+ $("majorBenefits").addEventListener("click",event=>{
+  const button=event.target.closest("[data-remove-product]");if(!button)return;
+  state.holdings=state.holdings.filter(id=>id!==button.dataset.removeProduct);
+  all();save();renderMembershipLookup();
+ });
+ $("continueToJourney").onclick=()=>{
+  if($("continueToJourney").disabled)return;
+  $("journeyArea").hidden=false;$("route-title").scrollIntoView({behavior:"smooth",block:"start"});
+ };
+ $("backToWallet").onclick=()=>{
+  $("journeyArea").hidden=true;$("inventory-title").scrollIntoView({behavior:"smooth",block:"start"});
+ };
+}
+
+let currentSource="platform";
+function renderSimpleProducts(){
+ const allPlatforms=data.products.filter(([id])=>sectionOf(id,data.products)==="platform");
+ const common=["88vip","fliggy","ctrip","taobao","didi","amap","qunar","meituan"];
+ const tile=([id,,full])=>{
+  const p=data.platformProfiles?.[id]||{title:full,badge:full.slice(0,1),hint:"查看已有权益"};
+  const selected=state.holdings.includes(id);
+  return '<button type="button" class="platform-tile'+(selected?' selected':'')+'" data-product="'+html(id)+'" aria-pressed="'+selected+'" aria-label="'+html(p.title)+'"><span class="brand" style="--brand-bg:'+html(p.tint||"#edf5ef")+';--brand-ink:'+html(p.color||"#24614d")+'">'+html(p.badge)+'</span><span><strong>'+html(p.title)+'</strong><small>'+html(p.hint)+'</small></span><span class="tick">'+(selected?"✓":"")+'</span></button>';
+ };
+ if(currentSource==="platform"){
+  const q=normalize($("search").value);
+  const items=allPlatforms.filter(p=>!q||normalize(p[2]).includes(q)||normalize(data.platformProfiles?.[p[0]]?.title).includes(q));
+  const first=common.map(id=>items.find(p=>p[0]===id)).filter(Boolean);
+  const rest=items.filter(p=>!common.includes(p[0]));
+  $("products").innerHTML='<div data-section="platform" class="platforms">'+first.map(tile).join("")+'</div>'+
+   (rest.length?'<details class="all-products"'+(rest.some(p=>state.holdings.includes(p[0]))?' open':'')+'><summary>更多平台（支付宝、微信、抖音等）</summary><div class="platforms">'+rest.map(tile).join("")+'</div></details>':"");
+ }else{
+  const q=normalize($("search").value);
+  const list=data.products.filter(([id,g,n])=>sectionOf(id,data.products)==="credit"&&(!q||normalize(g+n).includes(q)||state.holdings.includes(id)));
+  $("products").innerHTML='<p class="muted">按卡片完整名称选，白金卡也可能有不同版本。</p><div data-section="credit" class="holdings">'+["香港信用卡","内地信用卡","卡组织与会籍"].map(group=>{
+   const products=list.filter(p=>p[1]===group);
+   return '<div class="panel"><h3>'+html(group)+'</h3>'+products.map(([id,,name])=>'<label class="choice"><input type="checkbox" data-product="'+id+'"'+(state.holdings.includes(id)?' checked':'')+'><span>'+html(name)+'</span></label>').join("")+'</div>';
+  }).join("")+'</div>';
+ }
+ $("platformTab").setAttribute("aria-pressed",String(currentSource==="platform"));
+ $("creditTab").setAttribute("aria-pressed",String(currentSource==="credit"));
+ const platform=state.holdings.filter(id=>sectionOf(id,data.products)==="platform").length;
+ $("selectionCount").textContent=state.holdings.length?"已选 "+platform+" 个平台、"+(state.holdings.length-platform)+" 张卡或会籍":"选你已经有的，不用为了查权益新开会员";
+}
+function renderMajorBenefits(){
+ const profiles=data.platformProfiles||{};
+ $("majorBenefits").innerHTML=state.holdings.length?state.holdings.map(id=>membershipSummary(id)).join(""):'<p class="empty-state">先输入已有会员，例如“淘宝88VIP、飞猪、携程”。不用填写行程。</p>';
+ $("allMajorBenefits").innerHTML=Object.keys(profiles).filter(id=>!state.holdings.includes(id)).map(id=>membershipSummary(id,{preview:true})).join("");
+ refreshOnboarding();
+}
+function setupSimpleUI(){
+ setupOnboarding();
+ $("platformTab").onclick=()=>{currentSource="platform";holdings();};
+ $("creditTab").onclick=()=>{currentSource="credit";holdings();};
+ $("products").addEventListener("click",event=>{
+  const button=event.target.closest("button[data-product]");
+  if(!button)return;
+  const id=button.dataset.product;
+  state.holdings=state.holdings.includes(id)?state.holdings.filter(p=>p!==id):[...state.holdings,id];
+  holdings();tierFields();inventory();matching();save();
+  if(state.holdings.includes(id)){$("membershipInput").value=data.platformProfiles?.[id]?.title||names.get(id);renderMembershipLookup();}
+ });
+ $("tripDate").addEventListener("change",()=>{
+  state.tripDate=$("tripDate").value;
+  for(const leg of state.legs){leg.date=state.tripDate;leg.checks={};}
+  legCards();save();
+ });
+ $("legs").addEventListener("click",event=>{
+  const button=event.target.closest("button[data-station]");
+  if(!button)return;
+  const index=Number(button.closest("[data-leg]").dataset.leg);
+  state.legs[index].origin=button.dataset.station;state.legs[index].checks={};
+  legCards();save();
+ });
+}
+
+const data = JSON.parse(document.getElementById("rule-data").textContent);
+const names = new Map(data.products.map(([id,,name])=>[id,name]));
+const $ = id => document.getElementById(id);
+const html = value => String(value??"").replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const options = (pairs, selected="", placeholder="未填") => '<option value="">'+html(placeholder)+'</option>'+pairs.map(v=> {
+  const [k,caption]=Array.isArray(v)?v:[v,v];
+  return '<option value="'+html(k)+'"'+(k===selected?' selected':'')+'>'+html(caption)+'</option>';
+}).join("");
+const localKey="travel-perks-v1";
+const initial=()=>({holdings:[], tiers:{}, manual:[], wallet:{}, legs:[], routeText:"",tripDate:"", demo:false});
+let state=initial();
+try {
+ const saved=JSON.parse(localStorage.getItem(localKey));
+ if (saved && Array.isArray(saved.holdings) && Array.isArray(saved.legs) && Array.isArray(saved.manual)) state={...state,...saved};
+} catch { /* Some browsers disable storage for local files. */ }
+function save(){
+ try {localStorage.setItem(localKey,JSON.stringify(state));}
+ catch {$("storageNote").textContent="这是本地页面。当前浏览器不允许保存；关闭页面后本次所填内容会消失。";}
+ queueBackend();
+}
+const labels={yes:"符合已填条件",check:"再确认一下",offer:"可以去领",no:"这段不能用"};
+const tiers={icbc:["M2","M3","M4","M5","M6","M7 / M7+","其他"], fliggy:["F1","F2","F3","F4","F5","F6","其他"], ctrip:["普通","白银","黄金","铂金","钻石","金钻","黑钻","其他"], qunar:[], taobao:["黑钻","其他等级"],jdplus:["正式 PLUS","试用 PLUS","普通账户"]};
+const today=()=>{
+ if (state.demo) return "2026-11-22";
+ const now=new Date(), pad=n=>String(n).padStart(2,"0");
+ return now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+};
+const active=()=>travelRules(data.rules.filter(r=>r.products.some(p=>state.holdings.includes(p))).concat(state.manual));
+const productLabel=r=>r.manual?r.source:r.products.length?r.products.map(id=>names.get(id)).join(" ／ "):"港铁车票座席";
+const kindText=r=>r.level==="reference"?"等级额度公开对照":r.level==="lead"?"公开线索":r.phase==="book"?"公开活动":r.manual?"本人手动记录":"公开条款";
+function markupRule(r,result=null,controls=""){
+ const period=r.start||r.end?"<small>"+(r.phase==="book"?"活动窗口":"已录适用期")+"："+html(r.start||"以平台为准")+" → "+html(r.end||"以最新条款为准")+"</small>":"";
+ return '<article class="rule"><div class="pill '+html(result?.key||"")+'">'+html(result?labels[result.key]:kindText(r))+'</div><h3>'+html(r.name)+'</h3><small>'+html(productLabel(r))+'</small>'+
+   (result?'<p>'+html(result.reason)+'</p>':'')+
+   '<details><summary>怎么用 · 条件与来源</summary><p>'+html(r.terms)+'</p>'+period+
+   (r.tierBy&&Object.hasOwn(r.eligibility,state.tiers[r.tierBy])?'<p>所选等级 '+html(state.tiers[r.tierBy])+'：'+html(r.eligibility[state.tiers[r.tierBy]])+'；实际剩余以账户为准。</p>':"")+
+   '<p><strong>下一步：</strong>'+html(r.action)+'</p>'+
+   (r.places&&!r.manual?'<details><summary>已录场馆地点（'+r.places.length+'）</summary><p>'+html(r.places.join("、"))+'</p></details>':"")+
+   '<p class="muted">资料整理：'+html(r.checked||data.checked)+'</p><div class="actions">'+(r.url?'<a target="_blank" rel="noopener noreferrer" href="'+html(r.url)+'">资料来源</a>':'<small>以本人原券面为准</small>')+controls+'</div></details></article>';
+}
+function holdings(){
+ renderSimpleProducts();
+}
+function tierFields(){
+ $("tiers").innerHTML=Object.entries(tiers).filter(([id])=>state.holdings.includes(id)).map(([id,level])=>{
+   const field=level.length?'<select data-tier="'+id+'">'+options(level,state.tiers[id],"未确认")+'</select>':'<input type="text" maxlength="20" data-tier="'+id+'" value="'+html(state.tiers[id]||"")+'" placeholder="照 App 所示填写">';
+   const title=data.platformProfiles?.[id]?.title||names.get(id);
+   return '<label><span>'+html(title)+'等级（不知道可先跳过）</span>'+field+'</label>';
+ }).join("");
+}
+function inventory(){
+ const rs=active();
+ const verified=rs.filter(x=>!x.manual&&!x.phase&&!["lead","reference"].includes(x.level)).length;
+ $("inventoryMeta").textContent=state.holdings.length+" 项持有产品 · "+verified+" 条出行公开条款 · "+rs.filter(x=>x.level==="reference").length+" 条等级额度对照 · "+rs.filter(x=>x.level==="lead").length+" 条需查线索 · "+travelRules(state.manual).length+" 条出行手动记录。标准额度与实际剩余分开记录。";
+ const layer=(rs,title,expand)=>rs.length?'<details class="space"'+(expand?' open':'')+'><summary>'+html(title)+' · '+rs.length+'</summary>'+rs.map(r=>{
+   const remove=r.manual?'<button class="danger" data-remove-manual="'+html(r.id)+'">移除此券</button>':"";
+   return markupRule(r,null,remove)+walletEditor(r);
+ }).join("")+'</details>':"";
+ const accounts=Object.entries(state.tiers).filter(([k,v])=>state.holdings.includes(k)&&v).map(([k,v])=>names.get(k)+" "+v);
+ const connected=state.holdings.includes("taobao") && state.holdings.includes("fliggy")?'<p class="notice">淘宝配对的飞猪会籍只录入一次。飞猪会员和账户实际领取的飞猪红包可以分别核对。</p>':"";
+ const networks=state.holdings.some(x=>["pp","dp","up","hkcomm","amexplat","hang","ccb","citihk"].includes(x))?'<p class="notice">银行卡和合作网络可能显示同一凭证。这里展示入口，不把条目相加成总次数。</p>':"";
+ const section=(key,title)=>{
+  const rows=rs.filter(r=>sectionForRule(r,data.products)===key);
+  return '<div data-inventory-section="'+key+'"><h3 class="split-heading">'+title+'</h3>'+
+    (rows.length?layer(rows.filter(x=>x.manual||(!x.phase&&x.level!=="lead")),"个人余量与公开资料",true)+
+    layer(rows.filter(x=>x.level==="lead"),"需要补齐的规则或会员线索",false)+
+    layer(rows.filter(x=>x.phase==="book"),"公开活动（不是本人已领）",false):'<p class="muted">这一部分尚未录入。</p>')+'</div>';
+ };
+ $("inventory").innerHTML=(accounts.length?'<p class="muted">已记录等级：'+html(accounts.join(" · "))+'（现行规则不全时，等级只作档案）</p>':"")+connected+networks+
+   section("credit","信用卡权益清单")+section("platform","网络平台权益清单");
+ renderWalletSummary();
+ renderMajorBenefits();
+}
+const yesNo=[["yes","是"],["no","否"]];
+const selectField=(key,title,values,chosen,placeholder)=>'<label><span>'+html(title)+'</span><select data-field="'+key+'">'+options(values,chosen,placeholder)+'</select></label>';
+const inputField=(key,title,value,type="text",placeholder="")=>'<label><span>'+html(title)+'</span><input data-field="'+key+'" type="'+type+'" value="'+html(value)+'" maxlength="60" placeholder="'+html(placeholder)+'"></label>';
+const blankLeg=()=>({type:"",origin:"",date:"",channel:"",label:"",seat:"",terminal:"",party:"",booked:"",international:"",cathay:"",bookDate:"",checks:{}});
+function legCards(){
+ $("legs").innerHTML=state.legs.map((l,i)=>{
+   const extra=l.type==="rail"?selectField("seat","座席",seats,l.seat):l.type==="flight"?
+    inputField("terminal","出发航站楼（可选）",l.terminal,"text","如 T2")+selectField("booked","已经订票？",yesNo,l.booked)+inputField("bookDate","预计下单日（可选）",l.bookDate,"date")+
+    selectField("international","符合出境活动航线？",yesNo,l.international)+selectField("cathay","国泰营销或运营？",yesNo,l.cathay):"";
+   const choices=departureChoices(l.origin,l.type);
+   const title=l.origin?(l.origin+(l.destination?" → "+l.destination:"")+" · "+(types[l.type]||"行程")):l.label||"这段行程";
+   return '<div class="leg" data-leg="'+i+'"><div class="actions"><h3>'+html(title)+'</h3><button class="danger" data-remove-leg>移除</button></div>'+
+    (choices.length?'<p class="notice">'+html(l.origin)+'有不同的'+(l.type==="rail"?"车站":"机场")+'。从哪里出发？</p><div class="station-choices">'+choices.map(p=>'<button data-station="'+html(p)+'">'+html(p)+'</button>').join("")+'</div>':"")+
+    '<details><summary>修改这段行程</summary><div class="fields">'+
+    selectField("type","行程类型",Object.entries(types),l.type,"请选择")+inputField("origin",l.type==="hotel"?"住宿城市／酒店":l.type==="ride"||l.type==="transfer"?"用车城市或站点":"出发站／机场",l.origin,"text","例如：广州南")+
+    inputField("date","乘坐／入住日",l.date,"date")+selectField("channel","订购或核销平台",channels,l.channel)+extra+
+    (l.type==="rail"||l.type==="flight"?selectField("party","有同行者一起用？",yesNo,l.party):"")+'</div></details><div data-results></div></div>';
+ }).join("")||'<p class="empty-state">填好行程、选上会员后，就会出现在这里。</p>';
+ matching();
+}
+function matching(){
+ const rs=active().concat(data.rules.filter(r=>r.level==="ticket"));
+ for(const [i,leg] of state.legs.entries()){
+   const el=$("legs").querySelector('[data-leg="'+i+'"] [data-results]');
+   if (!el) continue;
+   if(departureChoices(leg.origin,leg.type).length){el.innerHTML='<p class="muted">确认出发地点后，再帮你查这段有哪些权益。</p>';continue;}
+   const wasOpen=el.querySelector("details.excluded")?.open;
+   const applicable=rs.map(r=>[r,walletMatch(r,leg,match(r,leg,leg.checks?.[r.id]||"",today(),state.tiers[r.tierBy]||""))]).filter(([,m])=>m);
+   const render=([r,m])=>{
+     const form=(m.key!=="no"||leg.checks?.[r.id]==="empty") && !r.phase && (!r.level||r.manual||r.level==="reference")?
+        '<label><span>此段原平台确认</span><select data-check="'+html(r.id)+'">'+options([["ready","这段已确认资格、余次及场馆／订单"],["empty","无余次／未获得"]],leg.checks?.[r.id],"尚未确认")+'</select></label>':"";
+     const quick=(m.key!=="no"&&r.action)?'<p class="muted">打开哪里：'+html(r.action)+'</p>':"";
+     const display=r.id==="fliggy-travel"?{...r,name:leg.type==="rail"?"飞猪 · 高铁贵宾厅":leg.type==="flight"?"飞猪 · 机场贵宾厅":"飞猪 · 接送机"}:r;
+     const message=r.id==="fliggy-travel"&&m.key==="check"&&m.reason.startsWith("只有公开入口")?
+       {...m,reason:"先在飞猪查看 "+leg.origin+" 是否可兑换，再核对会员资格、剩余次数和所需里程。"}:m;
+     return markupRule(display,message,form||"").replace('<details><summary>怎么用',quick+'<details><summary>怎么用');
+   };
+   const good=applicable.filter(([,m])=>m.key!=="no").sort((a,b)=>["yes","offer","check"].indexOf(a[1].key)-["yes","offer","check"].indexOf(b[1].key));
+   const out=applicable.filter(([,m])=>m.key==="no");
+   const flags=[];
+   if (leg.type==="flight") flags.push(leg.terminal?"出发航站楼 "+leg.terminal+"，请在原平台核对可用厅。":"坐飞机还要看出发航站楼。知道后可在“修改这段行程”里补上。");
+   if (leg.party==="yes") flags.push("有同行者：确认是否可携伴、扣几次，或是否另外收费；本人可用不代表全组可用。");
+   el.innerHTML=(flags.length?'<p class="notice">'+html(flags.join(" "))+'</p>':"")+
+     (good.length?good.map(render).join(""):'<p class="list-empty">'+(leg.type?(state.holdings.length?"在你选的会员和卡中，还没有查到这段已确认的权益。可以补选其他已有会员，或在详细清单里加上自己的券。":"先选一下你有的会员或卡，再看这段能用什么。"):"还没看懂这段行程，可以展开修改一下。")+'</p>')+
+     (out.length?'<details class="excluded"'+(wasOpen?' open':'')+'><summary>'+out.length+' 条不适用及原因</summary>'+out.map(render).join("")+'</details>':"")+
+     (leg.type==="flight" && leg.booked==="no" && !leg.bookDate?'<small>未填预计下单日，活动按 '+html(today())+' 初筛；乘坐日另行判断。</small>':"");
+ }
+}
+function all(){
+ holdings(); tierFields(); inventory(); legCards(); $("routeText").value=state.routeText;
+ $("tripDate").value=state.tripDate||today();
+}
+$("manualType").innerHTML=options(Object.entries(types).filter(([id])=>travelTypes.includes(id)),"","请选择");
+$("manualChannel").innerHTML=options(channels,"","不限／以券面为准");
+$("scope").textContent="等级额度对照整理："+data.tierChecked+"；出行范围整理："+data.travelChecked+"；原信用卡规则："+data.checked+"。默认只展示出行权益。完整目录保留旧资料供追溯，不代表本期已核实。"+data.scope;
+$("gaps").innerHTML=data.notYet.map(s=>'<li>'+html(s)+'</li>').join("");
+$("catalog").innerHTML=data.rules.map(r=>markupRule(r)).join("");
+$("search").addEventListener("input",holdings);
+$("products").addEventListener("change",e=>{
+ const id=e.target.dataset.product;if(!id)return;
+ if (e.target.checked) state.holdings=[...new Set([...state.holdings,id])];
+ else state.holdings=state.holdings.filter(x=>x!==id);
+ holdings();tierFields();inventory();matching();save();
+});
+$("tiers").addEventListener("change",e=>{
+ const id=e.target.dataset.tier;if(!id)return;
+ state.tiers[id]=e.target.value.trim();
+ for(const leg of state.legs)for(const rule of data.rules)if(rule.tierBy===id&&leg.checks)delete leg.checks[rule.id];
+ inventory();matching();save();
+});
+$("manual").addEventListener("submit",e=>{
+ e.preventDefault(); const f=new FormData(e.target);
+ const get=k=>String(f.get(k)||"").trim();
+ const source=get("source"), name=get("name"), type=get("type"), p=get("place"), channel=get("channel"), start=get("start"), end=get("end");
+ if(!source||!name||!Object.hasOwn(types,type)) return;
+ if(start&&end&&end<start){$("manualMessage").textContent="到期日不能早于开始日。";return;}
+ const id="manual-"+Date.now()+"-"+state.manual.length;
+ state.manual.push({id,manual:true,section:get("section"),source,name,kind:types[type],types:[type],places:p?[p]:undefined,channels:channel?[channel]:undefined,start,end,
+   terms:(get("terms")||"仍须核对此券的门槛与券面。")+(p?" 适用地："+p+"。":"")+(channel?" 核销平台："+channel+"。":""),
+   action:"按券面核对已领取、余量、门槛、适用订单并在原平台结算。"});
+ e.target.reset();$("manualMessage").textContent="已加入权益总览。"; inventory();matching();save();
+});
+$("inventory").addEventListener("click",e=>{
+ const id=e.target.dataset.removeManual;if(!id)return;
+ state.manual=state.manual.filter(r=>r.id!==id);
+ delete state.wallet[id];
+ state.legs.forEach(l=>{if(l.checks)delete l.checks[id];});
+ inventory();matching();save();
+});
+$("routeText").addEventListener("input",e=>{ state.routeText=e.target.value;save(); });
+$("parse").addEventListener("click",()=>{
+ if (!state.routeText.trim()) {$("routeMessage").textContent="先填一段行程。";return;}
+ state.legs=parseRoute(state.routeText,today().slice(0,4));
+ state.tripDate=$("tripDate").value;
+ for(const leg of state.legs)if(!leg.date)leg.date=state.tripDate;
+ $("routeMessage").textContent="已找到 "+state.legs.length+" 段行程，往下看。";
+ legCards();save();
+ $("result-title").scrollIntoView({behavior:"smooth",block:"start"});
+});
+$("add").addEventListener("click",()=>{
+ state.legs.push(blankLeg());legCards();save();
+ $("legs").lastElementChild.querySelector("select")?.focus();
+});
+$("legs").addEventListener("change",e=>{
+ const target=e.target,box=target.closest("[data-leg]");if(!box)return;
+ const leg=state.legs[Number(box.dataset.leg)], key=target.dataset.field, id=target.dataset.check;
+ if (key) {
+    leg[key]=target.value.trim();
+    leg.checks={};
+    if(key==="type"){for(const k of ["seat","terminal","party","booked","bookDate","international","cathay"])leg[k]="";legCards();}
+    else matching();
+ } else if(id) {
+   leg.checks ||= {};
+   leg.checks[id]=target.value;matching();
+   $("legs").querySelector('[data-leg="'+box.dataset.leg+'"] [data-check="'+id+'"]')?.focus();
+ }
+ save();
+});
+$("legs").addEventListener("click",e=>{
+ if (!Object.hasOwn(e.target.dataset,"removeLeg"))return;
+ state.legs.splice(Number(e.target.closest("[data-leg]").dataset.leg),1);legCards();save();
+});
+$("demo").addEventListener("click",()=>{
+ if ((state.legs.length||state.holdings.length||state.manual.length||state.routeText) && !window.confirm("用演示替换当前本地内容？"))return;
+ state={...initial(),demo:true, holdings:["hsbc","hkcomm","ccb","fliggy","ctrip","qunar","taobao","88vip","didi"], tiers:{fliggy:"F5",taobao:"黑钻"}};
+ state.routeText="2026-11-22 香港西九龙坐高铁去广州南，一等座（飞猪）\n2026-11-22 广州打车进城（滴滴）\n2026-11-23 广州南坐高铁去深圳北，二等座（12306）\n2026-11-24 广州白云机场起飞去上海（携程）";
+ state.legs=parseRoute(state.routeText,"2026"); 
+ state.legs[3].international="no"; state.legs[3].booked="yes";
+ state.manual=[{id:"demo-ride",manual:true,source:"滴滴 · 示例券",name:"广州快车 10 元券（虚构）",kind:"打车券",types:["ride"],places:["广州"],channels:["滴滴"],end:"2026-11-25",terms:"演示用券，适用地广州、滴滴快车满 40 元使用；并非当前真实券。",action:"在滴滴同车型结算页核对。"}];
+ $("search").value="";$("routeMessage").textContent="示例只演示匹配；内含一条虚构券。";all();save();
+});
+$("clear").addEventListener("click",()=>{
+ if ((state.legs.length||state.holdings.length||state.manual.length||state.routeText) && !window.confirm("清空本页保存的选择、券与路线？"))return;
+ state=initial();$("search").value="";$("routeMessage").textContent="";$("manualMessage").textContent="";save();all();
+});
+setupLedger();
+setupSimpleUI();
+all();
+connectBackend();
+</script></body></html>

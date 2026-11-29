@@ -1,0 +1,11 @@
+*.sqlite3
+*.sqlite3-*
+*.db
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+!.env.example
+*-backup.json
+profile-export*.json

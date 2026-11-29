@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>权益规则录入后台</title>
+<style>
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#1b352b;background:#f3f6f4;line-height:1.6}*{box-sizing:border-box}body{margin:0}main{max-width:1100px;padding:24px 18px;margin:auto}h1{margin:12px 0 3px}a{color:#176653}nav{display:flex;gap:18px}.card{background:white;border:1px solid #d8e2dc;border-radius:12px;padding:16px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}input,select,textarea,button{font:inherit;padding:8px;border-radius:8px;border:1px solid #aec5b8;color:inherit}input,select,textarea{width:100%}textarea{min-height:70px}button{background:#176653;color:white;cursor:pointer;margin-top:8px}.stats{font-size:1.1rem;font-weight:650}.muted,small{color:#54675d}label{font-size:.9rem}label span{display:block;font-weight:600}.status{display:inline-block;background:#edf4ee;border-radius:7px;padding:3px 8px}h2{font-size:1.3rem;border-bottom:2px solid #adcbbc;padding-bottom:6px}h3{font-size:1rem;margin:0}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #5b9b80;outline-offset:2px}
+</style></head><body><main>
+<nav><a href="/">用户权益档案</a><strong>规则录入后台</strong></nav>
+<h1>已经整理到哪里了？</h1><p class="muted">记录每条规则的录入进度、人工核对状态和备注。这里管公共规则，不记录用户个人余额；两类数据分开保存。</p>
+<p id="global" role="status">正在连接本机数据库…</p>
+<div class="grid"><label><span>部分</span><select id="section"><option value="">全部</option><option value="credit">信用卡</option><option value="platform">网络平台</option><option value="ticket">车票自带</option></select></label><label><span>录入状态</span><select id="status"><option value="">全部</option><option value="todo">待补齐</option><option value="entered">已录入，待核对</option><option value="checked">人工已核对</option></select></label><label><span>规则、卡或平台</span><input id="search" type="search" placeholder="例如：飞猪"></label></div>
+<div id="stats" class="card stats"></div><div id="rows"></div>
+</main><script>
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let data, reviews={};
+const statuses={todo:"待补齐",entered:"已录入，待核对",checked:"人工已核对"};
+const review=r=>reviews[r.id]||{status:r.level==="lead"?"todo":"entered",notes:"",updated:""};
+function group(r){return !r.products.length?"ticket":r.products.some(p=>data.products.find(x=>x[0]===p)?.[1]==="旅行与生活会员")?"platform":"credit";}
+const names=r=>r.products.map(id=>data.products.find(x=>x[0]===id)?.[2]||id).join(" ／ ")||"港铁车票";
+function render(){
+ const all=data.rules,counts={todo:0,entered:0,checked:0};
+ for(const r of all)counts[review(r).status]++;
+ $("stats").textContent="已收录 "+all.length+" 条 · 待补齐 "+counts.todo+" · 已录待核对 "+counts.entered+" · 人工已核对 "+counts.checked+"。原始来源核查日 "+data.checked+"。";
+ const q=$("search").value.trim().toLowerCase();
+ $("rows").innerHTML=Object.entries({credit:"信用卡权益",platform:"网络平台权益",ticket:"车票自带权益"}).map(([key,title])=>{
+  const rows=all.filter(r=>group(r)===key&&(!$("section").value||$("section").value===key)&&(!$("status").value||review(r).status===$("status").value)&&(!q||(r.name+names(r)).toLowerCase().includes(q)));
+  if(!rows.length)return "";
+  return "<h2>"+title+" · "+rows.length+"</h2>"+rows.map(r=>{
+   const v=review(r);
+   return '<form class="card" data-id="'+esc(r.id)+'"><h3>'+esc(r.name)+'</h3><small>'+esc(names(r))+'</small><p>'+esc(r.terms)+'</p><p><a target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">查看官方来源</a></p><div class="grid"><label><span>整理状态</span><select name="status">'+Object.entries(statuses).map(([k,n])=>'<option value="'+k+'"'+(v.status===k?' selected':'')+'>'+n+'</option>').join("")+'</select></label><label><span>尚缺信息／本次核对说明</span><textarea name="notes" maxlength="3000">'+esc(v.notes)+'</textarea></label></div><button type="submit">保存本条记录</button> <small data-feedback role="status">'+(v.updated?'上次记录：'+esc(new Date(v.updated).toLocaleString("zh-CN")):"尚无人工进度记录")+'</small></form>';
+  }).join("");
+ }).join("")||'<p>没有符合条件的规则。</p>';
+}
+$("rows").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const form=e.target,button=form.querySelector("button"),feedback=form.querySelector("[data-feedback]"),f=new FormData(form);
+ button.disabled=true;
+ try{
+  const response=await fetch("/api/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:form.dataset.id,status:f.get("status"),notes:f.get("notes")})});
+  const value=await response.json();if(!response.ok)throw new Error(value.error||"保存失败");
+  reviews[form.dataset.id]=value;feedback.textContent="已保存："+new Date(value.updated).toLocaleString("zh-CN");
+  const counts={todo:0,entered:0,checked:0};for(const r of data.rules)counts[review(r).status]++;
+  $("stats").textContent="已收录 "+data.rules.length+" 条 · 待补齐 "+counts.todo+" · 已录待核对 "+counts.entered+" · 人工已核对 "+counts.checked+"。";
+ }catch(error){feedback.textContent="未保存："+error.message;}
+ finally{button.disabled=false;}
+});
+for(const id of ["section","status"])$(id).addEventListener("change",()=>{if(data)render();});
+$("search").addEventListener("input",()=>{if(data)render();});
+(async()=>{try{
+ const response=await fetch("/api/admin");if(!response.ok)throw new Error("接口未开启");
+ const value=await response.json();data=value.catalog;reviews=value.reviews;
+ $("global").textContent="已连接本机录入后台。只标记实际核对过的条目；进度状态不会自动更新官方条款日期。";
+ render();
+}catch(error){$("global").textContent="请先运行启动后台.cmd，然后用本机地址打开；直接双击这个文件无法保存进度。";}})();
+</script></body></html>

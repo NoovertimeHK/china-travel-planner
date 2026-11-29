@@ -1,0 +1,13 @@
+{
+  "name": "china-travel-planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Travel membership benefit organizer and China travel guide drafts",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test ledger.test.mjs matcher.test.mjs onboarding.test.mjs tier-benefits.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
