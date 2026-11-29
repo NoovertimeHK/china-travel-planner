@@ -1,11 +1,13 @@
 {
   "name": "travel-perks-assistant",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Organize travel membership and credit-card benefits, then match them to your itinerary.",
+  "description": "Travel benefits organizer with an installable Codex and Claude Code skill.",
   "scripts": {
-    "build": "node build.mjs",
-    "test": "node --test ledger.test.mjs matcher.test.mjs onboarding.test.mjs tier-benefits.test.mjs"
+    "build": "node build.mjs && node build-skill.mjs",
+    "test": "node build-skill.mjs && node --test ledger.test.mjs matcher.test.mjs onboarding.test.mjs tier-benefits.test.mjs skill.test.mjs",
+    "skill:install": "node install-skill.mjs",
+    "skill:build": "node build-skill.mjs"
   },
   "engines": {
     "node": ">=18"
