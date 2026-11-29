@@ -4,7 +4,7 @@
 
 - 支持本地Agent Skills和脚本执行的Codex或Claude Code。
 - Node.js 18或以上；在终端运行 `node --version` 检查。可从 https://nodejs.org/ 安装官方LTS版。
-- 仓库读取权限。当前仓库私有；网页下载需要在GitHub登录，命令行下载需要已有的Git认证。
+- 仓库公开，浏览器下载或Git克隆无需GitHub账号、令牌或仓库授权。
 
 skill本身无需Python、网页后台、第三方Node包或额外API key。运行AI助手仍使用你自己的订阅或模型服务。普通聊天界面如果不能执行本机脚本，无法使用这份本地技能的账本功能。
 
@@ -43,7 +43,7 @@ node install-skill.mjs --agent codex --dest "技能安装父目录的绝对路�
 
 ## 方法二：通过 Skills CLI 安装
 
-已有Git读取权限且Node.js至少22.20时，可以使用Vercel维护的Skills CLI：
+Node.js至少22.20时，可以使用Vercel维护的Skills CLI直接安装，无需先下载ZIP：
 
 ```bash
 npx skills add NoovertimeHK/china-travel-planner --skill travel-perks --agent codex --global
@@ -55,7 +55,7 @@ Claude Code：
 npx skills add NoovertimeHK/china-travel-planner --skill travel-perks --agent claude-code --global
 ```
 
-私有仓库无法匿名下载，未配置Git认证时使用方法一。此替代命令依赖第三方Skills CLI的当前版本；本仓库验证的是方法一的独立安装副本。
+此方式依赖第三方Skills CLI的当前版本；需要Git且无需GitHub登录。使用Node.js 18至22.19或希望离线安装时，使用方法一。
 
 参考：[Skills CLI](https://github.com/vercel-labs/skills)、[支持的Agent与安装路径](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)、[OpenAI技能说明](https://learn.chatgpt.com/docs/build-skills)、[Claude Code技能说明](https://code.claude.com/docs/en/skills)。
 
