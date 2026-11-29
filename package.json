@@ -1,8 +1,8 @@
 {
-  "name": "china-travel-planner",
+  "name": "travel-perks-assistant",
   "version": "0.1.0",
   "private": true,
-  "description": "Travel membership benefit organizer and China travel guide drafts",
+  "description": "Organize travel membership and credit-card benefits, then match them to your itinerary.",
   "scripts": {
     "build": "node build.mjs",
     "test": "node --test ledger.test.mjs matcher.test.mjs onboarding.test.mjs tier-benefits.test.mjs"
