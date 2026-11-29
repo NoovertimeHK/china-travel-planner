@@ -21,6 +21,18 @@
 
 适用于支持本地技能和脚本执行的 **Codex、Claude Code**。需要 **Node.js 18+**；skill 不需要启动 Python 后台，也不需要单独申请 API key。
 
+使用 **Node.js 22.20+** 时，可通过 Skills CLI 直接安装，无需先下载仓库：
+
+```bash
+# Codex
+npx skills add NoovertimeHK/china-travel-planner --skill travel-perks --agent codex --global
+
+# Claude Code
+npx skills add NoovertimeHK/china-travel-planner --skill travel-perks --agent claude-code --global
+```
+
+也可以下载后安装（Node.js 18+）：
+
 1. 点击 **Code → Download ZIP**，下载并解压本仓库。
 2. 在解压后的目录打开终端，按你的 AI 助手执行其中一条：
 
@@ -36,7 +48,7 @@ node install-skill.mjs --agent claude-code
 
 Codex 使用 `$travel-perks`，Claude Code 使用 `/travel-perks`。安装器只复制本仓库附带的技能文件，遇到同名已安装技能会停止，保留已有内容。
 
-> 当前仓库为私有，安装者需要仓库读取权限。浏览器登录后可下载 ZIP；本地安装脚本无需 GitHub 令牌。其他安装方式与更新步骤见 [安装指南](INSTALL.md)。
+> 仓库公开，可直接访问和下载安装，无需 GitHub 账号或令牌。更新、卸载与其他安装方式见 [安装指南](INSTALL.md)。
 
 ## 对话示例
 
